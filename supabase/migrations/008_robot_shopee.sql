@@ -179,3 +179,6 @@ alter table public.shopee_robot_run add column if not exists jejak jsonb not nul
 alter table public.shopee_robot_run add column if not exists mode text not null default 'biasa' check (mode in ('biasa','eksplor'));
 -- shopee_robot_picu mengirim input mode; shopee_robot_jalankan(p_company, p_dari, p_sampai, p_mode default 'biasa')
 -- (lihat definisi terbaru di database; versi 3 argumen sudah dilepas)
+
+-- 22/11/2026: robot dipindah ke repo sendiri tanscode-dev/Robot-Shopee (workflow robot-shopee.yml);
+-- private.shopee_robot_picu sekarang memanggil repo itu. Tabel & data tetap di sini (database BM).

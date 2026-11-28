@@ -3,7 +3,7 @@
 //
 // Langkah BigSeller sama dengan yang sudah diuji di UI.Vision:
 //   Pesanan → kalender "Waktu Pesanan Dibuat" → Ekspor ▸ Ekspor Semua Pesanan →
-//   Jenis Ekspor "Ekspor Berdasarkan Sub SKU Gudang" → Ekspor → tunggu "Ekspor Selesai" → Unduh
+//   Jenis Ekspor "Ekspor Berdasarkan SKU Tunggal" (dulu "Sub SKU Gudang") → Ekspor → tunggu "Ekspor Selesai" → Unduh
 //
 // File hasil diunggah ke Storage "robot-inbox". Raksa memprosesnya otomatis saat
 // dibuka Owner/Admin (pesanan yang sama tidak pernah tercatat dobel).
@@ -258,7 +258,13 @@ async function ekspor(page) {
   log("Jenis Ekspor: per Sub SKU Gudang");
   await page.locator("xpath=//div[contains(@class,'ant-modal')]//div[contains(@class,'ant-select-selection-selected-value')]").first().click();
   await page.waitForTimeout(900);
-  await page.locator("xpath=//li[contains(@class,'ant-select-dropdown-menu-item') and normalize-space()='Ekspor Berdasarkan Sub SKU Gudang']").first().click();
+  // Sejak 26/11/2026 BigSeller mengganti dropdown ini (bs-new-select). "Sub SKU Gudang" sekarang bernama
+  // "SKU Tunggal" / "Single SKU" (paket/bundel dipecah per SKU satuan). Cocokkan nama lama & baru.
+  const opsi = page.locator(".bs-new-select_select_option_title_text, li.ant-select-dropdown-menu-item")
+    .filter({ hasText: /Sub SKU Gudang|SKU Tunggal|Single SKU/i });
+  await opsi.first().waitFor({ state: "visible", timeout: 30000 });
+  log(`Pilihan jenis ekspor: ${(await opsi.first().innerText()).trim()}`);
+  await opsi.first().click();
   await page.waitForTimeout(900);
   await page.locator("xpath=//div[contains(@class,'ant-modal')]//button[normalize-space()='Ekspor']").first().click();
 

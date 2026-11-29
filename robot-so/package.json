@@ -1,0 +1,14 @@
+{
+  "name": "raksa-robot-so",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Robot SO: Stock Opname BigSeller (terpisah dari Robot 1 & 2)",
+  "scripts": {
+    "robot-so": "node robot-so.mjs"
+  },
+  "dependencies": {
+    "playwright": "1.48.2",
+    "xlsx": "0.18.5"
+  }
+}

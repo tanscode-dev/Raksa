@@ -1,0 +1,48 @@
+name: Robot SO - Stock Opname BigSeller
+
+# Terpisah dari Robot 1 & Robot 2. Dijalankan HANYA dari aplikasi Stock Opname di Business Manager
+# (RPC so_kunci / so_setujui / so_batal / so_uji → private.so_picu → workflow_dispatch dengan run_id).
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "ID permintaan di tabel so_robot (diisi otomatis oleh aplikasi Stock Opname)"
+        required: true
+        type: string
+
+concurrency:
+  group: robot-so
+  cancel-in-progress: false
+
+jobs:
+  robot-so:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    defaults:
+      run:
+        working-directory: robot-so
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Pasang Playwright
+        run: |
+          npm install --no-audit --no-fund
+          npx playwright install --with-deps chromium
+      - name: Jalankan Robot SO
+        env:
+          SUPABASE_URL: https://huewrdenasnocclygtwv.supabase.co
+          SUPABASE_SERVICE_KEY: ${{ secrets.BM_SUPABASE_SERVICE_KEY }}
+          BIGSELLER_EMAIL: ${{ secrets.BIGSELLER_EMAIL }}
+          BIGSELLER_PASSWORD: ${{ secrets.BIGSELLER_PASSWORD }}
+          RUN_ID: ${{ github.event.inputs.run_id }}
+          GITHUB_RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: node robot-so.mjs
+      - name: Simpan tangkapan layar bila gagal
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: robot-so-gagal
+          path: robot-so/gagal.png
+          retention-days: 7

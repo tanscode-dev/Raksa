@@ -1,0 +1,407 @@
+// Stock Opname (SO) — Business Manager. Halaman terpisah, dibuka di /raksa/so/ (alamat Business Manager).
+// Data di tabel so_* (Supabase Business Manager), semua perubahan lewat RPC so_*. Robot SO (GitHub) mengurus BigSeller.
+import { createClient } from "@supabase/supabase-js";
+
+const SB_URL = "https://huewrdenasnocclygtwv.supabase.co";
+const SB_KEY = "sb_publishable_Z3O0eB9HC7meiIcgyb7qlg_tbt6V8d5";
+const DI_BM = location.hostname === "business-manager-tanscode.vercel.app";
+
+// ------------------------------------------------------------------ sesi login dari cookie Business Manager (sama dengan Raksa)
+const kue = (() => {
+  const MAX = 3180, PRE = "base64-";
+  const semua = () => { const o = {}; document.cookie.split("; ").forEach((c) => { if (!c) return; const i = c.indexOf("="); try { o[decodeURIComponent(c.slice(0, i))] = decodeURIComponent(c.slice(i + 1)); } catch {} }); return o; };
+  const keB64 = (t) => { const b = new TextEncoder().encode(t); let bin = ""; for (let i = 0; i < b.length; i += 0x8000) bin += String.fromCharCode.apply(null, b.subarray(i, i + 0x8000)); return btoa(bin).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, ""); };
+  const dariB64 = (t) => { const s = t.replace(/-/g, "+").replace(/_/g, "/"), bin = atob(s + "===".slice((s.length + 3) % 4)); return new TextDecoder().decode(Uint8Array.from(bin, (ch) => ch.charCodeAt(0))); };
+  const tulis = (n, v, umur) => { document.cookie = `${encodeURIComponent(n)}=${encodeURIComponent(v)}; Path=/; Max-Age=${umur}; SameSite=Lax; Secure`; };
+  const potongan = (c, k) => Object.keys(c).filter((n) => n.indexOf(k + ".") === 0 && /^\d+$/.test(n.slice(k.length + 1)));
+  return {
+    getItem(k) { const c = semua(); let v = c[k]; if (!v) { const ps = []; for (let i = 0; c[k + "." + i]; i++) ps.push(c[k + "." + i]); v = ps.join(""); }
+      if (!v) return null; try { return v.indexOf(PRE) === 0 ? dariB64(v.slice(PRE.length)) : v; } catch { return null; } },
+    setItem(k, nilai) { const isi = PRE + keB64(nilai), c = semua();
+      if (isi.length <= MAX) { tulis(k, isi, 34560000); potongan(c, k).forEach((n) => tulis(n, "", 0)); return; }
+      if (c[k] !== undefined) tulis(k, "", 0);
+      const n = Math.ceil(isi.length / MAX); for (let i = 0; i < n; i++) tulis(k + "." + i, isi.slice(i * MAX, (i + 1) * MAX), 34560000);
+      potongan(c, k).filter((x) => +x.slice(k.length + 1) >= n).forEach((x) => tulis(x, "", 0)); },
+    removeItem(k) { const c = semua(); if (c[k] !== undefined) tulis(k, "", 0); potongan(c, k).forEach((n) => tulis(n, "", 0)); },
+  };
+})();
+const sb = createClient(SB_URL, SB_KEY, { auth: { storage: kue, persistSession: true, autoRefreshToken: true, detectSessionInUrl: false } });
+
+// ------------------------------------------------------------------ bantuan
+const $app = document.getElementById("app");
+const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const angka = (n) => (n == null || n === "" ? "–" : Number(n).toLocaleString("id-ID"));
+const rp = (n) => (n == null ? "–" : "Rp" + Math.round(Number(n)).toLocaleString("id-ID"));
+const tanda = (n) => (n == null ? "–" : (n > 0 ? "+" : "") + Number(n).toLocaleString("id-ID"));
+const p2 = (n) => String(n).padStart(2, "0");
+const wib = (x) => { if (!x) return "–"; const d = new Date(new Date(x).getTime() + 7 * 3600e3); return `${p2(d.getUTCDate())}/${p2(d.getUTCMonth() + 1)}/${d.getUTCFullYear()} ${p2(d.getUTCHours())}.${p2(d.getUTCMinutes())} WIB`; };
+function toast(pesan, gagal) {
+  const t = document.createElement("div"); t.className = "bm-toast" + (gagal ? " gagal" : ""); t.textContent = pesan;
+  document.body.appendChild(t); setTimeout(() => t.remove(), gagal ? 7000 : 3500);
+}
+async function rpc(nama, args) {
+  const { data, error } = await sb.rpc(nama, args);
+  if (error) throw new Error(error.message || String(error));
+  return data;
+}
+async function aman(fn, pesanOk) {
+  try { const r = await fn(); if (pesanOk) toast(pesanOk); return r; } catch (e) { toast(e.message || String(e), true); return undefined; }
+}
+const konfirmasi = (judul, isi, tombol = "Lanjut", bahaya = false) => new Promise((res) => {
+  const d = document.createElement("div"); d.className = "so-dlg";
+  d.innerHTML = `<div class="so-dlg-k"><h3>${esc(judul)}</h3><div class="so-dlg-i">${isi}</div><div class="so-dlg-t"><button class="so-btn" data-x="0">Batal</button><button class="so-btn ${bahaya ? "so-bahaya" : "so-utama"}" data-x="1">${esc(tombol)}</button></div></div>`;
+  d.addEventListener("click", (e) => { const b = e.target.closest("[data-x]"); if (b || e.target === d) { d.remove(); res(b && b.dataset.x === "1"); } });
+  document.body.appendChild(d); d.querySelector('[data-x="1"]').focus();
+});
+
+const STATUS = {
+  DRAF: ["Draf", ""], MENGUNCI: ["Robot mengunci…", "info"], MENGHITUNG: ["Menghitung", "warn"], REVIEW: ["Review", "info"],
+  MENGIRIM: ["Robot mengirim…", "info"], SELESAI: ["Selesai", "ok"], PERLU_CEK: ["Perlu dicek", "bad"], MEMBATALKAN: ["Membatalkan…", "info"], BATAL: ["Batal", ""],
+};
+const chip = (st) => { const [t, k] = STATUS[st] || [st, ""]; return `<span class="so-chip ${k}">${esc(t)}</span>`; };
+const LANGKAH = [["DRAF", "Pilih SKU"], ["MENGUNCI", "Kunci stok"], ["MENGHITUNG", "Hitung"], ["REVIEW", "Review & otorisasi"], ["MENGIRIM", "Kirim ke BigSeller"], ["SELESAI", "Selesai"]];
+function langkah(st) {
+  const urut = { DRAF: 0, MENGUNCI: 1, MENGHITUNG: 2, REVIEW: 3, MENGIRIM: 4, PERLU_CEK: 4, SELESAI: 5 };
+  const i = urut[st] ?? -1;
+  return `<ol class="so-langkah">${LANGKAH.map(([, t], j) => `<li class="${j < i ? "lewat" : j === i ? "kini" : ""}"><b>${j + 1}</b>${esc(t)}</li>`).join("")}</ol>`;
+}
+
+// ------------------------------------------------------------------ status
+const S = { akses: null, nama: "", timer: null };
+function rute() { const h = location.hash.replace(/^#\/?/, "").split("/"); return { sesi: h[0] === "s" ? h[1] : null, hitung: h[2] === "hitung" }; }
+window.addEventListener("hashchange", () => tampil());
+
+async function mulai() {
+  if (!DI_BM && !/localhost|127\.0\.0\.1/.test(location.hostname)) {
+    $app.innerHTML = `<div class="so-kosong"><h2>Stock Opname</h2><p>Buka halaman ini dari Business Manager:</p><p><a class="so-btn so-utama" href="https://business-manager-tanscode.vercel.app/raksa/so/">Buka di Business Manager</a></p></div>`;
+    return;
+  }
+  const { data: { session } } = await sb.auth.getSession();
+  if (!session) { $app.innerHTML = `<div class="so-kosong"><h2>Stock Opname</h2><p>Silakan masuk Business Manager dulu.</p><p><a class="so-btn so-utama" href="/login?next=/raksa/so/">Masuk</a></p></div>`; return; }
+  S.akses = await rpc("so_akses").catch(() => null);
+  if (!S.akses) { $app.innerHTML = `<div class="so-kosong"><h2>Stock Opname</h2><p>Akun ini belum punya akses Raksa untuk usaha Dunia Gelang. Minta pemilik memberi peran Raksa di Business Manager.</p></div>`; return; }
+  tampil();
+}
+const bolehAtur = () => S.akses === "OWNER" || S.akses === "ADMIN";
+const owner = () => S.akses === "OWNER";
+
+async function tampil() {
+  clearTimeout(S.timer);
+  const r = rute();
+  if (!r.sesi) return daftarSesi();
+  if (r.hitung) return halamanHitung(r.sesi);
+  return halamanSesi(r.sesi);
+}
+function jadwal(ms) { clearTimeout(S.timer); S.timer = setTimeout(() => { if (!document.querySelector(".so-dlg") && !document.activeElement?.matches("input,textarea")) tampil(); else jadwal(ms); }, ms); }
+
+// ------------------------------------------------------------------ daftar sesi
+async function daftarSesi() {
+  const { data, error } = await sb.from("so_sesi").select("id,nomor,judul,status,dibuat,dibuat_nama,diubah").order("dibuat", { ascending: false }).limit(100);
+  if (error) { $app.innerHTML = `<div class="so-kosong">${esc(error.message)}</div>`; return; }
+  let jumlah = {};
+  if (bolehAtur() && data.length) {
+    const { data: it } = await sb.from("so_item").select("sesi_id").in("sesi_id", data.map((s) => s.id));
+    (it || []).forEach((x) => { jumlah[x.sesi_id] = (jumlah[x.sesi_id] || 0) + 1; });
+  }
+  const aktif = data.filter((s) => !["SELESAI", "BATAL"].includes(s.status));
+  $app.innerHTML = `
+    <div class="so-kepala"><div><h1>Stock Opname</h1><p class="so-redup">Hitung stok fisik per SKU, cocokkan dengan BigSeller, lalu robot menyamakan stok BigSeller setelah diotorisasi pemilik.</p></div>
+      ${bolehAtur() ? `<button class="so-btn so-utama" data-act="baru">+ Sesi SO baru</button>` : ""}</div>
+    ${!data.length ? `<div class="so-kosong"><p>Belum ada sesi SO.</p>${bolehAtur() ? `<p class="so-redup">Mulai dengan <b>Sesi SO baru</b>, lalu pilih SKU yang mau dihitung.</p>` : ""}</div>` : `
+    <div class="so-kartu"><table class="so-tabel"><thead><tr><th>Nomor</th><th>Judul</th><th>Status</th>${bolehAtur() ? `<th class="k">SKU</th>` : ""}<th>Dibuat</th></tr></thead><tbody>
+      ${data.map((s) => `<tr class="so-klik" data-buka="${s.id}"><td class="mono">${esc(s.nomor)}</td><td>${esc(s.judul || "–")}</td><td>${chip(s.status)}</td>${bolehAtur() ? `<td class="k">${angka(jumlah[s.id] || 0)}</td>` : ""}<td class="so-redup">${wib(s.dibuat)}<br>${esc(s.dibuat_nama || "")}</td></tr>`).join("")}
+    </tbody></table></div>`}`;
+  $app.querySelectorAll("[data-buka]").forEach((tr) => tr.addEventListener("click", () => { location.hash = `#/s/${tr.dataset.buka}${aktifHitung(data.find((s) => s.id === tr.dataset.buka))}`; }));
+  $app.querySelector('[data-act="baru"]')?.addEventListener("click", async () => {
+    const id = await aman(() => rpc("so_buat", { p_judul: "" }));
+    if (id) location.hash = `#/s/${id}`;
+  });
+  if (aktif.some((s) => ["MENGUNCI", "MENGIRIM", "MEMBATALKAN"].includes(s.status))) jadwal(6000);
+}
+const aktifHitung = (s) => (s && s.status === "MENGHITUNG" && !bolehAtur() ? "/hitung" : "");
+
+// ------------------------------------------------------------------ panel robot
+function panelRobot(r, sesi) {
+  if (!r) return "";
+  const jalan = r.status === "ANTRE" || r.status === "BERJALAN";
+  const baru = Date.now() - new Date(r.selesai || r.dibuat).getTime() < 30 * 60e3;
+  if (!jalan && !baru && r.status === "BERHASIL") return "";
+  const AKSI = { UJI: "Uji baca stok", KUNCI: "Ambil stok & kunci", KIRIM: "Kirim hasil ke BigSeller", BATAL: "Kembalikan stok (batal)" };
+  return `<div class="so-kartu so-robot ${r.status === "GAGAL" ? "bad" : jalan ? "info" : "ok"}">
+    <div class="so-baris"><b>Robot SO · ${esc(AKSI[r.aksi] || r.aksi)}</b><span class="so-chip ${r.status === "GAGAL" ? "bad" : jalan ? "info" : "ok"}">${{ ANTRE: "Menunggu GitHub…", BERJALAN: "Berjalan", BERHASIL: "Selesai", GAGAL: "Gagal" }[r.status]}</span>
+      ${jalan ? `<span class="so-putar"></span>` : ""}<span class="so-redup">${wib(r.mulai || r.dibuat)}</span>
+      ${r.log_url && bolehAtur() ? `<a class="so-tautan" href="${esc(r.log_url)}" target="_blank" rel="noopener">Log GitHub</a>` : ""}</div>
+    ${r.captcha ? `<div class="so-captcha"><p><b>BigSeller minta kode captcha.</b> Ketik huruf/angka di gambar:</p><img src="${esc(r.captcha)}" alt="captcha"><div class="so-baris"><input class="so-in" id="cap-kode" autocomplete="off" maxlength="12" placeholder="Kode"><button class="so-btn so-utama" data-act="captcha" data-id="${r.id}">Kirim kode</button></div></div>` : ""}
+    ${r.hasil ? `<p class="so-hasil">${esc(r.hasil)}</p>` : jalan ? `<p class="so-redup">Robot biasanya mulai 1–2 menit setelah diminta. Halaman ini diperbarui sendiri.</p>` : ""}
+    ${r.log && bolehAtur() ? `<details><summary>Catatan robot</summary><pre class="so-log">${esc(r.log)}</pre></details>` : ""}
+  </div>`;
+}
+function pasangRobot(el) {
+  el.querySelector('[data-act="captcha"]')?.addEventListener("click", async (e) => {
+    const kode = el.querySelector("#cap-kode").value.trim();
+    if (!kode) return;
+    if (await aman(() => rpc("so_captcha", { p_robot: e.target.dataset.id, p_kode: kode }), "Kode dikirim ke robot") !== undefined) tampil();
+  });
+  el.querySelector("#cap-kode")?.addEventListener("keydown", (e) => { if (e.key === "Enter") el.querySelector('[data-act="captcha"]').click(); });
+}
+
+// ------------------------------------------------------------------ halaman sesi
+async function halamanSesi(id) {
+  const { data: sesi } = await sb.from("so_sesi").select("*").eq("id", id).maybeSingle();
+  if (!sesi) { $app.innerHTML = `<div class="so-kosong">Sesi tidak ditemukan. <a href="#/">Kembali</a></div>`; return; }
+  if (!bolehAtur()) { location.hash = `#/s/${id}/hitung`; return; }
+  const [robot, items, logs] = await Promise.all([
+    rpc("so_robot_status", { p_sesi: id }).catch(() => null),
+    rpc("so_review", { p_sesi: id }).catch(() => []),
+    sb.from("so_log").select("oleh,aksi,pada").eq("sesi_id", id).order("pada", { ascending: false }).limit(50).then((r) => r.data || []),
+  ]);
+  const st = sesi.status;
+  let isi = "";
+  if (st === "DRAF") isi = bagianDraf(sesi, items);
+  else if (st === "MENGHITUNG") isi = bagianHitung(sesi, items);
+  else if (st === "REVIEW") isi = bagianReview(sesi, items, true);
+  else if (["SELESAI", "PERLU_CEK", "MENGIRIM"].includes(st)) isi = bagianHasil(sesi, items);
+  else isi = bagianDaftar(items);
+  $app.innerHTML = `
+    <a class="so-tautan" href="#/">← Semua sesi</a>
+    <div class="so-kepala"><div><h1><span class="mono">${esc(sesi.nomor)}</span> ${chip(st)}</h1>
+      <div class="so-baris"><input class="so-in so-judul" id="judul" value="${esc(sesi.judul || "")}" placeholder="Judul / area (mis. Rak 06 cincin gold)" ${st === "DRAF" ? "" : "disabled"}>
+      <span class="so-redup">Dibuat ${wib(sesi.dibuat)} · ${esc(sesi.dibuat_nama || "")}</span></div></div>
+      ${owner() && ["DRAF", "MENGHITUNG", "REVIEW"].includes(st) ? `<button class="so-btn so-bahaya-garis" data-act="batal">Batalkan sesi</button>` : ""}</div>
+    ${st !== "BATAL" ? langkah(st) : ""}
+    ${sesi.galat ? `<div class="so-kartu bad"><b>Perlu perhatian:</b> ${esc(sesi.galat)}</div>` : ""}
+    <div id="robot">${panelRobot(robot, sesi)}</div>
+    ${isi}
+    <details class="so-kartu"><summary>Riwayat sesi (${logs.length})</summary><ul class="so-riwayat">${logs.map((l) => `<li><span class="so-redup">${wib(l.pada)}</span> <b>${esc(l.oleh || "")}</b> — ${esc(l.aksi)}</li>`).join("")}</ul></details>`;
+  pasangRobot($app);
+  pasangSesi(sesi, items);
+  const jalan = robot && (robot.status === "ANTRE" || robot.status === "BERJALAN");
+  if (jalan || ["MENGUNCI", "MENGIRIM", "MEMBATALKAN"].includes(st)) jadwal(5000);
+  else if (st === "MENGHITUNG") jadwal(20000);
+}
+
+function bagianDaftar(items) {
+  return `<div class="so-kartu"><h2>SKU (${items.length})</h2><table class="so-tabel"><thead><tr><th>SKU</th><th>SKU Gudang</th><th>Nama</th><th>Rak</th></tr></thead><tbody>
+    ${items.map((i) => `<tr><td class="mono">${esc(i.sku)}</td><td class="mono">${esc(i.sku_gudang || "–")}</td><td>${esc(i.nama || "–")}</td><td>${esc(i.rak || "–")}</td></tr>`).join("")}</tbody></table></div>`;
+}
+
+function bagianDraf(sesi, items) {
+  return `
+  <div class="so-kartu"><h2>1. Pilih SKU</h2>
+    <p class="so-redup">Tempel / ketik SKU (satu per baris atau dipisah koma). SKU Gudang (GUDANG-…) otomatis ikut dihitung bersama SKU-nya: karyawan mengisi stok <b>rak</b> dan stok <b>gudang</b> terpisah, SKU = rak + gudang, SKU Gudang = gudang.</p>
+    <textarea class="so-in so-area" id="sku-tempel" rows="4" placeholder="CINFY-GOLD-C-15&#10;CINFY-GOLD-C-16&#10;…"></textarea>
+    <div class="so-baris"><button class="so-btn so-utama" data-act="tambah">Tambah SKU</button><span class="so-redup" id="sku-info"></span></div>
+  </div>
+  <div class="so-kartu"><div class="so-baris"><h2>SKU di sesi ini (${items.length})</h2></div>
+    ${items.length ? `<table class="so-tabel"><thead><tr><th>SKU</th><th>SKU Gudang</th><th>Nama</th><th>Rak</th><th>BigSeller</th><th></th></tr></thead><tbody>
+      ${items.map((i) => `<tr><td class="mono">${esc(i.sku)}</td><td class="mono">${esc(i.sku_gudang || "–")}</td><td class="so-nama">${esc(i.nama || "(tidak ada di Katalog)")}</td><td>${esc(i.rak || "–")}</td>
+        <td>${i.ada_di_bs == null ? `<span class="so-redup">belum dicek</span>` : i.ada_di_bs ? `<span class="so-chip ok">ada</span>` : `<span class="so-chip bad">tidak ada</span>`}${i.sku_gudang && i.g_ada_di_bs === false ? ` <span class="so-chip bad">gudang tidak ada</span>` : ""}</td>
+        <td><button class="so-btn so-kecil" data-hapus="${i.id}">Hapus</button></td></tr>`).join("")}</tbody></table>` : `<p class="so-redup">Belum ada SKU.</p>`}
+  </div>
+  ${items.length ? `<div class="so-kartu"><h2>2. Ambil stok & kunci</h2>
+    <p>Robot mengambil stok BigSeller SKU-SKU ini (disimpan sebagai stok sebelum SO), lalu <b>menolkan stok Tersedia</b> lewat Pengurangan Stok supaya tidak ada pesanan baru selama dihitung. Pesanan yang sudah masuk tetap bisa diproses.</p>
+    <div class="so-baris"><button class="so-btn so-utama" data-act="kunci">Ambil stok & kunci ${items.length} SKU</button><button class="so-btn" data-act="uji">Uji baca stok saja</button></div></div>` : ""}`;
+}
+
+function bagianHitung(sesi, items) {
+  const gagal = items.filter((i) => !i.nol_ok);
+  const ok = items.filter((i) => i.nol_ok);
+  const sudah = ok.filter((i) => i.hitung_ke > 0 && !i.minta_ulang).length;
+  const alokasi = ok.reduce((a, i) => a + (i.snap_alokasi || 0), 0);
+  return `
+  ${gagal.length ? `<div class="so-kartu warn"><b>${gagal.length} SKU belum terkunci</b> (tidak dihitung):<ul>${gagal.map((i) => `<li><span class="mono">${esc(i.sku)}</span> — ${esc(i.nol_pesan || "belum dikunci")} ${!i.nol_qty ? `<button class="so-btn so-kecil" data-hapus="${i.id}">Hapus dari sesi</button>` : ""}</li>`).join("")}</ul>
+    <div class="so-baris"><button class="so-btn" data-act="kunci">Kunci lagi</button><span class="so-redup">SKU yang tidak ada di BigSeller / kombinasi: hapus dari sesi supaya bisa lanjut ke review.</span></div></div>` : ""}
+  <div class="so-kartu"><h2>3. Pastikan paket sudah diambil</h2>
+    ${sesi.paket_beres_pada ? `<p><span class="so-chip ok">Sudah</span> dikonfirmasi ${esc(sesi.paket_beres_oleh || "")} · ${wib(sesi.paket_beres_pada)}</p>`
+      : `<p>Saat dikunci ada <b>${angka(alokasi)} pcs</b> sudah teralokasi ke pesanan. Pastikan semua paket pesanan SKU ini sudah <b>diambil dari rak</b> sebelum mulai menghitung (supaya tidak ikut terhitung).</p>
+         <button class="so-btn so-utama" data-act="paket">Sudah, semua paket diambil</button>`}
+    ${ok.some((i) => i.snap_alokasi > 0) ? `<details><summary>Teralokasi per SKU</summary><ul>${ok.filter((i) => i.snap_alokasi > 0).map((i) => `<li class="mono">${esc(i.sku)}: ${angka(i.snap_alokasi)}</li>`).join("")}</ul></details>` : ""}
+  </div>
+  <div class="so-kartu"><h2>4. Hitung & input</h2>
+    <div class="so-progres"><i style="width:${ok.length ? Math.round((sudah / ok.length) * 100) : 0}%"></i></div>
+    <p><b>${sudah}</b> dari <b>${ok.length}</b> SKU sudah dihitung${ok.some((i) => i.minta_ulang) ? ` · <span class="so-chip warn">${ok.filter((i) => i.minta_ulang).length} diminta hitung ulang</span>` : ""}.</p>
+    <div class="so-baris"><a class="so-btn so-utama" href="#/s/${sesi.id}/hitung">Buka halaman hitung</a>
+      <button class="so-btn" data-act="selesai-hitung" ${sudah < ok.length || !ok.length ? "disabled" : ""}>Selesai hitung → Review</button></div>
+    <p class="so-redup">Halaman hitung bisa dibuka karyawan di HP (Business Manager → Raksa → /raksa/so). Angka sistem tidak ditampilkan di sana (hitung buta).</p>
+  </div>`;
+}
+
+function hitungBaris(i) {
+  const sis = (i.snap_tersedia ?? 0) + (i.snap_tunda ?? 0);
+  const C = (i.hitung_rak ?? 0) + (i.hitung_gudang ?? 0);
+  const sisG = i.sku_gudang ? (i.snap_g ?? 0) + (i.snap_g_tunda ?? 0) : null;
+  return { sis, C, sel: C - sis, sisG, selG: i.sku_gudang && i.g_ada_di_bs ? (i.hitung_gudang ?? 0) - sisG : null, nilai: (C - sis) * (i.modal || 0) };
+}
+
+function bagianReview(sesi, items, bisaAksi) {
+  const ok = items.filter((i) => i.nol_ok && i.hitung_ke > 0);
+  const hit = ok.map((i) => ({ i, ...hitungBaris(i) }));
+  const beda = hit.filter((h) => h.sel !== 0 || (h.selG || 0) !== 0);
+  const plus = hit.reduce((a, h) => a + Math.max(0, h.sel), 0), minus = hit.reduce((a, h) => a + Math.min(0, h.sel), 0);
+  const nilai = hit.reduce((a, h) => a + h.nilai, 0);
+  const batas = Number(localStorage.getItem("so-batas") || 5);
+  return `
+  <div class="so-ringkas">
+    <div><span>SKU dihitung</span><b>${ok.length}</b></div>
+    <div><span>Cocok</span><b>${hit.length - beda.length}</b></div>
+    <div><span>Ada selisih</span><b class="${beda.length ? "warn" : ""}">${beda.length}</b></div>
+    <div><span>Lebih / kurang</span><b>${tanda(plus)} / ${tanda(minus)}</b></div>
+    <div><span>Nilai selisih (modal)</span><b class="${nilai < 0 ? "bad" : ""}">${rp(nilai)}</b></div>
+  </div>
+  <div class="so-kartu"><div class="so-baris"><h2>Selisih per SKU</h2>
+    <label class="so-redup">Tampilkan <select class="so-in" id="saring"><option value="semua">semua</option><option value="beda" selected>ada selisih</option><option value="besar">selisih ≥ batas</option></select></label>
+    <label class="so-redup">Batas <input class="so-in so-angka" id="batas" type="number" min="0" value="${batas}"> pcs</label></div>
+    <p class="so-redup">Sistem = stok Tersedia BigSeller saat dikunci + pergerakan Raksa yang belum terkirim. Hitung SKU = rak + gudang. Merah = selisih ≥ batas.</p>
+    <div class="so-gulir"><table class="so-tabel" id="tbl-review"><thead><tr>${bisaAksi ? `<th><input type="checkbox" id="pilih-semua"></th>` : ""}<th>SKU</th><th class="k">Sistem</th><th class="k">Rak</th><th class="k">Gudang</th><th class="k">Hitung</th><th class="k">Selisih</th><th class="k">Gudang: sistem → hitung</th><th class="k">Nilai</th><th>Penghitung</th></tr></thead><tbody>
+      ${hit.map(({ i, sis, C, sel, sisG, selG, nilai }) => {
+        const besar = Math.abs(sel) >= batas || Math.abs(selG || 0) >= batas;
+        return `<tr data-beda="${sel !== 0 || (selG || 0) !== 0 ? 1 : 0}" data-besar="${besar ? 1 : 0}" class="${besar && (sel || selG) ? "so-merah" : ""}">
+        ${bisaAksi ? `<td><input type="checkbox" class="pilih" value="${i.id}"></td>` : ""}
+        <td><div class="mono">${esc(i.sku)}</div><div class="so-redup so-nama">${esc(i.nama || "")}</div>${i.catatan ? `<div class="so-redup">📝 ${esc(i.catatan)}</div>` : ""}</td>
+        <td class="k">${angka(sis)}${i.snap_tunda ? `<div class="so-redup">Raksa ${tanda(i.snap_tunda)}</div>` : ""}</td>
+        <td class="k">${angka(i.hitung_rak)}</td><td class="k">${i.sku_gudang ? angka(i.hitung_gudang) : "–"}</td><td class="k"><b>${angka(C)}</b></td>
+        <td class="k"><b class="${sel > 0 ? "ok" : sel < 0 ? "bad" : ""}">${tanda(sel)}</b></td>
+        <td class="k">${i.sku_gudang ? (i.g_ada_di_bs ? `${angka(sisG)} → ${angka(i.hitung_gudang)} <b class="${selG > 0 ? "ok" : selG < 0 ? "bad" : ""}">(${tanda(selG)})</b>` : `<span class="so-redup">tidak ada di BigSeller</span>`) : "–"}</td>
+        <td class="k">${rp(nilai)}</td>
+        <td class="so-redup">${esc(i.hitung_oleh || "")}${i.hitung_ke > 1 ? ` · hitung ke-${i.hitung_ke}` : ""}${(i.riwayat || []).length > 1 ? `<div>${i.riwayat.map((h) => `#${h.ke}: ${angka(h.rak)}${i.sku_gudang ? "+" + angka(h.gudang) : ""}`).join(" · ")}</div>` : ""}</td></tr>`; }).join("")}
+    </tbody></table></div>
+    ${bisaAksi ? `<div class="so-baris so-aksi">
+      <input class="so-in" id="cat-ulang" placeholder="Catatan untuk penghitung (opsional)">
+      <button class="so-btn" data-act="ulang">Minta hitung ulang SKU terpilih</button>
+      ${owner() ? `<button class="so-btn so-utama" data-act="setujui">Otorisasi & kirim ke BigSeller</button>` : `<span class="so-redup">Otorisasi hanya oleh pemilik.</span>`}</div>` : ""}
+  </div>`;
+}
+
+function bagianHasil(sesi, items) {
+  const ok = items.filter((i) => i.nol_ok && i.hitung_ke > 0);
+  const cocok = ok.filter((i) => i.cek_ok).length;
+  return `
+  ${sesi.status !== "MENGIRIM" ? `<div class="so-kartu ${sesi.status === "SELESAI" ? "ok" : "bad"}">
+    <b>${sesi.status === "SELESAI" ? "Stok BigSeller sudah sama dengan hasil hitung." : "Ada SKU yang belum sama — cek lalu kirim/cek ulang."}</b>
+    <p>${cocok} dari ${ok.length} SKU cocok. Diotorisasi ${esc(sesi.disetujui_nama || "")} · ${wib(sesi.disetujui_pada)}${sesi.selesai_pada ? ` · selesai ${wib(sesi.selesai_pada)}` : ""}.</p>
+    ${sesi.status === "PERLU_CEK" && owner() ? `<button class="so-btn so-utama" data-act="kirim-ulang">Kirim / cek ulang</button>` : ""}</div>` : ""}
+  <div class="so-kartu"><h2>Hasil per SKU</h2><div class="so-gulir"><table class="so-tabel"><thead><tr><th>SKU</th><th class="k">Hitung</th><th class="k">Penyesuaian</th><th class="k">BigSeller sekarang</th><th class="k">Gudang</th><th>Cek</th></tr></thead><tbody>
+    ${ok.map((i) => { const C = (i.hitung_rak || 0) + (i.hitung_gudang || 0); return `<tr><td class="mono">${esc(i.sku)}</td><td class="k">${angka(C)}</td><td class="k">${tanda(i.kirim_delta)}</td>
+      <td class="k">${angka(i.akhir_tersedia)}${i.akhir_tunda ? ` <span class="so-redup">+ Raksa ${tanda(i.akhir_tunda)}</span>` : ""}</td>
+      <td class="k">${i.sku_gudang ? `${angka(i.hitung_gudang)} (${tanda(i.kirim_g_delta)}) → ${angka(i.akhir_g)}` : "–"}</td>
+      <td>${i.cek_ok == null ? `<span class="so-redup">–</span>` : i.cek_ok ? `<span class="so-chip ok">cocok</span>` : `<span class="so-chip bad">${esc(i.cek_pesan || "beda")}</span>`}</td></tr>`; }).join("")}
+  </tbody></table></div></div>
+  ${bagianReview(sesi, items, false)}`;
+}
+
+function pasangSesi(sesi, items) {
+  const id = sesi.id;
+  const on = (act, fn) => $app.querySelectorAll(`[data-act="${act}"]`).forEach((b) => b.addEventListener("click", fn));
+  const judul = $app.querySelector("#judul");
+  if (judul && sesi.status === "DRAF") judul.addEventListener("change", () => aman(() => rpc("so_judul", { p_sesi: id, p_judul: judul.value }), "Judul disimpan"));
+  on("tambah", async () => {
+    const daftar = $app.querySelector("#sku-tempel").value.split(/[\s,;]+/).map((s) => s.trim()).filter(Boolean);
+    if (!daftar.length) return;
+    const r = await aman(() => rpc("so_tambah_sku", { p_sesi: id, p_sku: daftar }));
+    if (!r) return;
+    toast(`${r.masuk} SKU ditambahkan` + (r.sudah_ada.length ? `, ${r.sudah_ada.length} sudah ada` : "") + (r.di_sesi_lain.length ? `, ${r.di_sesi_lain.length} sedang di sesi SO lain (${r.di_sesi_lain.slice(0, 3).join(", ")}…)` : ""), r.di_sesi_lain.length > 0);
+    tampil();
+  });
+  $app.querySelectorAll("[data-hapus]").forEach((b) => b.addEventListener("click", async () => { if (await aman(() => rpc("so_hapus_item", { p_item: b.dataset.hapus })) !== undefined) tampil(); }));
+  on("uji", async () => { if (await aman(() => rpc("so_uji", { p_sesi: id }), "Robot diminta membaca stok (tidak mengubah BigSeller)")) tampil(); });
+  on("kunci", async () => {
+    const n = items.filter((i) => !i.nol_ok).length;
+    if (!(await konfirmasi("Ambil stok & kunci", `<p>Robot akan:</p><ol><li>Mengambil stok BigSeller ${n} SKU (stok sebelum SO).</li><li><b>Menolkan stok Tersedia</b> SKU itu di BigSeller (Pengurangan Stok), jadi produk tampak habis di toko sampai SO selesai.</li></ol><p>Pesanan yang sudah masuk tetap bisa diproses. Kalau sesi dibatalkan, robot mengembalikan stoknya.</p>`, "Kunci sekarang"))) return;
+    if (await aman(() => rpc("so_kunci", { p_sesi: id }), "Robot diminta mengunci stok")) tampil();
+  });
+  on("paket", async () => { if (await aman(() => rpc("so_paket_beres", { p_sesi: id }), "Dicatat") !== undefined) tampil(); });
+  on("selesai-hitung", async () => { if (await aman(() => rpc("so_selesai_hitung", { p_sesi: id }), "Masuk review") !== undefined) tampil(); });
+  const tbl = $app.querySelector("#tbl-review");
+  if (tbl) {
+    const saring = () => {
+      const v = $app.querySelector("#saring").value, b = Number($app.querySelector("#batas").value || 0);
+      localStorage.setItem("so-batas", String(b));
+      tbl.querySelectorAll("tbody tr").forEach((tr) => {
+        const td = tr.querySelectorAll("td.k b");
+        tr.hidden = v === "beda" ? tr.dataset.beda !== "1" : v === "besar" ? tr.dataset.besar !== "1" : false;
+      });
+    };
+    $app.querySelector("#saring").addEventListener("change", saring);
+    $app.querySelector("#batas").addEventListener("change", () => tampil());
+    saring();
+    $app.querySelector("#pilih-semua")?.addEventListener("change", (e) => tbl.querySelectorAll("tbody tr:not([hidden]) .pilih").forEach((c) => { c.checked = e.target.checked; }));
+  }
+  on("ulang", async () => {
+    const ids = [...$app.querySelectorAll(".pilih:checked")].map((c) => c.value);
+    if (!ids.length) return toast("Centang dulu SKU yang mau dihitung ulang", true);
+    if (await aman(() => rpc("so_hitung_ulang", { p_sesi: id, p_item: ids, p_catatan: $app.querySelector("#cat-ulang").value }), `${ids.length} SKU diminta hitung ulang`) !== undefined) tampil();
+  });
+  on("setujui", async () => {
+    const hit = items.filter((i) => i.nol_ok && i.hitung_ke > 0).map((i) => hitungBaris(i));
+    const beda = hit.filter((h) => h.sel !== 0 || (h.selG || 0) !== 0).length;
+    if (!(await konfirmasi("Otorisasi & kirim ke BigSeller", `<p>${hit.length} SKU akan disamakan dengan hasil hitung (${beda} SKU ada selisih).</p><p>Robot memasukkan stok hasil hitung ke BigSeller (Penambahan/Pengurangan Stok, harga satuan = modal BigSeller), lalu mengecek ulang. Stok Tersedia kembali normal dan produk bisa dijual lagi.</p>`, "Otorisasi & kirim"))) return;
+    if (await aman(() => rpc("so_setujui", { p_sesi: id }), "Robot diminta mengirim ke BigSeller")) tampil();
+  });
+  on("kirim-ulang", async () => { if (await aman(() => rpc("so_kirim_ulang", { p_sesi: id }), "Robot diminta mengirim/cek ulang")) tampil(); });
+  on("batal", async () => {
+    const adaNol = items.some((i) => i.nol_qty > 0);
+    if (!(await konfirmasi("Batalkan sesi SO?", adaNol ? `<p>Stok yang tadi dinolkan akan <b>dikembalikan</b> robot ke BigSeller (sebesar stok sebelum dikunci). Hasil hitung tidak dipakai.</p>` : `<p>Sesi ditutup tanpa mengubah BigSeller.</p>`, "Batalkan sesi", true))) return;
+    if (await aman(() => rpc("so_batal", { p_sesi: id }), "Sesi dibatalkan") !== undefined) tampil();
+  });
+}
+
+// ------------------------------------------------------------------ halaman hitung (buta; juga untuk karyawan di HP)
+async function halamanHitung(id) {
+  const { data: sesi } = await sb.from("so_sesi").select("id,nomor,judul,status,paket_beres_pada,paket_beres_oleh").eq("id", id).maybeSingle();
+  if (!sesi) { $app.innerHTML = `<div class="so-kosong">Sesi tidak ditemukan. <a href="#/">Kembali</a></div>`; return; }
+  if (sesi.status !== "MENGHITUNG") {
+    $app.innerHTML = `<a class="so-tautan" href="#/${bolehAtur() ? `s/${id}` : ""}">← Kembali</a><div class="so-kosong"><h2>${esc(sesi.nomor)} ${chip(sesi.status)}</h2><p>Sesi ini tidak sedang dihitung.</p></div>`;
+    return;
+  }
+  const robot = await rpc("so_robot_status", { p_sesi: id }).catch(() => null);
+  const rows = await rpc("so_daftar_hitung", { p_sesi: id }).catch((e) => { toast(e.message, true); return []; });
+  const filter = sessionStorage.getItem("so-filter") || "belum";
+  const cari = sessionStorage.getItem("so-cari") || "";
+  const tampilRows = rows.filter((r) => (filter === "semua" || (filter === "belum" ? !r.sudah : r.sudah)) &&
+    (!cari || (r.sku + " " + (r.nama || "") + " " + (r.rak || "")).toUpperCase().includes(cari.toUpperCase())));
+  const sudah = rows.filter((r) => r.sudah).length;
+  const kunciInput = !sesi.paket_beres_pada;
+  $app.innerHTML = `
+    <a class="so-tautan" href="#/${bolehAtur() ? `s/${id}` : ""}">← ${bolehAtur() ? "Kembali ke sesi" : "Semua sesi"}</a>
+    <div class="so-kepala"><div><h1>Hitung <span class="mono">${esc(sesi.nomor)}</span></h1><p class="so-redup">${esc(sesi.judul || "")}</p></div>
+      <div class="so-hitung-angka"><b>${sudah}</b>/${rows.length}<span>dihitung</span></div></div>
+    <div id="robot">${panelRobot(robot, sesi)}</div>
+    ${kunciInput ? `<div class="so-kartu warn"><b>Belum bisa input.</b> Pastikan dulu semua paket pesanan SKU ini sudah diambil dari rak, lalu tekan tombol di bawah.<div class="so-baris"><button class="so-btn so-utama" data-act="paket">Sudah, semua paket diambil</button></div></div>` : ""}
+    <div class="so-baris so-saring">
+      <input class="so-in" id="cari" placeholder="Cari SKU / nama / rak" value="${esc(cari)}">
+      ${["belum", "sudah", "semua"].map((f) => `<button class="so-btn so-kecil ${filter === f ? "so-aktif" : ""}" data-f="${f}">${{ belum: "Belum", sudah: "Sudah", semua: "Semua" }[f]}</button>`).join("")}
+    </div>
+    <div class="so-daftar-hitung">
+      ${tampilRows.map((r) => `<div class="so-kartu so-item ${r.sudah ? "sudah" : ""} ${r.minta_ulang ? "ulang" : ""}" data-id="${r.id}">
+        ${r.foto ? `<img class="so-foto" loading="lazy" src="${esc(r.foto)}" alt="">` : `<div class="so-foto"></div>`}
+        <div class="so-info"><div class="mono so-sku">${esc(r.sku)}</div><div class="so-redup so-nama">${esc(r.nama || "")}</div>
+          <div class="so-redup">Rak: ${esc(r.rak || "–")}${r.minta_ulang ? ` · <span class="so-chip warn">hitung ulang</span>` : r.sudah ? ` · <span class="so-chip ok">sudah</span>` : ""}</div></div>
+        <div class="so-isian">
+          <label>Rak<input class="so-in so-angka" type="number" inputmode="numeric" min="0" data-k="rak" value="${r.rak_saya ?? ""}" ${kunciInput ? "disabled" : ""}></label>
+          ${r.sku_gudang ? `<label>Gudang<input class="so-in so-angka" type="number" inputmode="numeric" min="0" data-k="gudang" value="${r.gudang_saya ?? ""}" ${kunciInput ? "disabled" : ""}></label>` : ""}
+          <button class="so-btn so-utama" data-simpan ${kunciInput ? "disabled" : ""}>${r.sudah ? "Ubah" : "Simpan"}</button>
+        </div></div>`).join("") || `<div class="so-kosong">${filter === "belum" && rows.length ? "Semua SKU sudah dihitung 🎉" : "Tidak ada SKU."}</div>`}
+    </div>`;
+  pasangRobot($app);
+  $app.querySelector('[data-act="paket"]')?.addEventListener("click", async () => { if (await aman(() => rpc("so_paket_beres", { p_sesi: id }), "Dicatat") !== undefined) tampil(); });
+  const c = $app.querySelector("#cari");
+  c.addEventListener("input", () => { sessionStorage.setItem("so-cari", c.value); clearTimeout(c._t); c._t = setTimeout(() => tampil().then(() => { const n = $app.querySelector("#cari"); n.focus(); n.setSelectionRange(n.value.length, n.value.length); }), 350); });
+  $app.querySelectorAll("[data-f]").forEach((b) => b.addEventListener("click", () => { sessionStorage.setItem("so-filter", b.dataset.f); tampil(); }));
+  $app.querySelectorAll(".so-item").forEach((el) => {
+    const simpan = async () => {
+      const rak = el.querySelector('[data-k="rak"]').value, gd = el.querySelector('[data-k="gudang"]');
+      if (rak === "" || (gd && gd.value === "")) return toast(gd ? "Isi jumlah rak dan gudang (boleh 0)" : "Isi jumlah di rak (boleh 0)", true);
+      const btn = el.querySelector("[data-simpan]"); btn.disabled = true;
+      const r = await aman(() => rpc("so_input", { p_item: el.dataset.id, p_rak: Number(rak), p_gudang: gd ? Number(gd.value) : 0 }));
+      btn.disabled = false;
+      if (r !== undefined) { el.classList.add("sudah"); el.classList.remove("ulang"); btn.textContent = "Ubah"; toast(`${el.querySelector(".so-sku").textContent} tersimpan`);
+        const n = $app.querySelector(".so-hitung-angka b"); if (n && !el.dataset.sdh) { el.dataset.sdh = 1; n.textContent = String(Number(n.textContent) + 1); } }
+    };
+    el.querySelector("[data-simpan]").addEventListener("click", simpan);
+    el.querySelectorAll("input").forEach((inp, i, all) => inp.addEventListener("keydown", (e) => { if (e.key === "Enter") { if (i < all.length - 1) all[i + 1].focus(); else simpan(); } }));
+    if (el.classList.contains("sudah")) el.dataset.sdh = 1;
+  });
+  if (robot && (robot.status === "ANTRE" || robot.status === "BERJALAN")) jadwal(6000);
+}
+
+mulai().catch((e) => { $app.innerHTML = `<div class="so-kosong">Gagal memuat: ${esc(e.message || e)}</div>`; });

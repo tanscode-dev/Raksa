@@ -188,9 +188,13 @@ function bagianDaftar(items) {
 function bagianDraf(sesi, items) {
   return `
   <div class="so-kartu"><h2>1. Pilih SKU</h2>
-    <p class="so-redup">Tempel / ketik SKU (satu per baris atau dipisah koma). SKU Gudang (GUDANG-…) otomatis ikut dihitung bersama SKU-nya: karyawan mengisi stok <b>rak</b> dan stok <b>gudang</b> terpisah, SKU = rak + gudang, SKU Gudang = gudang.</p>
-    <textarea class="so-in so-area" id="sku-tempel" rows="4" placeholder="CINFY-GOLD-C-15&#10;CINFY-GOLD-C-16&#10;…"></textarea>
-    <div class="so-baris"><button class="so-btn so-utama" data-act="tambah">Tambah SKU</button><span class="so-redup" id="sku-info"></span></div>
+    <p class="so-redup">Ketik kode SKU atau nama produk, lalu centang SKU yang mau dihitung (boleh banyak sekaligus). SKU Gudang (GUDANG-…) ikut otomatis: karyawan mengisi stok <b>rak</b> dan <b>gudang</b> terpisah.</p>
+    <div class="so-cari"><span class="so-cari-ik">⌕</span><input class="so-in" id="cari-sku" autocomplete="off" placeholder="Cari SKU atau nama, mis. CINFY-GOLD-C atau cincin infinity"></div>
+    <div id="hasil-sku"></div>
+    <div id="pilihan"></div>
+    <details class="so-tempel"><summary>Tempel daftar SKU sekaligus (dari Excel)</summary>
+      <textarea class="so-in so-area" id="sku-tempel" rows="4" placeholder="Satu SKU per baris&#10;CINFY-GOLD-C-15&#10;CINFY-GOLD-C-16"></textarea>
+      <button class="so-btn" data-act="tambah">Tambah dari daftar</button></details>
   </div>
   <div class="so-kartu"><div class="so-baris"><h2>SKU di sesi ini (${items.length})</h2></div>
     ${items.length ? `<table class="so-tabel"><thead><tr><th>SKU</th><th>SKU Gudang</th><th>Nama</th><th>Rak</th><th>BigSeller</th><th></th></tr></thead><tbody>
@@ -294,8 +298,9 @@ function pasangSesi(sesi, items) {
   const on = (act, fn) => $app.querySelectorAll(`[data-act="${act}"]`).forEach((b) => b.addEventListener("click", fn));
   const judul = $app.querySelector("#judul");
   if (judul && sesi.status === "DRAF") judul.addEventListener("change", () => aman(() => rpc("so_judul", { p_sesi: id, p_judul: judul.value }), "Judul disimpan"));
+  pasangPemilih(id);
   on("tambah", async () => {
-    const daftar = $app.querySelector("#sku-tempel").value.split(/[\s,;]+/).map((s) => s.trim()).filter(Boolean);
+    const daftar = $app.querySelector("#sku-tempel").value.split(/[\n\r\t,;]+/).map((s) => s.trim()).filter(Boolean);
     if (!daftar.length) return;
     const r = await aman(() => rpc("so_tambah_sku", { p_sesi: id, p_sku: daftar }));
     if (!r) return;
@@ -343,6 +348,67 @@ function pasangSesi(sesi, items) {
     if (!(await konfirmasi("Batalkan sesi SO?", adaNol ? `<p>Stok yang tadi dinolkan akan <b>dikembalikan</b> robot ke BigSeller (sebesar stok sebelum dikunci). Hasil hitung tidak dipakai.</p>` : `<p>Sesi ditutup tanpa mengubah BigSeller.</p>`, "Batalkan sesi", true))) return;
     if (await aman(() => rpc("so_batal", { p_sesi: id }), "Sesi dibatalkan") !== undefined) tampil();
   });
+}
+
+// ------------------------------------------------------------------ pemilih SKU (cari + centang banyak)
+const PILIH = new Map(); // kode -> { kode, nama, gudang }
+let HASIL = [];
+function pasangPemilih(sesiId) {
+  const inp = $app.querySelector("#cari-sku");
+  if (!inp) return;
+  const kotak = $app.querySelector("#hasil-sku"), tray = $app.querySelector("#pilihan");
+  const gambarPilihan = () => {
+    if (!PILIH.size) { tray.innerHTML = ""; return; }
+    tray.innerHTML = `<div class="so-tray"><div class="so-tray-k"><b>${PILIH.size} SKU dipilih</b><button class="so-tautan-btn" data-x="kosong">Kosongkan</button></div>
+      <div class="so-chips">${[...PILIH.values()].map((p) => `<span class="so-chip-sku"><span class="mono">${esc(p.kode)}</span>${p.gudang ? `<i title="${esc(p.gudang)}">+gudang</i>` : ""}<button data-buang="${esc(p.kode)}" aria-label="Hapus">×</button></span>`).join("")}</div>
+      <button class="so-btn so-utama" data-x="masuk">Tambah ${PILIH.size} SKU ke sesi</button></div>`;
+    tray.querySelectorAll("[data-buang]").forEach((b) => b.addEventListener("click", () => { PILIH.delete(b.dataset.buang); gambarPilihan(); gambarHasil(); }));
+    tray.querySelector('[data-x="kosong"]').addEventListener("click", () => { PILIH.clear(); gambarPilihan(); gambarHasil(); });
+    tray.querySelector('[data-x="masuk"]').addEventListener("click", async (e) => {
+      e.target.disabled = true;
+      const r = await aman(() => rpc("so_tambah_sku", { p_sesi: sesiId, p_sku: [...PILIH.keys()] }));
+      e.target.disabled = false;
+      if (!r) return;
+      toast(`${r.masuk} SKU ditambahkan` + (r.di_sesi_lain.length ? `, ${r.di_sesi_lain.length} sedang di sesi SO lain` : ""), r.di_sesi_lain.length > 0);
+      PILIH.clear(); HASIL = []; tampil();
+    });
+  };
+  const gambarHasil = () => {
+    const q = inp.value.trim();
+    if (q.length < 2) { kotak.innerHTML = q ? `<p class="so-redup so-pad">Ketik minimal 2 huruf…</p>` : ""; return; }
+    if (!HASIL.length) { kotak.innerHTML = `<p class="so-redup so-pad">Tidak ada SKU yang cocok dengan “${esc(q)}”.</p>`; return; }
+    const bisa = HASIL.filter((h) => !h.di_sesi && !h.sesi_lain);
+    const semua = bisa.length && bisa.every((h) => PILIH.has(h.kode));
+    kotak.innerHTML = `<div class="so-hasil"><label class="so-hasil-k"><input type="checkbox" id="pilih-hasil" ${semua ? "checked" : ""} ${bisa.length ? "" : "disabled"}> Pilih semua (${bisa.length})<span class="so-redup">${HASIL.length}${HASIL.length >= 100 ? "+" : ""} hasil${HASIL.length >= 100 ? " — perjelas pencarian untuk melihat lainnya" : ""}</span></label>
+      <div class="so-hasil-l">${HASIL.map((h) => { const kunci = h.di_sesi || h.sesi_lain;
+        return `<label class="so-hasil-b ${kunci ? "mati" : ""} ${PILIH.has(h.kode) ? "pilih" : ""}"><input type="checkbox" data-kode="${esc(h.kode)}" ${PILIH.has(h.kode) || h.di_sesi ? "checked" : ""} ${kunci ? "disabled" : ""}>
+          ${h.foto ? `<img src="${esc(h.foto)}" loading="lazy" alt="">` : `<span class="so-img-kosong"></span>`}
+          <span class="so-hasil-t"><span class="mono"><b>${esc(h.kode)}</b></span><span class="so-redup so-nama">${esc(h.nama || "")}</span></span>
+          <span class="so-hasil-i">${h.di_sesi ? `<span class="so-chip ok">sudah di sesi</span>` : h.sesi_lain ? `<span class="so-chip warn">di ${esc(h.sesi_lain)}</span>` : ""}${h.gudang ? `<span class="so-chip info" title="${esc(h.gudang)}">+ gudang</span>` : ""}<span class="so-redup">${esc(h.rak || "")}</span></span></label>`; }).join("")}</div></div>`;
+    kotak.querySelectorAll("[data-kode]").forEach((c) => c.addEventListener("change", () => {
+      const h = HASIL.find((x) => x.kode === c.dataset.kode);
+      if (c.checked) PILIH.set(h.kode, h); else PILIH.delete(h.kode);
+      c.closest(".so-hasil-b").classList.toggle("pilih", c.checked);
+      const sm = kotak.querySelector("#pilih-hasil"); if (sm) sm.checked = bisa.every((x) => PILIH.has(x.kode));
+      gambarPilihan();
+    }));
+    kotak.querySelector("#pilih-hasil")?.addEventListener("change", (e) => { bisa.forEach((h) => (e.target.checked ? PILIH.set(h.kode, h) : PILIH.delete(h.kode))); gambarHasil(); gambarPilihan(); });
+  };
+  let t, urut = 0;
+  inp.addEventListener("input", () => {
+    clearTimeout(t);
+    t = setTimeout(async () => {
+      const q = inp.value.trim(), ke = ++urut;
+      if (q.length < 2) { HASIL = []; return gambarHasil(); }
+      kotak.innerHTML = `<p class="so-redup so-pad">Mencari…</p>`;
+      const r = await rpc("so_cari_sku", { p_sesi: sesiId, p_q: q, p_batas: 100 }).catch((e) => { toast(e.message, true); return []; });
+      if (ke !== urut) return;
+      HASIL = r || []; gambarHasil();
+    }, 250);
+  });
+  inp.addEventListener("keydown", (e) => { if (e.key === "Escape") { inp.value = ""; HASIL = []; gambarHasil(); } });
+  gambarPilihan();
+  inp.focus();
 }
 
 // ------------------------------------------------------------------ halaman hitung (buta; juga untuk karyawan di HP)

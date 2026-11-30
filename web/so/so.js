@@ -67,7 +67,7 @@ function langkah(st) {
 }
 
 // ------------------------------------------------------------------ status
-const S = { akses: null, nama: "", timer: null };
+const S = { akses: null, nama: "", timer: null, capKirim: null };
 function rute() { const h = location.hash.replace(/^#\/?/, "").split("/"); return { sesi: h[0] === "s" ? h[1] : null, hitung: h[2] === "hitung" }; }
 window.addEventListener("hashchange", () => tampil());
 
@@ -92,7 +92,18 @@ async function tampil() {
   if (r.hitung) return halamanHitung(r.sesi);
   return halamanSesi(r.sesi);
 }
-function jadwal(ms) { clearTimeout(S.timer); S.timer = setTimeout(() => { if (!document.querySelector(".so-dlg") && !document.activeElement?.matches("input,textarea")) tampil(); else jadwal(ms); }, ms); }
+// perbarui otomatis; ditunda hanya bila ada dialog atau kolom yang sedang diisi (kolom kosong yang fokus tidak menghalangi)
+function jadwal(ms) {
+  clearTimeout(S.timer);
+  S.timer = setTimeout(async () => {
+    const el = document.activeElement;
+    const sibuk = document.querySelector(".so-dlg") || (el?.matches("input,textarea") && el.value !== "" && el.type !== "checkbox");
+    if (sibuk) return jadwal(ms);
+    const fokus = el?.id || null;
+    await tampil();
+    if (fokus) document.getElementById(fokus)?.focus({ preventScroll: true });
+  }, ms);
+}
 
 // ------------------------------------------------------------------ daftar sesi
 async function daftarSesi() {
@@ -131,16 +142,54 @@ function panelRobot(r, sesi) {
     <div class="so-baris"><b>Robot SO · ${esc(AKSI[r.aksi] || r.aksi)}</b><span class="so-chip ${r.status === "GAGAL" ? "bad" : jalan ? "info" : "ok"}">${{ ANTRE: "Menunggu GitHub…", BERJALAN: "Berjalan", BERHASIL: "Selesai", GAGAL: "Gagal" }[r.status]}</span>
       ${jalan ? `<span class="so-putar"></span>` : ""}<span class="so-redup">${wib(r.mulai || r.dibuat)}</span>
       ${r.log_url && bolehAtur() ? `<a class="so-tautan" href="${esc(r.log_url)}" target="_blank" rel="noopener">Log GitHub</a>` : ""}</div>
-    ${r.captcha ? `<div class="so-captcha"><p><b>BigSeller minta kode captcha.</b> Ketik huruf/angka di gambar:</p><img src="${esc(r.captcha)}" alt="captcha"><div class="so-baris"><input class="so-in" id="cap-kode" autocomplete="off" maxlength="12" placeholder="Kode"><button class="so-btn so-utama" data-act="captcha" data-id="${r.id}">Kirim kode</button></div></div>` : ""}
-    ${r.hasil ? `<p class="so-hasil">${esc(r.hasil)}</p>` : jalan ? `<p class="so-redup">Robot biasanya mulai 1–2 menit setelah diminta. Halaman ini diperbarui sendiri.</p>` : ""}
+    ${r.captcha && S.capKirim && S.capKirim.id === r.id && S.capKirim.img === r.captcha ? `<p class="so-info-tunggu"><span class="so-putar"></span> <b>Kode diterima.</b> Robot sedang login ke BigSeller… (biasanya kurang dari 30 detik)</p>`
+      : r.captcha ? `<div class="so-captcha"><p><b>BigSeller minta kode captcha.</b> ${S.capKirim && S.capKirim.id === r.id ? `<span class="so-chip bad">Kode tadi salah</span> Ketik kode di gambar baru:` : "Ketik huruf/angka di gambar:"}</p><img src="${esc(r.captcha)}" alt="captcha"><div class="so-baris"><input class="so-in" id="cap-kode" autocomplete="off" maxlength="12" placeholder="Kode"><button class="so-btn so-utama" data-act="captcha" data-id="${r.id}">Kirim kode</button></div></div>` : ""}
+    ${r.hasil && !(r.captcha && S.capKirim && S.capKirim.img === r.captcha) ? `<p class="so-hasil">${esc(r.hasil)}</p>` : jalan ? `<p class="so-redup">${tahapRobot(r)}</p>` : ""}
+    ${jalan ? `<p class="so-redup">${perkiraan(r, sesi)} Halaman ini diperbarui sendiri.</p>` : ""}
     ${r.log && bolehAtur() ? `<details><summary>Catatan robot</summary><pre class="so-log">${esc(r.log)}</pre></details>` : ""}
   </div>`;
+}
+// tahap robot dari catatan terakhirnya
+function tahapRobot(r) {
+  if (r.status === "ANTRE") return "Menunggu GitHub menyalakan robot (biasanya 30–60 detik)…";
+  const akhir = (r.log || "").trim().split("\n").pop() || "";
+  if (!r.captcha && /Menunggu kode captcha/.test(akhir)) return "<b>Kode diterima.</b> Robot sedang login ke BigSeller…";
+  return akhir ? "Sedang: " + esc(akhir.replace(/^\d\d:\d\d:\d\d\s*/, "")) : "Robot sudah jalan, membuka BigSeller…";
+}
+// perkiraan lama robot (tanpa menunggu captcha): ±1 menit nyala + baca 25 SKU per ±2 detik + impor stok bila ada
+function perkiraan(r, sesi) {
+  const n = Number(S.jumlahSku || 0) || 1;
+  const detik = 60 + Math.ceil((n * 2) / 25) * 2 + (r.aksi === "UJI" ? 0 : 120);
+  const mulai = new Date(r.mulai || r.dibuat).getTime();
+  const sisa = Math.max(0, Math.round((mulai + detik * 1000 - Date.now()) / 1000));
+  const total = detik < 90 ? `±${detik} detik` : `±${Math.ceil(detik / 60)} menit`;
+  return r.captcha ? `Perkiraan ${total} untuk ${n} SKU, dihitung setelah kode captcha diisi.`
+    : sisa > 0 ? `Perkiraan ${total} untuk ${n} SKU (sisa ±${sisa < 90 ? sisa + " detik" : Math.ceil(sisa / 60) + " menit"}).` : `Perkiraan ${total} untuk ${n} SKU — sebentar lagi.`;
+}
+// hasil "Uji baca stok" dibaca dari catatan robot
+function hasilUji(r) {
+  const m = new Map();
+  if (!r || r.aksi !== "UJI" || r.status !== "BERHASIL") return m;
+  for (const baris of (r.log || "").split("\n")) {
+    const t = baris.replace(/^\d\d:\d\d:\d\d\s*/, "");
+    const a = t.match(/^([^:|]+): on hand (-?\d+), teralokasi (-?\d+), tersedia (-?\d+)(\s*\(SKU KOMBINASI\))?/);
+    const b = t.match(/^([^:|]+): TIDAK ADA di BigSeller/);
+    const gd = t.match(/\|\s*([^:]+): (?:tersedia (-?\d+)|TIDAK ADA)/);
+    const sku = (a || b || [])[1];
+    if (!sku) continue;
+    m.set(sku.trim().toUpperCase(), a ? { onhand: +a[2], alokasi: +a[3], tersedia: +a[4], kombinasi: !!a[5], g: gd ? (gd[2] != null ? +gd[2] : null) : undefined, gAda: gd ? gd[2] != null : undefined }
+      : { tidak: true, g: gd ? (gd[2] != null ? +gd[2] : null) : undefined, gAda: gd ? gd[2] != null : undefined });
+  }
+  m.waktu = r.selesai; return m;
 }
 function pasangRobot(el) {
   el.querySelector('[data-act="captcha"]')?.addEventListener("click", async (e) => {
     const kode = el.querySelector("#cap-kode").value.trim();
     if (!kode) return;
-    if (await aman(() => rpc("so_captcha", { p_robot: e.target.dataset.id, p_kode: kode }), "Kode dikirim ke robot") !== undefined) tampil();
+    const img = el.querySelector(".so-captcha img")?.getAttribute("src");
+    e.target.disabled = true; e.target.textContent = "Mengirim…";
+    if (await aman(() => rpc("so_captcha", { p_robot: e.target.dataset.id, p_kode: kode }), "Kode diterima, robot sedang login") !== undefined) { S.capKirim = { id: e.target.dataset.id, img }; tampil(); }
+    else { e.target.disabled = false; e.target.textContent = "Kirim kode"; }
   });
   el.querySelector("#cap-kode")?.addEventListener("keydown", (e) => { if (e.key === "Enter") el.querySelector('[data-act="captcha"]').click(); });
 }
@@ -156,8 +205,10 @@ async function halamanSesi(id) {
     sb.from("so_log").select("oleh,aksi,pada").eq("sesi_id", id).order("pada", { ascending: false }).limit(50).then((r) => r.data || []),
   ]);
   const st = sesi.status;
+  S.jumlahSku = items.length;
+  if (!robot || !robot.captcha) S.capKirim = null;
   let isi = "";
-  if (st === "DRAF") isi = bagianDraf(sesi, items);
+  if (st === "DRAF") isi = bagianDraf(sesi, items, hasilUji(robot));
   else if (st === "MENGHITUNG") isi = bagianHitung(sesi, items);
   else if (st === "REVIEW") isi = bagianReview(sesi, items, true);
   else if (["SELESAI", "PERLU_CEK", "MENGIRIM"].includes(st)) isi = bagianHasil(sesi, items);
@@ -185,7 +236,7 @@ function bagianDaftar(items) {
     ${items.map((i) => `<tr><td class="mono">${esc(i.sku)}</td><td class="mono">${esc(i.sku_gudang || "–")}</td><td>${esc(i.nama || "–")}</td><td>${esc(i.rak || "–")}</td></tr>`).join("")}</tbody></table></div>`;
 }
 
-function bagianDraf(sesi, items) {
+function bagianDraf(sesi, items, uji = new Map()) {
   return `
   <div class="so-kartu"><h2>1. Pilih SKU</h2>
     <p class="so-redup">Ketik kode SKU atau nama produk, lalu centang SKU yang mau dihitung (boleh banyak sekaligus). SKU Gudang (GUDANG-…) ikut otomatis: karyawan mengisi stok <b>rak</b> dan <b>gudang</b> terpisah.</p>
@@ -197,9 +248,9 @@ function bagianDraf(sesi, items) {
       <button class="so-btn" data-act="tambah">Tambah dari daftar</button></details>
   </div>
   <div class="so-kartu"><div class="so-baris"><h2>SKU di sesi ini (${items.length})</h2></div>
-    ${items.length ? `<table class="so-tabel"><thead><tr><th>SKU</th><th>SKU Gudang</th><th>Nama</th><th>Rak</th><th>BigSeller</th><th></th></tr></thead><tbody>
+    ${items.length ? `<table class="so-tabel"><thead><tr><th>SKU</th><th>SKU Gudang</th><th>Nama</th><th>Rak</th><th>Stok BigSeller${uji.size ? ` <span class="so-redup">(uji ${wib(uji.waktu)})</span>` : ""}</th><th></th></tr></thead><tbody>
       ${items.map((i) => `<tr><td class="mono">${esc(i.sku)}</td><td class="mono">${esc(i.sku_gudang || "–")}</td><td class="so-nama">${esc(i.nama || "(tidak ada di Katalog)")}</td><td>${esc(i.rak || "–")}</td>
-        <td>${i.ada_di_bs == null ? `<span class="so-redup">belum dicek</span>` : i.ada_di_bs ? `<span class="so-chip ok">ada</span>` : `<span class="so-chip bad">tidak ada</span>`}${i.sku_gudang && i.g_ada_di_bs === false ? ` <span class="so-chip bad">gudang tidak ada</span>` : ""}</td>
+        <td>${selUji(i, uji.get(String(i.sku).toUpperCase()))}</td>
         <td><button class="so-btn so-kecil" data-hapus="${i.id}">Hapus</button></td></tr>`).join("")}</tbody></table>` : `<p class="so-redup">Belum ada SKU.</p>`}
   </div>
   ${items.length ? `<div class="so-kartu"><h2>2. Ambil stok & kunci</h2>
@@ -207,6 +258,12 @@ function bagianDraf(sesi, items) {
     <div class="so-baris"><button class="so-btn so-utama" data-act="kunci">Ambil stok & kunci ${items.length} SKU</button><button class="so-btn" data-act="uji">Uji baca stok saja</button></div></div>` : ""}`;
 }
 
+function selUji(i, u) {
+  const status = i.ada_di_bs == null ? `<span class="so-redup">belum dicek</span>` : i.ada_di_bs ? `<span class="so-chip ok">ada</span>` : `<span class="so-chip bad">tidak ada</span>`;
+  const gTidak = i.sku_gudang && i.g_ada_di_bs === false ? ` <span class="so-chip bad">gudang tidak ada</span>` : "";
+  if (!u || u.tidak) return status + gTidak;
+  return `<div class="so-uji"><span>On hand <b>${angka(u.onhand)}</b></span><span>Teralokasi <b>${angka(u.alokasi)}</b></span><span>Tersedia <b>${angka(u.tersedia)}</b></span>${i.sku_gudang ? `<span>Gudang <b>${u.g == null ? "–" : angka(u.g)}</b></span>` : ""}</div>${u.kombinasi ? ` <span class="so-chip bad">SKU kombinasi</span>` : ""}${gTidak}`;
+}
 function bagianHitung(sesi, items) {
   const gagal = items.filter((i) => !i.nol_ok);
   const ok = items.filter((i) => i.nol_ok);

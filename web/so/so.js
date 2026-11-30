@@ -79,7 +79,7 @@ async function mulai() {
   const { data: { session } } = await sb.auth.getSession();
   if (!session) { $app.innerHTML = `<div class="so-kosong"><h2>Stock Opname</h2><p>Silakan masuk Business Manager dulu.</p><p><a class="so-btn so-utama" href="/login?next=/raksa/so/">Masuk</a></p></div>`; return; }
   S.akses = await rpc("so_akses").catch(() => null);
-  if (!S.akses) { $app.innerHTML = `<div class="so-kosong"><h2>Stock Opname</h2><p>Akun ini belum punya akses Raksa untuk usaha Dunia Gelang. Minta pemilik memberi peran Raksa di Business Manager.</p></div>`; return; }
+  if (!S.akses) { $app.innerHTML = `<div class="so-kosong"><h2>Stock Opname</h2><p>Akun ini belum punya hak <b>Stock Opname</b>. Minta pemilik mencentang Stock Opname (Input hitungan / Atur sesi / Otorisasi) di Business Manager → Pengguna &amp; Akses.</p></div>`; return; }
   tampil();
 }
 const bolehAtur = () => S.akses === "OWNER" || S.akses === "ADMIN";
@@ -117,8 +117,8 @@ async function daftarSesi() {
   const aktif = data.filter((s) => !["SELESAI", "BATAL"].includes(s.status));
   $app.innerHTML = `
     <div class="so-kepala"><div><h1>Stock Opname</h1><p class="so-redup">Hitung stok fisik per SKU, cocokkan dengan BigSeller, lalu robot menyamakan stok BigSeller setelah diotorisasi pemilik.</p></div>
-      ${bolehAtur() ? `<button class="so-btn so-utama" data-act="baru">+ Sesi SO baru</button>` : ""}</div>
-    ${!data.length ? `<div class="so-kosong"><p>Belum ada sesi SO.</p>${bolehAtur() ? `<p class="so-redup">Mulai dengan <b>Sesi SO baru</b>, lalu pilih SKU yang mau dihitung.</p>` : ""}</div>` : `
+      <button class="so-btn so-utama" data-act="baru">+ Sesi SO baru</button></div>
+    ${!data.length ? `<div class="so-kosong"><p>Belum ada sesi SO.</p><p class="so-redup">Mulai dengan <b>Sesi SO baru</b>, lalu pilih SKU yang mau dihitung.</p></div>` : `
     <div class="so-kartu"><table class="so-tabel"><thead><tr><th>Nomor</th><th>Judul</th><th>Status</th>${bolehAtur() ? `<th class="k">SKU</th>` : ""}<th>Dibuat</th></tr></thead><tbody>
       ${data.map((s) => `<tr class="so-klik" data-buka="${s.id}"><td class="mono">${esc(s.nomor)}</td><td>${esc(s.judul || "–")}</td><td>${chip(s.status)}</td>${bolehAtur() ? `<td class="k">${angka(jumlah[s.id] || 0)}</td>` : ""}<td class="so-redup">${wib(s.dibuat)}<br>${esc(s.dibuat_nama || "")}</td></tr>`).join("")}
     </tbody></table></div>`}`;
@@ -198,10 +198,10 @@ function pasangRobot(el) {
 async function halamanSesi(id) {
   const { data: sesi } = await sb.from("so_sesi").select("*").eq("id", id).maybeSingle();
   if (!sesi) { $app.innerHTML = `<div class="so-kosong">Sesi tidak ditemukan. <a href="#/">Kembali</a></div>`; return; }
-  if (!bolehAtur()) { location.hash = `#/s/${id}/hitung`; return; }
+  if (!bolehAtur() && sesi.status !== "DRAF") { location.hash = `#/s/${id}/hitung`; return; }
   const [robot, items, logs] = await Promise.all([
     rpc("so_robot_status", { p_sesi: id }).catch(() => null),
-    rpc("so_review", { p_sesi: id }).catch(() => []),
+    rpc(bolehAtur() ? "so_review" : "so_daftar_draf", { p_sesi: id }).catch(() => []),
     sb.from("so_log").select("oleh,aksi,pada").eq("sesi_id", id).order("pada", { ascending: false }).limit(50).then((r) => r.data || []),
   ]);
   const st = sesi.status;
@@ -253,7 +253,8 @@ function bagianDraf(sesi, items, uji = new Map()) {
         <td>${selUji(i, uji.get(String(i.sku).toUpperCase()))}</td>
         <td><button class="so-btn so-kecil" data-hapus="${i.id}">Hapus</button></td></tr>`).join("")}</tbody></table>` : `<p class="so-redup">Belum ada SKU.</p>`}
   </div>
-  ${items.length ? `<div class="so-kartu"><h2>2. Ambil stok & kunci</h2>
+  ${items.length && !bolehAtur() ? `<div class="so-kartu info"><h2>2. Kunci stok</h2><p>SKU sudah dipilih. Mengambil stok & mengunci (mengosongkan stok Tersedia di BigSeller) hanya oleh pemilik atau yang berwenang. Setelah dikunci, kamu bisa mulai menghitung.</p></div>` : ""}
+  ${items.length && bolehAtur() ? `<div class="so-kartu"><h2>2. Ambil stok & kunci</h2>
     <p>Robot mengambil stok BigSeller SKU-SKU ini (disimpan sebagai stok sebelum SO), lalu <b>menolkan stok Tersedia</b> lewat Pengurangan Stok supaya tidak ada pesanan baru selama dihitung. Pesanan yang sudah masuk tetap bisa diproses.</p>
     <div class="so-baris"><button class="so-btn so-utama" data-act="kunci">Ambil stok & kunci ${items.length} SKU</button><button class="so-btn" data-act="uji">Uji baca stok saja</button></div></div>` : ""}`;
 }
@@ -473,7 +474,17 @@ async function halamanHitung(id) {
   const { data: sesi } = await sb.from("so_sesi").select("id,nomor,judul,status,paket_beres_pada,paket_beres_oleh").eq("id", id).maybeSingle();
   if (!sesi) { $app.innerHTML = `<div class="so-kosong">Sesi tidak ditemukan. <a href="#/">Kembali</a></div>`; return; }
   if (sesi.status !== "MENGHITUNG") {
-    $app.innerHTML = `<a class="so-tautan" href="#/${bolehAtur() ? `s/${id}` : ""}">← Kembali</a><div class="so-kosong"><h2>${esc(sesi.nomor)} ${chip(sesi.status)}</h2><p>Sesi ini tidak sedang dihitung.</p></div>`;
+    const KET = {
+      DRAF: "SKU sedang dipilih. Hitung dimulai setelah stok dikunci oleh pemilik / yang berwenang.",
+      MENGUNCI: "Stok sedang dikunci robot. Tunggu sebentar, halaman ini diperbarui sendiri.",
+      REVIEW: "Hasil hitungan sudah dikirim dan sedang dicek pemilik. Tidak bisa diubah lagi, kecuali dikembalikan untuk dihitung ulang.",
+      MENGIRIM: "Hasil sudah disetujui dan sedang dikirim ke BigSeller.",
+      SELESAI: "Selesai. Stok BigSeller sudah disamakan dengan hasil hitungan.",
+      PERLU_CEK: "Hasil sudah disetujui; pengiriman ke BigSeller sedang dicek pemilik.",
+      MEMBATALKAN: "Sesi sedang dibatalkan.", BATAL: "Sesi ini dibatalkan.",
+    };
+    $app.innerHTML = `<a class="so-tautan" href="#/${bolehAtur() ? `s/${id}` : ""}">← Kembali</a><div class="so-kosong"><h2>${esc(sesi.nomor)} ${chip(sesi.status)}</h2><p>${KET[sesi.status] || "Sesi ini tidak sedang dihitung."}</p>${sesi.status === "DRAF" ? `<p><a class="so-btn" href="#/s/${id}">Lihat / pilih SKU</a></p>` : ""}</div>`;
+    if (["MENGUNCI", "MENGIRIM", "MEMBATALKAN"].includes(sesi.status)) jadwal(8000);
     return;
   }
   const robot = await rpc("so_robot_status", { p_sesi: id }).catch(() => null);
@@ -484,12 +495,15 @@ async function halamanHitung(id) {
     (!cari || (r.sku + " " + (r.nama || "") + " " + (r.rak || "")).toUpperCase().includes(cari.toUpperCase())));
   const sudah = rows.filter((r) => r.sudah).length;
   const kunciInput = !sesi.paket_beres_pada;
+  const siapKirim = rows.length > 0 && rows.every((r) => r.sudah && !r.minta_ulang);
   $app.innerHTML = `
     <a class="so-tautan" href="#/${bolehAtur() ? `s/${id}` : ""}">← ${bolehAtur() ? "Kembali ke sesi" : "Semua sesi"}</a>
     <div class="so-kepala"><div><h1>Hitung <span class="mono">${esc(sesi.nomor)}</span></h1><p class="so-redup">${esc(sesi.judul || "")}</p></div>
       <div class="so-hitung-angka"><b>${sudah}</b>/${rows.length}<span>dihitung</span></div></div>
     <div id="robot">${panelRobot(robot, sesi)}</div>
     ${kunciInput ? `<div class="so-kartu warn"><b>Belum bisa input.</b> Pastikan dulu semua paket pesanan SKU ini sudah diambil dari rak, lalu tekan tombol di bawah.<div class="so-baris"><button class="so-btn so-utama" data-act="paket">Sudah, semua paket diambil</button></div></div>` : ""}
+    ${!kunciInput ? `<div class="so-kartu ${siapKirim ? "ok" : ""}"><div class="so-baris"><div><b>Kirim hasil ke pemilik</b><p class="so-redup">${siapKirim ? "Semua SKU sudah dihitung. Setelah dikirim, hasil tidak bisa diubah lagi kecuali dikembalikan untuk dihitung ulang." : `Bisa dikirim setelah semua SKU dihitung (${rows.length - sudah} lagi).`}</p></div>
+      <button class="so-btn so-utama" data-act="kirim-hasil" ${siapKirim ? "" : "disabled"}>Kirim hasil</button></div></div>` : ""}
     <div class="so-baris so-saring">
       <input class="so-in" id="cari" placeholder="Cari SKU / nama / rak" value="${esc(cari)}">
       ${["belum", "sudah", "semua"].map((f) => `<button class="so-btn so-kecil ${filter === f ? "so-aktif" : ""}" data-f="${f}">${{ belum: "Belum", sudah: "Sudah", semua: "Semua" }[f]}</button>`).join("")}
@@ -506,6 +520,10 @@ async function halamanHitung(id) {
         </div></div>`).join("") || `<div class="so-kosong">${filter === "belum" && rows.length ? "Semua SKU sudah dihitung 🎉" : "Tidak ada SKU."}</div>`}
     </div>`;
   pasangRobot($app);
+  $app.querySelector('[data-act="kirim-hasil"]')?.addEventListener("click", async () => {
+    if (!(await konfirmasi("Kirim hasil hitungan?", `<p>${rows.length} SKU akan dikirim ke pemilik untuk dicek.</p><p>Setelah dikirim, hasil <b>tidak bisa diubah lagi</b>, kecuali dikembalikan untuk dihitung ulang.</p>`, "Kirim hasil"))) return;
+    if (await aman(() => rpc("so_selesai_hitung", { p_sesi: id }), "Hasil terkirim, menunggu dicek pemilik") !== undefined) tampil();
+  });
   $app.querySelector('[data-act="paket"]')?.addEventListener("click", async () => { if (await aman(() => rpc("so_paket_beres", { p_sesi: id }), "Dicatat") !== undefined) tampil(); });
   const c = $app.querySelector("#cari");
   c.addEventListener("input", () => { sessionStorage.setItem("so-cari", c.value); clearTimeout(c._t); c._t = setTimeout(() => tampil().then(() => { const n = $app.querySelector("#cari"); n.focus(); n.setSelectionRange(n.value.length, n.value.length); }), 350); });

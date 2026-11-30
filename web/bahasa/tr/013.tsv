@@ -1,0 +1,288 @@
+*GTIN (SKU atau GTIN Wajib Diisi)	*GTIN (SKU or GTIN required)	*GTIN（SKU 或 GTIN 必填）
+*Nomor SKU	*SKU No.	*SKU 编号
+. Label hanya berlaku sekali.	. Each label can only be used once.	。每个标签只能使用一次。
+Ada SKU berbeda yang kecampur di pack ini?	Is a different SKU mixed into this pack?	此包中混入了其他 SKU 吗？
+Akses Owner / Full akses melihat dan mengerjakan semua. Admin menginput kasus dan upload. Karyawan hanya melihat Pending dan dendanya sendiri.	Owner / Full access sees and does everything. Admins enter cases and upload. Employees only see Pending and their own fines.	所有者／完全权限可查看并处理全部。管理员录入案件与上传。员工只能查看待处理与本人罚款。
+Akun Login	Login accounts	登录账号
+Alasan tolak/batal	Reject/cancel reason	驳回／取消原因
+Arahkan kamera ke barcode / QR resi	Point the camera at the waybill barcode / QR	将相机对准运单条码／二维码
+Barang rusak: −qty	Damaged item: −qty	损坏商品：−数量
+Belum ada di Master Karyawan	Not in Employee master yet	尚未在员工主数据中
+Belum bisa disetujui: data pesanan belum diupload ulang sejak retur dicatat. Cek dulu di BigSeller (Pesanan → Kelola Purna Jual → Stock-In/Retur) bahwa pesanan ini tidak ada pengajuan / tidak di-Stock-In, atau tunggu upload berikutnya.	Can't approve yet: order data hasn't been re-uploaded since the return was recorded. First check in BigSeller (Orders → After-sales → Stock-In/Returns) that this order has no request / wasn't stocked in, or wait for the next upload.	暂无法批准：登记退货后尚未重新上传订单数据。请先在 BigSeller（订单 → 售后管理 → 入库／退货）确认此订单无申请／未入库，或等待下次上传。
+Bukan barang toko: tidak masuk stok. Di BigSeller pilih “Semua Tidak Ditambahkan ke Stok”.	Not a store item: not added to stock. In BigSeller choose “None added to stock”.	非本店商品：不计入库存。在 BigSeller 中选择“全部不加入库存”。
+Cari SKU kombinasi atau SKU tunggal…	Search bundle or single SKU…	搜索组合 SKU 或单品 SKU…
+Cek BigSeller dulu ·	Check BigSeller first ·	先核查 BigSeller ·
+Cek CCTV packing	Check packing CCTV	查看打包监控
+Di iPhone, pasang Raksa dulu ke Layar Utama (Safari → Bagikan → Tambahkan ke Layar Utama), buka dari ikon Raksa, lalu aktifkan notifikasi di sini.	On iPhone, first add Raksa to the Home Screen (Safari → Share → Add to Home Screen), open it from the Raksa icon, then turn on notifications here.	在 iPhone 上，请先将 Raksa 添加到主屏幕（Safari → 分享 → 添加到主屏幕），从 Raksa 图标打开，然后在此开启通知。
+Diambil dari Master Data → Karyawan	Taken from Master data → Employees	取自 主数据 → 员工
+Diganti di BigSeller · tanpa denda	Replaced in BigSeller · no fine	已在 BigSeller 替换 · 无罚款
+Dihitung picker	Counted by picker	拣货员已清点
+Diterima owner — denda dibatalkan.	Accepted by owner — fine cancelled.	所有者已接受 — 罚款已取消。
+Diterima sebagian — denda dikoreksi owner.	Partly accepted — fine corrected by owner.	部分接受 — 所有者已更正罚款。
+Ditolak owner — denda tetap berlaku.	Rejected by owner — fine still applies.	所有者已驳回 — 罚款仍有效。
+Draft otomatis dari export BigSeller (SKU ≠ SKU Gudang)	Auto draft from BigSeller export (SKU ≠ warehouse SKU)	根据 BigSeller 导出自动生成草稿（SKU ≠ 仓库 SKU）
+File dari robot diproses otomatis saat Raksa dibuka oleh Owner atau Admin. Pesanan yang sama tidak akan tercatat dobel.	Robot files are processed automatically when Raksa is opened by an owner or admin. The same order won't be recorded twice.	所有者或管理员打开 Raksa 时会自动处理机器人文件，同一订单不会重复记录。
+Gagal menyimpan · mencoba lagi	Save failed · retrying	保存失败 · 正在重试
+Hasilkan 2 file impor stok sesuai template BigSeller (sheet “SKU”). Satu set file untuk satu gudang, tidak dipisah per platform.	Generate 2 stock import files using the BigSeller template (sheet “SKU”). One set per warehouse, not split by platform.	按 BigSeller 模板（“SKU”工作表）生成 2 个库存导入文件。每个仓库一套，不按平台拆分。
+Huruf kecil, angka, titik. Dipakai saat masuk.	Lowercase letters, numbers, dots. Used to sign in.	小写字母、数字、点，用于登录。
+Jadwal: Senin–Sabtu pukul 09.00 dan 13.00 WIB (pesanan 3 hari terakhir) · Minggu pukul 10.00 WIB (30 hari terakhir, memperbarui status pesanan lama)	Schedule: Mon–Sat at 09:00 and 13:00 WIB (last 3 days of orders) · Sun at 10:00 WIB (last 30 days, updating old order statuses)	计划：周一至周六 09:00 和 13:00（WIB，最近 3 天订单）· 周日 10:00（WIB，最近 30 天，更新旧订单状态）
+Jalankan otomatis Senin–Sabtu 19.00 WIB	Run automatically Mon–Sat 19:00 WIB	周一至周六 19:00（WIB）自动运行
+Jalankan sekarang di GitHub	Run now on GitHub	立即在 GitHub 运行
+Jenis sumber	Source type	来源类型
+Kamera scan belum didukung browser ini. Ketik atau tempel nomornya di bawah, atau pakai alat scan barcode USB.	This browser doesn't support camera scanning yet. Type or paste the number below, or use a USB barcode scanner.	此浏览器暂不支持相机扫描。请在下方输入或粘贴编号，或使用 USB 扫码枪。
+Kamera tidak bisa dibuka (izin ditolak atau tidak ada kamera). Ketik nomornya di bawah.	Can't open the camera (permission denied or no camera). Type the number below.	无法打开相机（权限被拒绝或没有相机），请在下方输入编号。
+Kasus dengan peringatan crosscheck (⚠️)	Cases with cross-check warnings (⚠️)	有交叉核对提醒的案件（⚠️）
+Kasus dengan tanda ⚠️	Cases marked ⚠️	带 ⚠️ 标记的案件
+Kode Pos	Postcode	邮编
+Konfirmasi manual (denda PIC rak) · menunggu data	Manual confirmation (shelf PIC fine) · awaiting data	手动确认（货架负责人罚款）· 等待数据
+Konfirmasi · salah kirim · retur · rusak	Confirmation · wrong item · return · damaged	确认 · 错发 · 退货 · 损坏
+Lihat di BigSeller: Pesanan → Kelola Purna Jual → Stock-In/Retur.	See in BigSeller: Orders → After-sales → Stock-In/Returns.	在 BigSeller 查看：订单 → 售后管理 → 入库／退货。
+Lihat semua riwayat Robot 1 →	See all Robot 1 history →	查看机器人 1 全部记录 →
+Lihat semua riwayat Robot 2 →	See all Robot 2 history →	查看机器人 2 全部记录 →
+Link Foto	Photo link	照片链接
+Link foto	Photo link	照片链接
+Link video/foto packing	Packing video/photo link	打包视频／照片链接
+Marketplace	Marketplace	平台
+Mati: menu “Denda Saya” ditutup untuk semua orang (denda tetap dihitung, hanya owner / full akses yang bisa lihat). Hidup: mengikuti pengaturan per orang di Master Data → Karyawan.	Off: the “My fines” menu is closed for everyone (fines are still calculated; only owner / full access can see). On: follows each person's setting in Master data → Employees.	关闭：所有人的“我的罚款”菜单都关闭（罚款照常计算，仅所有者／完全权限可见）。开启：按 主数据 → 员工 中每人的设置。
+Mem-parsing kolom & membuang data pribadi…	Parsing columns & removing personal data…	正在解析列并移除个人数据…
+Memasukkan pesanan ke Raksa…	Adding orders to Raksa…	正在将订单录入 Raksa…
+Mengirim penambahan & pengurangan stok yang Siap impor ke BigSeller setiap Senin–Sabtu pukul 19.00 WIB. Hari tanpa stok untuk dikirim dilewati.	Sends ready-to-import stock increases & decreases to BigSeller every Mon–Sat at 19:00 WIB. Days with nothing to send are skipped.	每周一至周六 19:00（WIB）将待导入的库存增减发送到 BigSeller，无需发送的日子会跳过。
+Minimal 6 karakter. Berikan langsung ke orangnya, lalu minta ia menggantinya.	At least 6 characters. Give it to the person directly, then ask them to change it.	至少 6 个字符。请直接交给本人，并让其自行修改。
+Nomor Paket	Parcel no.	包裹编号
+Nomor Resi	Waybill no.	运单号
+Nomor SKU	SKU No.	SKU 编号
+Nomor Seri	Serial no.	序列号
+Nomor Telepon	Phone number	电话号码
+Nomor pengajuan	Request no.	申请编号
+Nyala: kolom “sisa stok fantom” muncul, SKU awal −nilai itu, dan kasusnya wajib disetujui owner dulu. Mati: kolomnya disembunyikan dan tidak ada pengurangan stok fantom.	On: a “phantom stock left” column appears, the original SKU is reduced by that amount, and the case must be approved by the owner first. Off: the column is hidden and there's no phantom stock deduction.	开启：显示“剩余虚假库存”列，原 SKU 扣减该数值，且案件须先经所有者批准。关闭：隐藏该列，不扣减虚假库存。
+Orang ini akan keluar dari semua perangkat dan masuk lagi dengan sandi baru.	This person will be signed out of all devices and must sign in again with the new password.	此人将从所有设备退出，需用新密码重新登录。
+Otomatis oleh sistem	Automatic by the system	系统自动
+PIC rak belum ada · isi PIC di detail kasus	No shelf PIC yet · fill in the PIC in the case details	尚无货架负责人 · 请在案件详情中填写
+Pcs diterima picker	Pcs received by picker	拣货员收到件数
+Pergerakan kembali berstatus Siap impor dan ikut terkirim pada jadwal Robot 2 berikutnya. Pastikan stok di BigSeller sudah diperbaiki, dan untuk yang “belum pasti” pastikan batch-nya belum masuk di BigSeller supaya tidak dobel.	The movements are back to Ready to import and will be sent on Robot 2's next run. Make sure BigSeller stock has been fixed, and for “uncertain” ones make sure the batch isn't already in BigSeller so nothing is doubled.	变动已恢复为“待导入”，将随机器人 2 下次运行发送。请确认 BigSeller 库存已修正；对于“未确定”的，请确认该批次尚未进入 BigSeller，以免重复。
+Picker	Picker	拣货员
+Picker mencatat SKU yang raknya kosong → barang diambil / dicek di gudang → picker menghitung barang yang diterima. Kalau di gudang kosong, admin memutuskan: ketemu di rak atau konfirmasi manual.	The picker records SKUs with empty shelves → items are fetched / checked in the warehouse → the picker counts what was received. If the warehouse is empty too, the admin decides: found on the shelf or manual confirmation.	拣货员登记货架为空的 SKU → 从仓库取货／核查 → 拣货员清点收到的商品。若仓库也没有，由管理员决定：货架上找到或手动确认。
+Pilih PIC…	Choose PIC…	选择负责人…
+Raksa tampil di dalam bingkai claude.ai	Raksa is shown inside a claude.ai frame	Raksa 显示在 claude.ai 框架内
+Robot 1 otomatis (server GitHub)	Robot 1 automatic (GitHub server)	机器人 1 自动（GitHub 服务器）
+Robot 2 otomatis dinyalakan (Senin–Sabtu 19.00 WIB)	Robot 2 automation on (Mon–Sat 19:00 WIB)	机器人 2 自动运行已开启（周一至周六 19:00 WIB）
+Robot dijalankan dari Raksa di tab sendiri supaya UI.Vision bisa membaca halaman Raksa. Tab Raksa sudah dibuka — jalankan robotnya dari sana.	The robot runs from Raksa in its own tab so UI.Vision can read the Raksa page. The Raksa tab is open — run the robot from there.	机器人在 Raksa 的独立标签页中运行，以便 UI.Vision 读取 Raksa 页面。Raksa 标签页已打开 — 请从那里运行机器人。
+Robot sedang mengimpor dan mengonfirmasi di BigSeller…	The robot is importing and confirming in BigSeller…	机器人正在 BigSeller 中导入并确认…
+SKU pengganti −qty pengganti (BigSeller sudah memotong SKU awal).	Replacement SKU −replacement qty (BigSeller already deducted the original SKU).	替换 SKU −替换数量（BigSeller 已扣减原 SKU）。
+SKU yang kecampur…	Mixed-in SKU…	混入的 SKU…
+Salah kirim: SKU dipesan +qty, SKU terkirim −qty	Wrong item: ordered SKU +qty, sent SKU −qty	错发：订购 SKU +数量，发出 SKU −数量
+Setiap orang masuk ke Raksa dengan nama pengguna dan kata sandinya sendiri. Nama akun harus sama dengan nama di Master Data → Karyawan, supaya denda dan tugasnya tepat.	Everyone signs in to Raksa with their own username and password. The account name must match the name in Master data → Employees so fines and tasks are assigned correctly.	每个人都用自己的用户名和密码登录 Raksa。账号名称须与 主数据 → 员工 中的姓名一致，以便罚款和任务正确对应。
+Stok sistem masih ada, fisik kosong · denda PIC	System stock still there, physically empty · PIC fine	系统仍有库存，实物为空 · 负责人罚款
+Tambah akun	Add account	添加账号
+Total pcs yang dipilih “Penambahan Stok” di Stock-In/Retur.	Total pcs chosen as “Stock increase” in Stock-In/Returns.	在入库／退货中选为“库存增加”的总件数。
+Tutup rincian ⌃	Hide details ⌃	收起明细 ⌃
+Uji Robot 2 (+1 lalu −1)	Test Robot 2 (+1 then −1)	测试机器人 2（+1 后 −1）
+ada pengajuan retur	has a return request	有退货申请
+· ada pengajuan retur	· has a return request	· 有退货申请
+dibatalkan setelah dikirim	cancelled after shipping	发货后取消
+· batal setelah dikirim	· cancelled after shipping	· 发货后取消
+sanggahan ditolak	objection rejected	异议已驳回
+seharusnya TIDAK di-Stock-In (stok dari Raksa / tidak masuk stok)	should NOT be stocked in (stock from Raksa / not into stock)	不应入库（库存由 Raksa 补回／不计入库存）
+· harga dari	· price from	· 价格来自
+· packing salah (denda packer)	· wrong packing (packer fine)	· 打包错误（打包员罚款）
+– (sudah di BigSeller)	– (already in BigSeller)	–（已在 BigSeller）
+Manual Orders	Manual orders	手动订单
+Otomatis	Automatic	自动
+. Barang yang sudah dibeli dapat ditukar sesuai kesepakatan. Simpan invoice ini sebagai bukti pembelian.	. Purchased items may be exchanged as agreed. Keep this invoice as proof of purchase.	。已购商品可按约定调换，请保留本发票作为购买凭证。
+. Pilih toko satu badan usaha di saringan atas untuk hasil yang tepat.	. Choose stores of one legal entity in the top filter for accurate results.	。请在上方筛选中选择同一法人主体的店铺，以获得准确结果。
+. Ubah resep itu, atau pakai SKU lain.	. Change that recipe, or use another SKU.	。请修改该配方，或使用其他 SKU。
+2 · Cocokkan kolom	2 · Match columns	2 · 匹配列
+Akum. Fiskal	Tax accum.	税务累计
+Akumulasi Fiskal	Tax accumulated depreciation	税务累计折旧
+Akumulasi Penyusutan Bangunan	Accumulated depreciation – buildings	累计折旧 – 建筑
+Akumulasi Penyusutan Kendaraan	Accumulated depreciation – vehicles	累计折旧 – 车辆
+Akumulasi Penyusutan Peralatan	Accumulated depreciation – equipment	累计折旧 – 设备
+Anda memakai PPh Final UMKM 0,5%.	You use the 0.5% SME final income tax.	您适用 0.5% 中小企业最终所得税。
+Aset Lancar	Current assets	流动资产
+Aset lancar	Current assets	流动资产
+Aset tetap	Fixed assets	固定资产
+Aturan kategori otomatis	Automatic category rules	自动分类规则
+aturan kategori otomatis	automatic category rules	自动分类规则
+Awal penyusutan	Depreciation start	折旧开始
+Awal penyusutan komersial	Commercial depreciation start	商业折旧开始
+Bandingkan per platform	Compare by platform	按平台比较
+Banyak Platform	Multiple platforms	多平台
+Baris per halaman disesuaikan otomatis	Rows per page adjusted automatically	每页行数自动调整
+Bayar bulanan	Pay monthly	按月付费
+Buat	Create	创建
+Buat Penarikan Dana otomatis	Create withdrawals automatically	自动创建提现
+CARA MENGISI TEMPLATE KATALOG	HOW TO FILL IN THE CATALOGUE TEMPLATE	目录模板填写说明
+Cadangan otomatis harian	Automatic daily backup	每日自动备份
+Cara Bayar	Payment method	付款方式
+cara bayar	payment method	付款方式
+Daftar Aset Tetap	Fixed asset register	固定资产清单
+Daftar SKU kombinasi dibaca.	Bundle SKU list read.	已读取组合 SKU 列表。
+Daftar baris terlewat terunduh	Skipped rows list downloaded	已下载跳过行列表
+Data Anda tidak berubah. Coba lagi, atau matikan pilihan Unduh arsip detail.	Your data hasn't changed. Try again, or turn off Download detail archive.	您的数据未改变。请重试，或关闭“下载明细存档”。
+Database Katalog	Catalogue database	目录数据库
+Dia masuk lewat halaman yang sama dengan Anda:	They sign in on the same page as you:	对方与您从同一页面登录：
+Diambil dari data aplikasi	Taken from app data	取自应用数据
+Diskon	Discount	折扣
+Diskon & Voucher Ditanggung Penjual	Seller-funded discounts & vouchers	卖家承担的折扣与优惠券
+Diskon & voucher ditanggung penjual	Seller-funded discounts & vouchers	卖家承担的折扣与优惠券
+Diskon Penjual	Seller discount	卖家折扣
+diskon penjual	seller discount	卖家折扣
+Ekuitas	Equity	权益
+Email saya memuat kode enam angka	My email has a six-digit code	我的邮件中有六位数验证码
+File tidak terbaca. Coba simpan ulang sebagai .xlsx atau .csv, atau salin isinya lalu tempel.	Can't read the file. Try saving it again as .xlsx or .csv, or copy and paste its contents.	无法读取文件。请另存为 .xlsx 或 .csv，或复制内容后粘贴。
+Fiskal	Tax	税务
+Gagal — kode	Failed — code	失败 — 代码
+Ganti seluruh daftar resep	Replace the whole recipe list	替换全部配方列表
+Ganti seluruh pembukuan sekarang dengan isi cadangan ini? Data yang ada sekarang akan hilang.	Replace all current books with this backup? Current data will be lost.	用此备份替换当前全部账务？现有数据将丢失。
+Ganti tiap kali memperbarui katalog	Change each time you update the catalogue	每次更新目录时更换
+Grosir, sembako, diskon & flash sale	Wholesale, groceries, discounts & flash sales	批发、日用品、折扣与限时抢购
+Hubungi kami	Contact us	联系我们
+Iklan Marketplace	Marketplace ads	平台广告
+Impor gagal di tengah jalan:	Import failed partway:	导入中途失败：
+Jadwal Penyusutan	Depreciation schedule	折旧计划
+Jadwal penyusutan	Depreciation schedule	折旧计划
+Jenis Iklan	Ad type	广告类型
+jenis iklan	ad type	广告类型
+Jenis WP	Taxpayer type	纳税人类型
+Jurnal cut-off dibuat di Jurnal Manual:	Cut-off journals created in Manual journals:	已在手工凭证中创建截止凭证：
+Katalog	Catalogue	目录
+Katalog HTML	HTML catalogue	HTML 目录
+Katalog terunduh	Catalogue downloaded	目录已下载
+Kategori bawaan	Default categories	默认分类
+kategori bawaan	default categories	默认分类
+kategori disertakan	categories included	已包含分类
+kategori manual	manual category	手动分类
+Kelompok Fiskal	Tax group	税务类别
+Kode Billing / NTPN	Billing code / NTPN	缴费代码／NTPN
+Kolom per baris	Columns per row	每行列数
+kolom per baris	columns per row	每行列数
+Koneksi Marketplace	Marketplace connections	平台连接
+Kurang kode tokonya. Staf masuk dengan nama pengguna + kode toko, mis. budi@k7m2xq —	Store code missing. Staff sign in with username + store code, e.g. budi@k7m2xq —	缺少店铺代码。员工以用户名 + 店铺代码登录，例如 budi@k7m2xq —
+Memuat Koneksi Marketplace…	Loading marketplace connections…	正在加载平台连接…
+Mengambil pembukuan Anda…	Fetching your books…	正在获取您的账簿…
+Mengunggah foto	Uploading photos	正在上传照片
+Metode Fiskal	Tax method	税务方法
+Mutasi Debit	Debit movements	借方发生额
+Mutasi Kredit	Credit movements	贷方发生额
+Mutasi bersih menurut marketplace	Net movement per marketplace	平台口径净变动
+mutasi saldo	balance movements	余额变动
+Nama berkas harus persis nomor SKU, misalnya KAOS-HITAM-L.jpg.	File names must match the SKU number exactly, e.g. KAOS-HITAM-L.jpg.	文件名必须与 SKU 编号完全一致，例如 KAOS-HITAM-L.jpg。
+Nomor SKU (A–Z)	SKU No. (A–Z)	SKU 编号（A–Z）
+Nomor SKU saja	SKU No. only	仅 SKU 编号
+Omzet	Turnover	营业额
+Ongkir Ditanggung Penjual	Seller-paid shipping	卖家承担运费
+Ongkir Ditanggung Penjual (neto)	Seller-paid shipping (net)	卖家承担运费（净额）
+ongkir ditanggung penjual	seller-paid shipping	卖家承担运费
+ongkir dibayar pembeli	buyer-paid shipping	买家支付运费
+PPh 22 Dipungut Marketplace	Art. 22 tax withheld by marketplace	平台代扣第 22 条所得税
+PPh 22 dipungut marketplace	Art. 22 tax withheld by marketplace	平台代扣第 22 条所得税
+PPh Final UMKM & PPh 22 otomatis	Automatic SME final tax & Art. 22 tax	自动计算中小企业最终所得税与第 22 条所得税
+Paket Anda	Your plan	您的套餐
+Pemakaian Anda menentukan paketnya	Your usage decides the plan	套餐取决于您的用量
+Pembaca file Excel gagal diunduh. Periksa koneksi internet Anda, lalu coba lagi —	The Excel reader failed to download. Check your internet connection, then try again —	Excel 读取组件下载失败，请检查网络后重试 —
+Penghasilan neto fiskal	Taxable net income	应税净所得
+Penyesuaian Marketplace	Marketplace adjustments	平台调整
+Penyesuaian di berkas ini sudah pernah masuk —	The adjustments in this file were already imported —	此文件中的调整已导入过 —
+Penyusutan	Depreciation	折旧
+Penyusutan Fiskal	Tax depreciation	税务折旧
+Penyusutan Fiskal thn-1	Tax depreciation yr-1	税务折旧（上一年）
+Penyusutan Komersial	Commercial depreciation	商业折旧
+Penyusutan Komersial / thn	Commercial depreciation / yr	商业折旧／年
+Penyusutan Komersial vs Fiskal	Commercial vs tax depreciation	商业折旧与税务折旧对比
+Penyusutan fiskal melebihi komersial	Tax depreciation exceeds commercial	税务折旧超过商业折旧
+Penyusutan komersial melebihi fiskal	Commercial depreciation exceeds tax	商业折旧超过税务折旧
+Penyusutan peralatan kuartal I	Equipment depreciation Q1	设备折旧 第一季度
+Penyusutan peralatan kuartal II	Equipment depreciation Q2	设备折旧 第二季度
+Per platform, posisi sampai	By platform, position up to	按平台，截至
+Perbandingan per platform ·	Comparison by platform ·	按平台比较 ·
+Periksa Mode Seleksi di Pengaturan Katalog:	Check Selection mode in Catalogue settings:	请检查目录设置中的筛选模式：
+Periksa kolom Masuk Ke dan Biaya Admin bila perlu.	Check the Deposit to and Admin fee columns if needed.	如有需要，请检查“转入”和“手续费”列。
+Perolehan aset	Asset acquisition	资产取得
+Pilih banyak foto sekaligus. Nama tiap berkas harus persis nomor SKU-nya, misalnya KAOS-HITAM-L.jpg Foto dikecilkan otomatis sebelum diunggah, jadi foto langsung dari kamera HP pun tidak masalah.	Pick many photos at once. Each file name must match its SKU number exactly, e.g. KAOS-HITAM-L.jpg. Photos are resized automatically before uploading, so photos straight from a phone camera are fine.	可一次选择多张照片。每个文件名必须与其 SKU 编号完全一致，例如 KAOS-HITAM-L.jpg。照片上传前会自动缩小，手机直接拍的照片也没问题。
+Platform	Platform	平台
+Posisi keuangan per platform · sampai	Financial position by platform · up to	按平台的财务状况 · 截至
+Pratinjau katalog	Catalogue preview	目录预览
+Prive	Drawings	业主提款
+Qty per 1 kombinasi	Qty per 1 bundle	每个组合的数量
+Rata-rata tertimbang bulanan	Monthly weighted average	月度加权平均
+Rekonsiliasi Fiskal	Tax reconciliation	纳税调整
+Rekonsiliasi Fiskal & jadwal penyusutan	Tax reconciliation & depreciation schedule	纳税调整与折旧计划
+Rekonsiliasi Fiskal ·	Tax reconciliation ·	纳税调整 ·
+Resep SKU Kombinasi	Bundle SKU recipes	组合 SKU 配方
+SKU / Kode Sendiri	SKU / Own code	SKU／自定义编码
+SKU Kombinasi	Bundle SKU	组合 SKU
+sku kombinasi	bundle SKU	组合 SKU
+SKU ini belum ada di Master Produk	This SKU isn't in the Product master yet	此 SKU 尚未在商品主数据中
+SKU katalog	Catalogue SKU	目录 SKU
+Salin seluruh teks di bawah dan simpan sebagai .csv. Pemisah kolomnya titik koma.	Copy all the text below and save it as .csv. Columns are separated by semicolons.	复制下方全部文字并保存为 .csv，列以分号分隔。
+Salin seluruh teks di bawah dan simpan sebagai file .csv. Pemisah kolomnya titik koma.	Copy all the text below and save it as a .csv file. Columns are separated by semicolons.	复制下方全部文字并保存为 .csv 文件，列以分号分隔。
+Salin seluruh teks di bawah dan simpan sebagai file .json.	Copy all the text below and save it as a .json file.	复制下方全部文字并保存为 .json 文件。
+Salin seluruh teks di bawah, tempel ke Excel lalu simpan sebagai .csv. Pemisah kolomnya titik koma.	Copy all the text below, paste into Excel, then save as .csv. Columns are separated by semicolons.	复制下方全部文字，粘贴到 Excel 后保存为 .csv，列以分号分隔。
+Saring toko	Filter stores	筛选店铺
+Satu kolom	One column	单列
+Sekali saja — setelah ini tersimpan di peramban Anda.	Just once — it's saved in your browser afterwards.	仅需一次 — 之后会保存在您的浏览器中。
+Semua baris yang dilewati bisa Anda unduh dan periksa sendiri.	You can download and check all skipped rows yourself.	您可以下载并自行检查所有被跳过的行。
+Setiap baris dihitung 1 unit.	Each row counts as 1 unit.	每行计为 1 件。
+Sheet PENGATURAN di berkas ini ikut terbaca	The PENGATURAN sheet in this file is also read	此文件中的 PENGATURAN 工作表也会被读取
+Status yang paling banyak dilewati, apa adanya dari file Anda:	Most-skipped statuses, as they appear in your file:	被跳过最多的状态（按文件原样）：
+Susunan kolom berbeda antar sheet	Column layout differs between sheets	各工作表的列结构不同
+TEMPLATE KATALOG CINCIN GROSIR	WHOLESALE RING CATALOGUE TEMPLATE	批发戒指目录模板
+Tabel pengguna belum ada di Supabase — jalankan supabase-pengguna.sql lebih dulu.	The users table doesn't exist in Supabase yet — run supabase-pengguna.sql first.	Supabase 中尚无用户表 — 请先运行 supabase-pengguna.sql。
+Tanpa Foto	No photo	无照片
+Tanpa berita acara — koreksi fiskal positif	No official report — positive tax adjustment	无官方记录 — 正向纳税调整
+Tempel isi file cadangan (.json) di bawah, lalu tekan Pulihkan.	Paste the backup file (.json) contents below, then press Restore.	在下方粘贴备份文件（.json）内容，然后点击“恢复”。
+Tempel link foto	Paste photo link	粘贴照片链接
+Template resep SKU kombinasi	Bundle SKU recipe template	组合 SKU 配方模板
+Terima kasih atas kepercayaan Anda.	Thank you for your trust.	感谢您的信任。
+Tidak ada baris yang bisa dibaca dari file ini.	No readable rows in this file.	此文件中没有可读取的行。
+Tidak ada file yang bisa dibaca. Formatnya harus .xlsx, .xlsm, .xls, atau .csv.	No readable files. The format must be .xlsx, .xlsm, .xls or .csv.	没有可读取的文件，格式须为 .xlsx、.xlsm、.xls 或 .csv。
+Tidak ada produk yang lolos saringan.	No products pass the filter.	没有符合筛选条件的商品。
+Tidak ada transaksi yang terbaca. Saat ini yang didukung: e-Statement BCA (PDF asli dari KlikBCA/myBCA, bukan hasil scan/foto).	No transactions read. Currently supported: BCA e-Statement (original PDF from KlikBCA/myBCA, not a scan/photo).	未读取到交易。目前支持：BCA 电子对账单（KlikBCA／myBCA 原始 PDF，非扫描件／照片）。
+Tiga marketplace, satu buku besar.	Three marketplaces, one ledger.	三个平台，一本总账。
+Ukuran logo	Logo size	标志大小
+Unduhan gagal — coba lagi dari peramban	Download failed — try again from the browser	下载失败 — 请在浏览器中重试
+Urutan kategori	Category order	分类顺序
+urutan kategori	category order	分类顺序
+Urutkan dalam kategori	Sort within category	分类内排序
+Voucher Penjual	Seller voucher	卖家优惠券
+angka asli marketplace	marketplace's original figure	平台原始数字
+angka marketplace	marketplace figure	平台数字
+baris diringkas menjadi	rows condensed into	行汇总为
+baris file tidak ikut masuk — dan hampir selalu itu memang benar:	file rows weren't imported — and that's almost always correct:	行文件未导入 — 这几乎总是正确的：
+baris iklan	ad rows	广告行
+baris penghasilan	income rows	收入行
+baris resep	recipe rows	配方行
+baris tanpa satu pun kolom terisi — biasanya baris kosong atau baris judul yang berulang.	rows with no columns filled — usually empty rows or repeated header rows.	行没有任何填写的列 — 通常是空行或重复的标题行。
+baris tanpa tanggal yang terbaca. Periksa lewat tombol di bawah — kalau ternyata	rows without a readable date. Check with the button below — if they turn out to be	行没有可读取的日期。请用下方按钮检查 — 如果确实是
+baris “Total …” di kaki sheet — memang bukan transaksi.	“Total …” rows at the bottom of the sheet — not transactions.	工作表底部的“合计 …”行 — 并非交易。
+baris.	rows.	行。
+dijumlahkan dari komponen resep	summed from recipe components	由配方组成项汇总
+gratis ongkir xtra	free shipping xtra	免运费 xtra
+jenis transaksi	transaction type	交易类型
+kode sendiri	own code	自定义编码
+komisi afiliasi	affiliate commission	联盟佣金
+komisi ams	AMS commission	AMS 佣金
+komisi dinamis	dynamic commission	动态佣金
+komisi mitra afiliasi	affiliate partner commission	联盟伙伴佣金
+deposit komisi afiliasi	affiliate commission deposit	联盟佣金押金
+kualitas foto	photo quality	照片质量
+label kanan kaki halaman	page footer right label	页脚右侧标签
+label kiri atas sampul	cover top-left label	封面左上角标签
+otomatis penuh	fully automatic	全自动
+per platform ·	by platform ·	按平台 ·
+pesanan/bulan	orders/month	单／月
+sekian baris dilewati	rows skipped	行被跳过
+selesai ·	done ·	完成 ·
+seluruh platform	all platforms	全部平台
+tercetak "Tanpa Foto"	printed "No photo"	打印为“无照片”
+tipe iklan	ad type	广告类型
+voucher ditanggung penjual	seller-funded voucher	卖家承担优惠券
+voucher disponsor oleh penjual	seller-sponsored voucher	卖家赞助优惠券
+voucher co fund disponsor oleh penjual	seller co-funded voucher	卖家共同出资优惠券
+· (tanpa nama toko)	· (no store name)	·（无店铺名称）
+— Aset Tetap & Penyusutan	— Fixed assets & depreciation	— 固定资产与折旧
+— Rekonsiliasi Fiskal	— Tax reconciliation	— 纳税调整
+— masih dikirim atau menunggu diterima pembeli, jadi belum boleh diakui sebagai penjualan.	— still in transit or awaiting buyer receipt, so they can't be recognised as sales yet.	— 仍在运输或等待买家签收，因此尚不能确认为销售。
+” belum dipasang.	” isn't set up.	” 尚未设置。
+• Bertanda x — hanya baris yang kolom Tampilkan-nya berisi x	• Marked x — only rows whose Show column contains x	• 标记 x — 仅“显示”列为 x 的行
+• Stok di atas 0 — hanya produk yang stoknya lebih dari nol	• Stock above 0 — only products with stock above zero	• 库存大于 0 — 仅库存大于零的商品

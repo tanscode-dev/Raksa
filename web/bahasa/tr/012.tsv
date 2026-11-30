@@ -1,0 +1,769 @@
+1. Pasang aplikasi	1. Install the app	1. 安装应用
+2. Cocokkan kolom	2. Match columns	2. 匹配列
+3. Borongan	3. Piecework	3. 计件
+3. Keamanan	3. Security	3. 安全
+4. Buat payroll	4. Create payroll	4. 创建工资单
+4. Hak Anda	4. Your rights	4. 您的权利
+7. Bayar	7. Pay	7. 发放
+2. Dasar pemrosesan	2. Legal basis for processing	2. 处理依据
+5. Retensi	5. Retention	5. 保存期限
+6. Kontak	6. Contact	6. 联系方式
+9. Lapor	9. Report	9. 申报
+2120 Utang PPh 21	2120 Income tax payable	2120 应交个税
+2130 Utang BPJS	2130 BPJS payable	2130 应付 BPJS
+6110 Beban BPJS	6110 BPJS expense	6110 BPJS 费用
+Absen	Check-in	打卡
+Absen pulang	Check out	下班打卡
+Absen pulang (selfie)	Check out (selfie)	下班打卡（自拍）
+Absen tercatat. Terima kasih!	Check-in recorded. Thank you!	打卡成功，谢谢！
+Absensi	Attendance	考勤
+Agama	Religion	宗教
+Ajukan	Submit	提交
+Ajukan kasbon	Request cash advance	申请预支
+Ajukan penghapusan	Request deletion	申请删除
+Ajukan sanggahan	File an objection	提出异议
+Akses ditolak	Access denied	拒绝访问
+Akses ditolak.	Access denied.	拒绝访问。
+Akses penuh	Full access	完全权限
+Akses penuh (setara Pemilik)	Full access (same as Owner)	完全权限（等同所有者）
+Akses diperbarui.	Access updated.	权限已更新。
+Akses disimpan.	Access saved.	权限已保存。
+Aktifkan	Activate	启用
+Aktifkan kembali	Reactivate	重新启用
+Aktifkan verifikasi 2 langkah	Turn on 2-step verification	启用两步验证
+Alamat	Address	地址
+Alamat foto	Photo URL	照片地址
+Alasan anulir	Waiver reason	免除原因
+Alasan koreksi	Correction reason	更正原因
+Alasan minimal 5 huruf	Reason must be at least 5 letters	原因至少 5 个字
+Alpa	No-show	旷工
+Alpa (tanpa keterangan)	No-show (no explanation)	旷工（无说明）
+Ambil gudang pakai QR	Pick from warehouse with QR	扫码从仓库取货
+Anda	You	您
+Anda juga pengelola platform	You're also a platform admin	您也是平台管理员
+Anggota tim	Team members	团队成员
+Anulir	Waive	免除
+Anulir (dispensasi)	Waive (dispensation)	免除（特批）
+Anulir denda (dispensasi)	Fine waiver (dispensation)	罚款免除（特批）
+Aplikasi	Apps	应用
+Aset	Assets	资产
+Aset Tetap	Fixed assets	固定资产
+Atur sandi	Set password	设置密码
+Atur sesi, kunci stok & review	Manage counts, lock stock & review	管理盘点、锁定库存与审核
+Aturan berubah	Rules changed	规则已变更
+Aturan kerja	Work rules	工作规则
+Aturan kerja & BPJS	Work rules & BPJS	工作规则与 BPJS
+Aturan payroll	Payroll rules	工资规则
+Awalan nomor invoice	Invoice number prefix	发票编号前缀
+Abaikan	Ignore	忽略
+Akomodasi	Accommodation	住宿
+Akomodasi & perjalanan dinas	Accommodation & business travel	住宿与差旅
+Akurat	Accurate	精确
+Alas kaki	Footwear	鞋类
+Ambang bebas PPh Final	Final income tax exemption threshold	最终所得税免征门槛
+Ambang bebas PPh Final (Rp)	Final income tax exemption threshold (Rp)	最终所得税免征门槛（Rp）
+BPJS Kesehatan	BPJS Health	BPJS 医疗
+BPJS Kesehatan (Y/T)	BPJS Health (Y/N)	BPJS 医疗（是/否）
+BPJS karyawan	Employee BPJS	员工 BPJS
+Bahasa	Language	语言
+Bahasa Indonesia	Bahasa Indonesia	印尼语
+Baris	Row	行
+Bagikan	Share	分享
+Bahan packing	Packing materials	包装材料
+Beda	Different	不同
+Beda Raksa vs Seller	Raksa vs Seller difference	Raksa 与 Seller 不一致
+Berakhir	Ends	结束
+Berjalan	Ongoing	进行中
+Batalkan catatan ini? Hari tersebut dihitung ulang dari absensi.	Cancel this record? That day will be recalculated from attendance.	取消此记录？该日将根据考勤重新计算。
+Batas bruto bulanan (Rp)	Monthly gross limit (Rp)	每月应发上限（Rp）
+Batas rata-rata harian (Rp)	Daily average limit (Rp)	日均上限（Rp）
+Batas upah maksimum (Rp)	Maximum wage cap (Rp)	工资上限（Rp）
+Batas upah minimum	Minimum wage floor	工资下限
+Bayar	Pay	付款
+Bayar tunai / pelunasan	Pay in cash / settle	现金支付／结清
+Beda label	Label mismatch	标签不符
+Bensin	Fuel	油费
+Bensin / BBM	Fuel	燃油费
+Beranda	Home	首页
+Beranda Business Manager	Business Manager home	Business Manager 首页
+Berikutnya ›	Next ›	下一页 ›
+Berlaku mulai	Effective from	生效日期
+Biaya usaha (DE) bila untuk dinas.	Business expense (deductible) if for business travel.	用于公务时为经营费用（可抵扣）。
+Biaya usaha (DE) bila untuk keperluan usaha.	Business expense (deductible) if for business use.	用于经营时为经营费用（可抵扣）。
+Biaya usaha (DE) untuk kendaraan operasional.	Business expense (deductible) for operational vehicles.	运营车辆的经营费用（可抵扣）。
+Biaya usaha (DE) untuk kendaraan perusahaan.	Business expense (deductible) for company vehicles.	公司车辆的经营费用（可抵扣）。
+Biaya usaha (DE).	Business expense (deductible).	经营费用（可抵扣）。
+Biaya usaha (DE). Barang tahan lama bernilai besar → pilih Aset.	Business expense (deductible). Durable high-value items → choose Asset.	经营费用（可抵扣）。高价值耐用品 → 请选择“资产”。
+Biaya: dibagi per paket (packer)	Cost: split per parcel (packer)	费用：按包裹分摊（打包员）
+Bon ada	Has receipt	有票据
+Bon dipilih	Receipt selected	已选票据
+Borongan	Piecework	计件
+Borongan (per hasil)	Piecework (per output)	计件（按成果）
+Borongan umum	General piecework	通用计件
+Bruto	Gross	应发
+Bruto PPh	Taxable gross	应税总额
+Buddha	Buddhist	佛教
+Buat & hitung otomatis	Create & calculate automatically	创建并自动计算
+Buat formulir	Create form	创建表单
+Buat formulir penggantian biaya (reimbursement) + foto bon	Create reimbursement forms + receipt photos	创建报销单 + 票据照片
+Buat kasus	Create case	创建案件
+Buat payroll	Create payroll	创建工资单
+Buat ulang slip	Regenerate payslips	重新生成工资条
+Buat undangan	Create invitation	创建邀请
+Bulanan tetap	Fixed monthly	固定月薪
+Bulanan, potong absen	Monthly, less absences	月薪（扣缺勤）
+Cabang	Branch	分店
+Cara bayar	Payment method	付款方式
+Cara kerja	How it works	运作方式
+Cara memotong	Deduction method	扣款方式
+Catat kasbon	Record cash advance	登记预支
+Catat pembayaran	Record payment	登记付款
+Catat pembayaran kasbon	Record cash advance repayment	登记预支还款
+Catat penyesuaian	Record adjustment	登记调整
+Catatan (opsional)	Notes (optional)	备注（可选）
+Catatan dibatalkan.	Record cancelled.	记录已取消。
+Catatan perubahan	Change notes	变更说明
+Catatan tunda	Deferral note	顺延说明
+Cek	Check	核查
+Centang tertinggi menentukan tingkatnya: Input hitungan (karyawan gudang) · Atur sesi (pilih SKU, ambil & kunci stok, review, minta hitung ulang) · Otorisasi (setujui & kirim hasil ke BigSeller, batalkan sesi). Pemilik selalu bisa semua.	The highest tick sets the level: Enter counts (warehouse staff) · Manage counts (choose SKUs, fetch & lock stock, review, request recounts) · Authorise (approve & send results to BigSeller, cancel counts). The owner can always do everything.	以勾选的最高项为准：录入清点（仓库员工）· 管理盘点（选择 SKU、获取并锁定库存、审核、要求重新清点）· 授权（批准并将结果发送到 BigSeller、取消盘点）。所有者始终拥有全部权限。
+Cetak label QR + foto bukti	Print QR labels + evidence photos	打印二维码标签 + 凭证照片
+Cicilan	Instalment	分期
+Cicilan kasbon	Cash advance instalment	预支分期
+Close menu	Close menu	关闭菜单
+Cr 2-143 Utang Penggantian Biaya	Cr 2-143 Reimbursements payable	贷 2-143 应付报销款
+Daftar	List	列表
+Daftar Nominatif	Entertainment list	招待明细
+Daftar nominatif	Entertainment list	招待明细
+Daftar Nominatif Biaya Entertainment	Entertainment expense list	招待费用明细
+Daftar SKU	SKU list	SKU 列表
+Daftar SKU Gudang	Warehouse SKU list	仓库 SKU 列表
+Daftar bon	Receipt list	票据列表
+Daftar label	Label list	标签列表
+Dalam 1 kolom	In 1 column	在同一列
+Dasar	Basis	基数
+Dasar BPJS	BPJS base	BPJS 基数
+Dasar PPh	Tax base	计税基础
+Dasar hukum	Legal basis	法律依据
+Dasar perhitungan	Calculation basis	计算依据
+Dasar pekerja harian	Daily worker basis	日薪员工基数
+Dasar penyetoran & pelaporan SPT Masa PPh 21 (Coretax).	Basis for paying & filing the monthly income tax return (Coretax).	个税月度缴纳与申报依据（Coretax）。
+Database masih paket gratis Supabase (tanpa backup harian). Sebelum memasukkan data karyawan asli, upgrade ke Supabase Pro. Langkahnya ada di laporan fase dari developer Anda.	The database is still on Supabase's free plan (no daily backups). Before entering real employee data, upgrade to Supabase Pro. The steps are in your developer's phase report.	数据库仍为 Supabase 免费套餐（无每日备份）。录入真实员工数据前，请升级到 Supabase Pro，步骤见开发人员的阶段报告。
+Denda (Raksa)	Fines (Raksa)	罚款（Raksa）
+Denda kesalahan kerja	Work error fines	工作失误罚款
+Denda keterlambatan	Lateness fines	迟到罚款
+Denda per menit	Fine per minute	每分钟罚款
+Denda terlambat	Lateness fine	迟到罚款
+Dibagi per paket	Split per parcel	按包裹分摊
+Dibayar	Paid	已付款
+Dicatat sebagai aset (Peralatan & Inventaris) lalu disusutkan, bukan beban sekaligus.	Recorded as an asset (Equipment & fixtures) and depreciated, not expensed at once.	记为资产（设备与器具）并计提折旧，而非一次性计入费用。
+Dicek	Checked	已核查
+Dicek picker	Checked by picker	拣货员已核查
+Dicek ulang picker	Rechecked by picker	拣货员已复核
+Dicicil berapa kali	Number of instalments	分几期
+Dihitung	Counted	已计算
+Dikunci	Locked	已锁定
+Dipakai	In use	使用中
+Diperpanjang	Extended	已续签
+Disetujui	Approved	已批准
+Disetujui,	Approved,	已批准，
+Ditandai perlu dicek.	Marked as needing a check.	已标记为需核查。
+Ditanggung	Covered	承担
+Diterapkan penuh per tindakan.	Applied in full per action.	按每项操作完整应用。
+Diterapkan per menu.	Applied per menu.	按菜单应用。
+Ditolak	Rejected	已驳回
+Ditolak.	Rejected.	已驳回。
+Dokumen	Documents	文件
+Draft payroll dihapus.	Draft payroll deleted.	工资草稿已删除。
+Durasi	Duration	时长
+Entertainment / jamuan relasi	Entertainment / client hospitality	招待／宴请客户
+Excel rekap & rincian	Excel summary & details	Excel 汇总与明细
+FORMULIR PENGGANTIAN BIAYA	REIMBURSEMENT FORM	报销单
+File asli (5 baris pertama)	Original file (first 5 rows)	原始文件（前 5 行）
+File kosong.	Empty file.	文件为空。
+Finance/Akuntan	Finance/Accountant	财务／会计
+Fitur	Features	功能
+Format data terenkripsi tidak dikenal	Unknown encrypted data format	无法识别的加密数据格式
+Format jam HH:MM	Time format HH:MM	时间格式 HH:MM
+Foto	Photo	照片
+Foto (URL)	Photo (URL)	照片（URL）
+Furnitur	Furniture	家具
+Gabung	Combine	合并
+Gaji	Salary	工资
+Gajian berikutnya	Next payday	下次发薪日
+Ganti password	Change password	修改密码
+Ganti tema terang/gelap	Switch light/dark theme	切换浅色／深色主题
+Gudang & Logistik	Warehouse & logistics	仓储与物流
+Gudang besar	Main warehouse	大仓库
+gudang besar	main warehouse	大仓库
+HPP & hutang dagang	COGS & trade payables	成本与应付账款
+HPP & margin per SKU	COGS & margin per SKU	各 SKU 成本与毛利
+HPP Invoice terakhir (info)	Latest invoice COGS (info)	最近发票成本（参考）
+HPP pembelian (Invoice Manager)	Purchase COGS (Invoice Manager)	采购成本（发票管理）
+HR & Payroll	HR & Payroll	人事与工资
+Hadir	Present	出勤
+Hak	Entitlement	权益
+Hak akses	Access rights	访问权限
+Halo,	Hello,	您好，
+Hanya akun yang dicentang yang bisa membuka Hitung Cincin.	Only ticked accounts can open Ring Counter.	只有勾选的账号才能打开戒指计数。
+Hanya diri sendiri	Only themselves	仅限本人
+Hanya milik sendiri	Own only	仅本人的
+Hanya sektor tertentu, bruto ≤ Rp10 juta	Certain sectors only, gross ≤ Rp10 million	仅限特定行业，应发 ≤ Rp1,000 万
+Harga Jual Master Raksa (info)	Raksa master selling price (info)	Raksa 主数据售价（参考）
+Harga jual (Raksa · dasar denda)	Selling price (Raksa · fine basis)	售价（Raksa · 罚款依据）
+Harga master Raksa (cadangan)	Raksa master price (fallback)	Raksa 主数据价格（备用）
+Harga modal dicatat (riwayat lama tetap disimpan).	Cost price recorded (old history is kept).	成本价已登记（旧记录仍保留）。
+Harga, HPP & nomor invoice supplier	Prices, COGS & supplier invoice numbers	价格、成本与供应商发票号
+Harian	Daily	日薪
+Hasil borongan	Piecework output	计件成果
+Hasil kerja borongan	Piecework output	计件工作成果
+Hindu	Hindu	印度教
+Hitung & cetak label	Count & print labels	清点并打印标签
+Hitung Barang	Item Counter	货品计数
+Hitung Cincin (label pack gudang)	Ring Counter (warehouse pack labels)	戒指计数（仓库包装标签）
+Hitung otomatis pakai kamera	Count automatically with the camera	用相机自动计数
+Hitung pack gudang & label QR	Count warehouse packs & QR labels	清点仓库包装并生成二维码标签
+Hitung picker	Picker count	拣货员清点
+Hitung rak & gudang, review selisih	Count shelf & warehouse, review differences	清点货架与仓库，审核差异
+Hitung stok fisik & samakan BigSeller	Count physical stock & sync BigSeller	实物盘点并同步 BigSeller
+Huruf kecil/angka, tanpa spasi	Lowercase letters/numbers, no spaces	小写字母／数字，不含空格
+Identitas	Identity	身份信息
+Ijazah	Diploma	学历证书
+Iklan	Ads	广告
+Ikut didenda per menit	Also fined per minute	同样按分钟罚款
+Induk	Parent	父项
+Induk produk	Parent product	父商品
+Induk:	Parent:	父项：
+Info	Info	信息
+Ingat penerima	Remember recipient	记住收款人
+Input	Enter	录入
+Input cepat	Quick entry	快速录入
+Input ditambahkan.	Entry added.	已添加录入。
+Input hitungan	Enter counts	录入清点
+Input invoice & penerimaan barang	Enter invoices & goods receipts	录入发票与收货
+Input manual	Manual entry	手动录入
+Input manual per periode	Manual entry per period	按期间手动录入
+Install aplikasi	Install app	安装应用
+Invoice Manager · Penuh	Invoice Manager · Full	发票管理 · 完全
+Invoice Manager · Input	Invoice Manager · Enter	发票管理 · 录入
+Invoice pembelian supplier	Supplier purchase invoices	供应商采购发票
+Invoice supplier, HPP & hutang	Supplier invoices, COGS & payables	供应商发票、成本与应付款
+Isi alasan anulir (min. 3 huruf).	Enter a waiver reason (min. 3 letters).	请填写免除原因（至少 3 个字）。
+Isi nilai yang dianulir.	Enter the waived amount.	请填写免除金额。
+Isi/ubah	Fill/edit	填写／修改
+Islam	Muslim	伊斯兰教
+Istilah	Glossary	术语
+Istirahat (menit)	Break (minutes)	休息（分钟）
+Iuran BPJS	BPJS contributions	BPJS 缴费
+Iuran JHT/JP	JHT/JP contributions	养老储蓄／养老金缴费
+JKM (Jaminan Kematian)	JKM (Death benefit)	JKM（死亡保险）
+JP (Jaminan Pensiun)	JP (Pension)	JP（养老金）
+Jadikan Pemilik	Make owner	设为所有者
+Jalankan Robot manual	Run robot manually	手动运行机器人
+Jam pulang	Clock-out time	下班时间
+Jamuan makan	Business meal	宴请
+Jasa / Kantor	Services / Office	服务／办公
+Jenis	Type	类型
+Jenis (jamuan makan/hiburan)	Type (meal/entertainment)	类型（宴请／娱乐）
+Jenis Kelamin (L/P)	Gender (M/F)	性别（男/女）
+Jenis kelamin	Gender	性别
+Jurnal akuntansi	Accounting journal	会计凭证
+Jurnal seimbang.	Journal balanced.	凭证已平衡。
+Kartu BPJS	BPJS card	BPJS 卡
+Kartu Keluarga	Family card	家庭户口卡
+Kasbon	Cash advance	预支
+Kasbon diajukan, menunggu persetujuan.	Cash advance requested, awaiting approval.	预支已申请，等待审批。
+Kasbon disetujui.	Cash advance approved.	预支已批准。
+Kasbon ditolak.	Cash advance rejected.	预支已驳回。
+Kasbon outstanding	Outstanding cash advances	未还预支
+Kasus khusus	Special cases	特殊情况
+Katalog SKU	SKU catalogue	SKU 目录
+Kategori	Category	分类
+Kategori A	Category A	A 类
+Kategori B	Category B	B 类
+Kategori C	Category C	C 类
+Katolik	Catholic	天主教
+Kawin	Married	已婚
+Keamanan	Security	安全
+Kebijakan Privasi	Privacy policy	隐私政策
+Kebijakan privasi	Privacy policy	隐私政策
+Kehadiran	Attendance	出勤
+Kelebihan PPh 21 dikembalikan	Excess income tax refunded	多缴个税已退还
+Kelompok risiko JKK	Work-accident risk class	工伤风险等级
+Keluarkan dari payroll ini	Remove from this payroll	从本期工资单移除
+Kembalikan otomatis	Restore automatically	自动恢复
+Kendaraan	Vehicles	车辆
+Kepada Yth.	To:	致：
+Keperluan	Purpose	用途
+Keputusan denda	Fine decision	罚款决定
+Kerjakan	Work on it	去处理
+Kes 1%	Health 1%	医疗 1%
+Kes 4%	Health 4%	医疗 4%
+Kesalahan lain	Other errors	其他错误
+Kesehatan	Health	医疗
+Keterangan Tambahan	Additional notes	补充说明
+Keterangan tambahan	Additional notes	补充说明
+Keuangan	Finance	财务
+Kode	Code	编码
+Kode 2–20 huruf besar/angka/_	Code: 2–20 uppercase letters/numbers/_	编码：2–20 个大写字母／数字／_
+Kode SKU	SKU code	SKU 编码
+Kode huruf besar/angka	Uppercase letters/numbers	大写字母／数字
+Kolom	Column	列
+Kolom No. absen / PIN	Attendance no. / PIN column	打卡编号／PIN 列
+Kolom "Kode SKU" tidak ditemukan di baris pertama. Pakai template dari tombol Template.	The "Kode SKU" column wasn't found in the first row. Use the template from the Template button.	第一行中未找到 “Kode SKU” 列，请使用“模板”按钮中的模板。
+Kolom jam	Time column	时间列
+Kolom terpisah	Separate columns	分列
+Kombinasi Raksa	Raksa bundles	Raksa 组合
+Kombinasi Raksa (picking & stok)	Raksa bundles (picking & stock)	Raksa 组合（拣货与库存）
+Kompensasi PKWT	Fixed-term contract compensation	定期合同补偿金
+Konghucu	Confucian	儒教
+Konstruksi	Construction	建筑
+Konsumsi	Meals	餐饮
+Konsumsi operasional / rapat	Operational meals / meetings	运营餐饮／会议
+Koreksi	Correction	更正
+Koreksi setelah dikunci	Correction after locking	锁定后更正
+Kosongkan jika memakai NIK	Leave blank if using the ID number	若使用身份证号请留空
+Kota	City	城市
+Kota / Kabupaten	City / Regency	市／县
+Kredit	Credit	贷方
+Debit	Debit	借方
+Kristen	Christian	基督教
+Kurang (pcs)	Short (pcs)	短少（件）
+Kurang bayar (+)	Underpaid (+)	少付（+）
+Lebih bayar (−)	Overpaid (−)	多付（−）
+Laba rugi, neraca & arus kas	P&L, balance sheet & cash flow	利润表、资产负债表与现金流量表
+Laba rugi, neraca, arus kas, rekonsiliasi	P&L, balance sheet, cash flow, reconciliation	利润表、资产负债表、现金流量表、对账
+Label	Label	标签
+Label dibuat	Labels created	已生成标签
+Label sekali pakai, anti curang	Single-use, tamper-proof labels	一次性防作弊标签
+Lainnya	Other	其他
+Lainnya…	Other…	其他…
+Laki-laki	Male	男
+Perempuan	Female	女
+Lampirkan bukti	Attach evidence	附上凭证
+Langganan	Subscriptions	订阅
+Langkah berikutnya	Next steps	下一步
+Langsung lunas (potong sekali)	Settle at once (single deduction)	一次结清（一次扣除）
+Lanjutkan persiapan awal	Continue initial setup	继续初始设置
+Lap. Log Absen	Attendance log report	打卡日志报告
+Lembur disetujui (menit)	Approved overtime (minutes)	已批准加班（分钟）
+Lembur menunggu (menit)	Pending overtime (minutes)	待审加班（分钟）
+Lembur yang belum disetujui tidak dibayar.	Unapproved overtime isn't paid.	未批准的加班不予支付。
+Lengkap	Full	完整
+Lengkapi data perusahaan	Complete company details	完善公司资料
+Libur	Holiday	假日
+Libur nasional	National holiday	国定假日
+Libur nasional ditandai terverifikasi.	National holidays marked as verified.	国定假日已标记为已核实。
+Libur resmi	Official holiday	法定假日
+Link bukti	Evidence link	凭证链接
+Listing/kombinasi	Listing/bundle	商品链接／组合
+Log Audit	Audit log	审计日志
+MENUNGGU PERSETUJUAN	AWAITING APPROVAL	等待审批
+Makanan & Minuman	Food & beverages	食品与饮料
+Maks. cicilan (kali)	Max instalments	最多分期数
+Maksimal 12 masa sekaligus	Max 12 periods at once	一次最多 12 个期间
+Maksimal tanggungan	Max dependants	最多受抚养人
+Manual	Manual	手动
+Manufaktur	Manufacturing	制造业
+Masa	Period	期间
+Masa percobaan	Probation	试用期
+Masukkan kembali ke payroll	Put back into payroll	重新纳入工资单
+Mati — denda penuh per menit	Off — full fine per minute	关闭 — 每分钟全额罚款
+Memuat	Loading	加载中
+Memuat foto…	Loading photos…	正在加载照片…
+Memuat…	Loading…	加载中…
+Mengunggah foto…	Uploading photos…	正在上传照片…
+Mengunggah…	Uploading…	正在上传…
+Mengambil lokasi…	Getting location…	正在获取位置…
+Mengurangi penghasilan bruto	Reduces gross income	减少应发收入
+Menunggu persetujuan	Awaiting approval	等待审批
+Menyetujui & mengunci payroll	Approve & lock payroll	审批并锁定工资单
+Menambah	Add	新增
+Menghapus	Delete	删除
+Mengubah	Edit	修改
+Menentukan UMK	Determines the minimum wage	决定最低工资
+Metode	Method	方法
+Metode PPh 21	Income tax method	个税计算方式
+Minimal 10 karakter	At least 10 characters	至少 10 个字符
+Minimal 2 huruf	At least 2 letters	至少 2 个字
+Minimal 2 karakter	At least 2 characters	至少 2 个字符
+Minimal 8 karakter	At least 8 characters	至少 8 个字符
+Minimal Rp10.000	At least Rp10,000	至少 Rp10,000
+Modal Seller (info)	Seller cost (info)	Seller 成本（参考）
+Mode Simpel: menu & kolom inti saja.	Simple mode: core menus & columns only.	简洁模式：仅显示核心菜单与列。
+Mode tampilan	View mode	显示模式
+Mulai	Start	开始
+Mulai dipotong	Deductions start	开始扣款
+Mulai potong	Start deducting	开始扣款
+Mutasi Saldo	Balance movements	余额变动
+NDE · Prive	Non-deductible · Drawings	不可抵扣 · 业主提款
+NIK (KTP)	ID number (KTP)	身份证号（KTP）
+NIK duplikat	Duplicate ID number	身份证号重复
+NITKU / ID TKU	NITKU / TKU ID	NITKU／TKU 编号
+NITKU kosong (Coretax memakai NPWP + 000000)	NITKU empty (Coretax uses tax ID + 000000)	NITKU 为空（Coretax 使用税号 + 000000）
+NPWP (opsional)	Tax ID (optional)	税号（可选）
+NPWP Pemotong	Withholder tax ID	扣缴人税号
+Nama rekening	Account name	账户名
+Nasional	National	全国
+Net	Net	税后
+Neto	Net	净额
+No	No	否
+No HP	Phone no.	手机号
+No. HP	Phone no.	手机号
+No. HP / WhatsApp	Phone / WhatsApp	手机／WhatsApp
+No Absen Mesin	Machine attendance no.	打卡机编号
+No. absen (ID mesin)	Attendance no. (machine ID)	打卡编号（机器 ID）
+No. BPJS Kes	BPJS Health no.	BPJS 医疗号
+No. BPJS Kesehatan	BPJS Health no.	BPJS 医疗号
+No. BPJS Ketenagakerjaan	BPJS Employment no.	BPJS 就业保险号
+No. BPJS Ketenagakerjaan (NPP)	BPJS Employment no. (NPP)	BPJS 就业保险号（NPP）
+No. BPJS TK	BPJS Employment no.	BPJS 就业保险号
+No. Nota	Receipt no.	票据号
+Nominal per kejadian	Amount per occurrence	每次金额
+Nomor	Number	编号
+Nomor Passport	Passport number	护照号码
+Nomor rak, mis. RAK 07-C.	Shelf number, e.g. RAK 07-C.	货架编号，例如 RAK 07-C。
+Nonaktifkan	Deactivate	停用
+Nonaktifkan SKU	Deactivate SKU	停用 SKU
+Objek PPh 21	Subject to income tax	个税应税项目
+Oleh	By	操作人
+Operasional lain	Other operations	其他运营
+Operasional lain-lain	Other operating	其他运营
+Opsional, mis. 16.	Optional, e.g. 16.	可选，例如 16。
+Opsional.	Optional.	可选。
+Orang pribadi	Individual	个人
+Orang pribadi (OP)	Individual (OP)	个人（OP）
+Otomatisasi (Robot)	Automation (Robot)	自动化（机器人）
+Outstanding	Outstanding	未结
+PDF formulir	Form PDF	表单 PDF
+PKWTT (tetap)	PKWTT (permanent)	PKWTT（长期）
+PPh 21 & Coretax	Income tax & Coretax	个税与 Coretax
+PPh 21 DTP (ditanggung pemerintah, dibayar tunai)	Government-borne income tax (paid in cash)	政府承担个税（现金发放）
+PPh 21, BPJS, kasbon	Income tax, BPJS, cash advances	个税、BPJS、预支
+PPh Final UMKM	SME final income tax	中小企业最终所得税
+PPh dipotong	Tax withheld	已扣税额
+PPh setahun	Annual income tax	全年个税
+Packer	Packer	打包员
+Packing	Packing	打包
+Panduan	Guide	使用指南
+Panduan PayrollKu	PayrollKu guide	PayrollKu 使用指南
+Pariwisata / Hotel	Tourism / Hotel	旅游／酒店
+Pasangkan	Link	关联
+Password minimal 8 karakter.	Password must be at least 8 characters.	密码至少 8 个字符。
+Password:	Password:	密码：
+Payroll	Payroll	工资
+Payroll disetujui.	Payroll approved.	工资单已批准。
+Pegawai tetap	Permanent staff	长期员工
+Pekerjaan	Job	工作
+Pembagi upah harian	Daily wage divisor	日薪除数
+Pembagi upah sejam	Hourly wage divisor	时薪除数
+Pembayaran tercatat.	Payment recorded.	付款已登记。
+Pembelian aset / peralatan	Asset / equipment purchases	购置资产／设备
+Penarikan Dana	Withdrawals	提现
+Pending	Pending	待处理
+Penerima	Recipient	收款人
+Penerima,	Recipient,	收款人，
+Penerima Barang (Invoice)	Goods receiver (Invoice)	收货员（发票）
+Penerimaan barang	Goods receipts	收货
+Penerimaan barang & invoice supplier	Goods receipts & supplier invoices	收货与供应商发票
+Pengali upah sejam (%)	Hourly wage multiplier (%)	时薪倍数（%）
+Pengelola platform	Platform admin	平台管理员
+Penggantian Biaya	Reimbursements	报销
+Penggantian Biaya (Reimbursement)	Reimbursements	报销
+Penggantian biaya	Reimbursements	报销
+Penggantian biaya · Ajukan	Reimbursements · Submit	报销 · 提交
+Penghasilan Kotor	Gross income	应发收入
+Penghasilan Marketplace	Marketplace income	平台收入
+Penghitung	Counter	清点人
+Pengiriman	Shipping	发货
+Pengiriman / kurir	Shipping / courier	发货／快递
+Penting	Important	重要
+Penuh	Full	完全
+Penyesuaian	Adjustments	调整
+Penyesuaian periode berikutnya	Next period adjustment	下期调整
+Per menit	Per minute	每分钟
+Per paket packing	Per packed parcel	每个打包包裹
+Per penghitung label	Per label counter	按标签清点人
+Per picker (hitung ulang)	Per picker (recount)	按拣货员（重新清点）
+Peralatan & Inventaris	Equipment & fixtures	设备与器具
+Percobaan	Probation	试用
+Perdagangan / Toko	Trade / Retail	贸易／零售
+Perhitungan	Calculation	计算
+Perihal	Subject	事由
+Peringatan	Warnings	提醒
+Peringatan kepatuhan	Compliance warnings	合规提醒
+Peringatan sebelum persetujuan	Warnings before approval	审批前提醒
+Perlengkapan & perawatan kendaraan	Vehicle supplies & maintenance	车辆用品与保养
+Perlengkapan kantor	Office supplies	办公用品
+Perlengkapan kantor & ATK	Office supplies & stationery	办公用品与文具
+Perlu Tindakan	Needs action	待处理事项
+Perlu tindakan	Needs action	待处理事项
+Perlu daftar nominatif	Needs entertainment list	需要招待明细
+Perlu dipasang	Needs linking	需要关联
+Permintaan penghapusan Anda sedang diproses.	Your deletion request is being processed.	您的删除申请正在处理中。
+Persiapan	Setup	准备
+Perubahan	Changes	变更
+Perubahan disetujui.	Change approved.	变更已批准。
+Perubahan ditolak.	Change rejected.	变更已驳回。
+Pesanan, stok & denda	Orders, stock & fines	订单、库存与罚款
+Petunjuk	Instructions	说明
+Petunjuk pengisian	Filling instructions	填写说明
+Picker/Packer	Picker/Packer	拣货员／打包员
+Pindah: transfer terpisah	Move: separate transfer	改为：单独转账
+Posisi	Position	职位
+Potong	Deduct	扣除
+Premi asuransi	Insurance premiums	保险费
+Pribadi	Personal	个人
+Privasi Saya	My privacy	我的隐私
+Produk, Pesanan, Resep & Katalog	Products, Orders, Recipes & Catalogue	商品、订单、配方与目录
+Produk, foto & modal	Products, photos & cost	商品、照片与成本
+Profil	Profile	个人资料
+Proses payroll	Process payroll	处理工资
+Proses ulang	Reprocess	重新处理
+Provinsi	Province	省
+Pulang	Clock out	下班
+Pulang cepat	Early leave	早退
+Pulang lebih awal	Leaving early	提前下班
+Punya SKU Gudang	Has warehouse SKU	有仓库 SKU
+QR code verifikasi 2 langkah	2-step verification QR code	两步验证二维码
+Radius (m)	Radius (m)	半径（米）
+Rahasia	Confidential	保密
+Rahasia - dibuat otomatis, sah tanpa tanda tangan	Confidential - generated automatically, valid without signature	保密 - 自动生成，无需签名即有效
+Rak · SKU Gudang	Shelf · Warehouse SKU	货架 · 仓库 SKU
+Raksa tingkat Admin + katalog (foto & rak)	Raksa admin level + catalogue (photos & shelves)	Raksa 管理员级别 + 目录（照片与货架）
+Raksa · Penuh	Raksa · Full	Raksa · 完全
+Raksa · Input	Raksa · Enter	Raksa · 录入
+Raksa: Pending & denda sendiri	Raksa: Pending & own fines	Raksa：待处理与本人罚款
+Rekap	Summary	汇总
+Rekap bulanan	Monthly summary	月度汇总
+Rekap payroll	Payroll summary	工资汇总
+Rekap tahunan pegawai tetap	Annual summary for permanent staff	长期员工年度汇总
+Rekonsiliasi Saldo & Fiskal	Balance & tax reconciliation	余额与纳税调整
+Rendah (%)	Low (%)	低（%）
+Rendah — 0,54% (gudang, packing, ritel)	Low — 0.54% (warehouse, packing, retail)	低 — 0.54%（仓库、打包、零售）
+Sangat rendah (%)	Very low (%)	很低（%）
+Sangat rendah — 0,24% (kantor, toko)	Very low — 0.24% (office, shop)	很低 — 0.24%（办公室、店铺）
+Sedang (%)	Medium (%)	中（%）
+Sedang — 0,89% (manufaktur ringan)	Medium — 0.89% (light manufacturing)	中 — 0.89%（轻工制造）
+Tinggi (%)	High (%)	高（%）
+Tinggi — 1,27% (konstruksi ringan, bengkel)	High — 1.27% (light construction, workshops)	高 — 1.27%（轻型建筑、修理厂）
+Sangat tinggi (%)	Very high (%)	很高（%）
+Sangat tinggi — 1,74% (tambang, konstruksi berat)	Very high — 1.74% (mining, heavy construction)	很高 — 1.74%（采矿、重型建筑）
+Reset password portal	Reset portal password	重置门户密码
+Resign	Resigned	离职
+Resign / PHK	Resignation / termination	离职／解雇
+Resep / Kombinasi	Recipes / Bundles	配方／组合
+Resep Seller	Seller recipes	Seller 配方
+Resep Seller (HPP per platform)	Seller recipes (COGS per platform)	Seller 配方（各平台成本）
+Review	Review	审核
+Riwayat perubahan	Change history	变更记录
+Riwayat versi	Version history	版本记录
+Rincian	Details	明细
+Ringkasan	Summary	摘要
+Robot menyamakan stok BigSeller	Robot syncs BigSeller stock	机器人同步 BigSeller 库存
+SKU Gudang (stok Gudang Besar)	Warehouse SKU (main warehouse stock)	仓库 SKU（大仓库库存）
+SKU gudang	Warehouse SKU	仓库 SKU
+SKU kosong	Empty SKU	空 SKU
+STATUS PTKP	PTKP STATUS	PTKP 状态
+Status PTKP	PTKP status	PTKP 状态
+Status PTKP (menikah/tanggungan)	PTKP status (marital/dependants)	PTKP 状态（婚姻／受抚养人）
+Status Pegawai	Employment status	雇佣状态
+Status kerja	Work status	工作状态
+SUB TOTAL	SUBTOTAL	小计
+Sub total	Subtotal	小计
+Sakit	Sick	病假
+Salah ambil barang (varian/SKU tertukar)	Wrong item picked (variant/SKU swapped)	拣错商品（规格／SKU 混淆）
+Salin	Copy	复制
+Salin link	Copy link	复制链接
+Salin pesan	Copy message	复制消息
+Sandi	Password	密码
+Saya	Me	我
+Scan	Scan	扫描
+Scan QR code	Scan QR code	扫描二维码
+Scan pertama	First scan	首次扫描
+Sektor	Sector	行业
+Selamat pagi	Good morning	早上好
+Selamat siang	Good afternoon	中午好
+Selamat sore	Good afternoon	下午好
+Selamat malam	Good evening	晚上好
+Semua karyawan dibebankan ke badan usahanya masing-masing.	All employees are charged to their own legal entity.	所有员工的费用计入各自的法人主体。
+Sertifikat/Fasilitas	Certificates/Facilities	证书／设施
+Sesi berakhir	Session expired	会话已过期
+Sesuai akta, cth. PT Maju Jaya Abadi	As in the deed, e.g. PT Maju Jaya Abadi	按公司章程填写，例如 PT Maju Jaya Abadi
+Seterusnya	Onwards	以后
+Shift	Shift	班次
+Siap digunakan!	Ready to use!	可以使用了！
+Simpel	Simple	简洁
+Sisa kasbon	Cash advance balance	预支余额
+Sistem	System	系统
+Skema	Scheme	方案
+Slip	Payslip	工资条
+Sumber	Source	来源
+Supplier & kode supplier	Suppliers & supplier codes	供应商与供应商编码
+Syarat	Requirements	条件
+Take home pay (ditransfer)	Take-home pay (transferred)	实发工资（已转账）
+Tambah peran	Add role	添加角色
+Tambah/impor	Add/import	添加／导入
+Tambah/ubah	Add/edit	添加／修改
+Tambah/ubah/impor	Add/edit/import	添加／修改／导入
+Tambahan	Extra	附加
+Tambahan istri berpenghasilan digabung	Additional for combined working spouse	配偶有收入合并申报的附加额
+Tambahan per tanggungan	Additional per dependant	每名受抚养人附加额
+Tambahan status kawin	Additional for married status	已婚附加额
+Tampilan	Display	显示
+Tampilkan	Show	显示
+Tampilkan pinyin	Show pinyin	显示拼音
+Tandai perlu dicek lagi	Mark as needing another check	标记为需再次核查
+Tanggapi sanggahan	Respond to objection	回复异议
+Tanggungan 0–3 orang	0–3 dependants	受抚养人 0–3 人
+Tanpa foto	No photo	无照片
+Tarif	Rate	费率
+Tarif %	Rate %	费率 %
+Tekstil & Pakaian	Textiles & Apparel	纺织与服装
+Telat	Late	迟到
+Telepon	Phone	电话
+Tema terang/gelap	Light/dark theme	浅色／深色主题
+Tempat	Place	地点
+Tempat lahir	Place of birth	出生地
+Template	Template	模板
+Template Excel	Excel template	Excel 模板
+Terapkan	Apply	应用
+Tercatat	Recorded	已登记
+Terima barang tanpa melihat harga	Receive goods without seeing prices	收货时不显示价格
+Terima undangan	Accept invitation	接受邀请
+Terkunci	Locked	已锁定
+Terlalu banyak percobaan.	Too many attempts.	尝试次数过多。
+Terlalu banyak percobaan. Coba lagi beberapa menit lagi.	Too many attempts. Try again in a few minutes.	尝试次数过多，请几分钟后再试。
+Terlalu banyak permintaan.	Too many requests.	请求过多。
+Terlalu banyak permintaan. Tunggu sebentar.	Too many requests. Wait a moment.	请求过多，请稍候。
+Terlalu sering	Too often	过于频繁
+Terlalu sering. Coba lagi nanti.	Too often. Try again later.	操作过于频繁，请稍后再试。
+Terlalu sering. Tunggu beberapa menit.	Too often. Wait a few minutes.	操作过于频繁，请等待几分钟。
+Terlambat	Late	迟到
+Terlambat (kali)	Late (times)	迟到（次）
+Terlambat (menit)	Late (minutes)	迟到（分钟）
+Tersalin	Copied	已复制
+Terverifikasi	Verified	已核实
+Tetap	Permanent	长期
+Tetap ajukan walau melewati batas kebijakan	Submit anyway despite exceeding policy limits	即使超出政策上限仍提交
+Tgl Pemotongan	Withholding date	扣缴日期
+Tim	Team	团队
+Tindakan	Actions	操作
+Tinjau berikutnya	Next review	下次审核
+Tinjau kenaikan berikutnya	Next raise review	下次调薪审核
+Tol & parkir	Tolls & parking	过路费与停车费
+Tolak	Reject	驳回
+Toleransi pulang cepat	Early-leave tolerance	早退宽限
+Toleransi telat (menit)	Lateness tolerance (minutes)	迟到宽限（分钟）
+Total biaya	Total cost	费用合计
+Transfer	Transfer	转账
+Transfer terpisah	Separate transfer	单独转账
+Transportasi	Transport	交通
+Transportasi (ojek/taksi online)	Transport (ride-hailing)	交通（网约车）
+Tujuan / keterangan	Purpose / notes	用途／说明
+Tunda	Defer	顺延
+Tunj. PPh	Tax allow.	个税补贴
+Ubah pilihan Potong / Anulir / Tunda dulu, lalu simpan.	Change the Deduct / Waive / Defer choice first, then save.	请先修改“扣除／免除／顺延”选项，然后保存。
+Ukuran	Size	尺寸
+Umum	General	通用
+Undang lewat email	Invite by email	通过邮件邀请
+Undang tim Anda	Invite your team	邀请您的团队
+Undangan	Invitations	邀请
+Undangan dibuat.	Invitation created.	邀请已创建。
+Undangan menunggu	Pending invitations	待接受的邀请
+Unggah file (PDF/JPG, maks 10 MB)	Upload file (PDF/JPG, max 10 MB)	上传文件（PDF/JPG，最大 10 MB）
+Unggah manual	Manual upload	手动上传
+Upah Harian	Daily wage	日薪
+Upah harian	Daily wage	日薪
+Upah dasar	Base wage	基本工资
+Upah dasar (opsional)	Base wage (optional)	基本工资（可选）
+Upah sejam	Hourly wage	时薪
+Urutan	Order	顺序
+Usaha	Business	企业
+Username	Username	用户名
+Username:	Username:	用户名：
+Username 3–30 karakter: huruf kecil, angka, titik, strip	Username 3–30 characters: lowercase letters, numbers, dots, dashes	用户名 3–30 个字符：小写字母、数字、点、短横线
+Utang PPh 21	Income tax payable	应交个税
+Verifikasi	Verify	验证
+Verifikasi 2 langkah	2-step verification	两步验证
+Verifikasi 2 langkah diperlukan.	2-step verification required.	需要两步验证。
+Waktu	Time	时间
+Wajib	Required	必填
+Ya	Yes	是
+Ya — memungut PPN	Yes — charges VAT	是 — 收取增值税
+barang tahan lama ≥ Rp1 jt	durable goods ≥ Rp1 million	耐用品 ≥ Rp100 万
+baris siap diimpor.	rows ready to import.	行可导入。
+beda label	label mismatch	标签不符
+biaya kesehatan	health costs	医疗费用
+bulanan tetap	fixed monthly	固定月薪
+cth. Admin Gudang, Purchasing	e.g. Warehouse admin, Purchasing	例如：仓库管理员、采购
+cth. Admin HR, Akuntansi, Supervisor Gudang	e.g. HR admin, Accounting, Warehouse supervisor	例如：人事管理员、会计、仓库主管
+cth. Lupa absen, ada surat tugas	e.g. Forgot to check in, has an assignment letter	例如：忘记打卡、有派遣函
+dihapus otomatis	deleted automatically	自动删除
+disembunyikan (butuh izin data pribadi)	hidden (needs personal data permission)	已隐藏（需要个人资料权限）
+disembunyikan (butuh izin gaji)	hidden (needs salary permission)	已隐藏（需要工资权限）
+disetujui lalu dikunci	approved, then locked	批准后锁定
+hari istirahat	rest day	休息日
+hari kerja	working day	工作日
+jamuan relasi	client hospitality	宴请客户
+libur resmi	official holiday	法定假日
+makan bersama relasi/klien	meals with clients/partners	与客户／伙伴用餐
+s/d masa	to period	至期间
+sampai ada versi baru	until a new version exists	直到有新版本
+sudah berakhir	ended	已结束
+· modal Seller	· Seller cost	· Seller 成本
+· tunjangan tetap	· fixed allowances	· 固定津贴
+— lihat baris yang ditandai merah.	— see the rows marked red.	— 请查看标红的行。
+• Status PTKP: TK/0 … TK/3, K/0 … K/3.	• PTKP status: TK/0 … TK/3, K/0 … K/3.	• PTKP 状态：TK/0 … TK/3，K/0 … K/3。
+• NIK 16 digit, NPWP boleh kosong (NIK berlaku sebagai NPWP).	• 16-digit ID number; tax ID may be blank (the ID number works as tax ID).	• 身份证号 16 位，税号可留空（身份证号可作税号）。
+16 digit	16 digits	16 位
+5–20 digit	5–20 digits	5–20 位
+Januari	January	一月
+Februari	February	二月
+Maret	March	三月
+April	April	四月
+Mei	May	五月
+Juni	June	六月
+Juli	July	七月
+Agustus	August	八月
+September	September	九月
+Oktober	October	十月
+November	November	十一月
+Desember	December	十二月
+Januari {0}	January {0}	{0} 年 1 月
+Februari {0}	February {0}	{0} 年 2 月
+Maret {0}	March {0}	{0} 年 3 月
+April {0}	April {0}	{0} 年 4 月
+Mei {0}	May {0}	{0} 年 5 月
+Juni {0}	June {0}	{0} 年 6 月
+Juli {0}	July {0}	{0} 年 7 月
+Agustus {0}	August {0}	{0} 年 8 月
+September {0}	September {0}	{0} 年 9 月
+Oktober {0}	October {0}	{0} 年 10 月
+November {0}	November {0}	{0} 年 11 月
+Desember {0}	December {0}	{0} 年 12 月
+Sen	Mon	周一
+Sel	Tue	周二
+Rab	Wed	周三
+Kam	Thu	周四
+Jum	Fri	周五
+Sab	Sat	周六
+Min	Sun	周日
+Kosong = sesuai pengaturan	Blank = per settings	留空 = 按设置
+Permenaker 6/2016: ≥12 bulan = 1× upah; 1–12 bulan = prorata	Manpower Reg. 6/2016: ≥12 months = 1× wage; 1–12 months = prorated	劳工部条例 6/2016：≥12 个月 = 1 个月工资；1–12 个月 = 按比例
+Alur: Draft (otomatis) → Review → Disetujui Pemilik → Dikunci. Yang sudah dikunci tidak bisa diubah; koreksi lewat penyesuaian.	Flow: Draft (automatic) → Review → Approved by owner → Locked. Locked payrolls can't be changed; correct via adjustments.	流程：草稿（自动）→ 审核 → 所有者批准 → 锁定。锁定后无法修改，请通过调整进行更正。
+perlu dicek	needs checking	需核查
+· bayar	· pay	· 发放
+Sub-akun	Sub-accounts	子账号
+Jenis usaha	Business type	业务类型
+Gross	Gross	税前
+Gross-up	Gross-up	税额补贴
+Gross / Net / Gross-up	Gross / Net / Gross-up	税前／税后／税额补贴
+Dasar lembur minimal (% dari total upah)	Minimum overtime base (% of total wage)	加班基数下限（占总工资 %）
+Admin	Admin	管理员
+Admin HR	HR admin	人事管理员
+Bank	Bank	银行
+Kode supplier	Supplier code	供应商编码
+Entertainment	Entertainment	招待
+Email	Email	邮箱
+Data	Data	数据
+Dibagi per paket	Split per parcel	按包裹分摊

@@ -1,0 +1,173 @@
+(jumlah {0})	(qty {0})	（数量 {0}）
+({0} ÷ {1} hari) × {2} hari	({0} ÷ {1} days) × {2} days	（{0} ÷ {1} 天）× {2} 天
+Absen tercatat, tetapi Anda {0} m dari lokasi kantor (di luar radius). HR akan meninjau.	Check-in recorded, but you're {0} m from the office (outside the radius). HR will review.	已打卡，但您距离办公地点 {0} 米（超出范围），人事将进行审核。
+Ada {0} hari tidak hadir tanpa keterangan, tetapi skema gaji "bulanan tetap" tidak memotong gaji.	There are {0} unexplained absence days, but the "fixed monthly" pay scheme doesn't deduct salary.	有 {0} 天无故缺勤，但“固定月薪”方案不扣工资。
+Ajukan invoice {0}?	Submit invoice {0}?	提交发票 {0}？
+Badan usaha {0}	Legal entity {0}	法人主体 {0}
+Barang ke-{0}: isi kode atau nama barang sesuai bon.	Item {0}: enter the code or name as on the receipt.	第 {0} 项商品：请按票据填写编码或名称。
+Barang {0}: belum ada SKU.	Item {0}: no SKU yet.	商品 {0}：尚无 SKU。
+Barang {0}: qty bon belum diisi.	Item {0}: receipt qty not filled.	商品 {0}：未填写票据数量。
+Batalkan invoice {0}?	Cancel invoice {0}?	取消发票 {0}？
+Bon dengan tanggal & nominal sama sudah ada di {0}	A receipt with the same date & amount already exists in {0}	相同日期与金额的票据已存在于 {0}
+Buat password baru untuk {0}? Password lama tidak berlaku lagi.	Create a new password for {0}? The old password will stop working.	为 {0} 创建新密码？旧密码将失效。
+Bulan {0} · total {1}	Month {0} · total {1}	{0} 月 · 合计 {1}
+Cicilan {0}; sisa kasbon {1} → {2}	Instalment {0}; cash advance balance {1} → {2}	分期 {0}；预支余额 {1} → {2}
+Cuti {0} hari kerja tersimpan.	{0} working days of leave saved.	已保存 {0} 个工作日的休假。
+Data bukti potong 1721-A1 tahun {0}	1721-A1 withholding slip data for {0}	{0} 年 1721-A1 扣缴凭证数据
+Data pribadi {0} · gaji {1}.	Personal data {0} · salary {1}.	个人资料 {0} · 工资 {1}。
+Dihitung ulang: {0} karyawan.	Recalculated: {0} employees.	已重新计算：{0} 名员工。
+Ditransfer ke {0} {1}	Transferred to {0} {1}	已转账至 {0} {1}
+Ditunda ke periode berikut: {0} Rp {1}	Deferred to next period: {0} Rp {1}	顺延至下期：{0} Rp {1}
+Draft payroll {0}	Draft payroll {0}	工资草稿 {0}
+Formulir Penggantian Biaya {0}	Reimbursement form {0}	报销单 {0}
+Foto bon baris {0} lebih dari 5 MB.	Receipt photo on row {0} is over 5 MB.	第 {0} 行的票据照片超过 5 MB。
+Foto sudah dihapus otomatis ({0}).	Photo was deleted automatically ({0}).	照片已自动删除（{0}）。
+Grup usaha: {0}	Business group: {0}	企业集团：{0}
+Halaman {0} / {1}	Page {0} / {1}	第 {0} ／ {1} 页
+Halaman {0} dari {1}	Page {0} of {1}	第 {0} 页，共 {1} 页
+Hapus barang {0}	Delete item {0}	删除商品 {0}
+Hapus peran "{0}"?	Delete role "{0}"?	删除角色“{0}”？
+Hapus peran {0}?	Delete role {0}?	删除角色 {0}？
+Hapus sub-akun "{0}"? Orang ini tidak bisa masuk lagi ke usaha ini.	Delete sub-account "{0}"? This person can no longer sign in to this business.	删除子账号“{0}”？此人将无法再登录该企业。
+Hapus {0} SKU?	Delete {0} SKUs?	删除 {0} 个 SKU？
+Harga tidak valid untuk {0}: "{1}"	Invalid price for {0}: "{1}"	{0} 的价格无效：“{1}”
+Harga {0} tidak valid.	Price {0} is invalid.	价格 {0} 无效。
+Hari libur {0} belum ada	No holidays for {0} yet	{0} 年假日尚未设置
+Input Invoice {0}	Enter invoice {0}	录入发票 {0}
+Invoice {0} disetujui.	Invoice {0} approved.	发票 {0} 已批准。
+Invoice {0} menunggu harga & persetujuan	Invoice {0} awaiting prices & approval	发票 {0} 待填价格与审批
+Isian tidak valid ({0})	Invalid entry ({0})	输入无效（{0}）
+Jumlah melebihi sisa hutang ({0}).	Amount exceeds the remaining payable ({0}).	金额超过剩余应付款（{0}）。
+Jurnal payroll {0}	Payroll journal {0}	工资凭证 {0}
+Kami mengirim link verifikasi ke {0}. Klik link tersebut, lalu masuk dengan email dan kata sandi Anda.	We've sent a verification link to {0}. Click it, then sign in with your email and password.	我们已向 {0} 发送验证链接。点击链接后，用邮箱和密码登录。
+Karyawan untuk {0}	Employees for {0}	{0} 的员工
+Kode produk {0} sudah ada. Tambah varian dari halaman produknya.	Product code {0} already exists. Add variants from its product page.	商品编码 {0} 已存在，请在其商品页面添加规格。
+Kode supplier ({0})	Supplier code ({0})	供应商编码（{0}）
+Kode {0} ditambahkan. Pilih SKU-nya.	Code {0} added. Choose its SKU.	编码 {0} 已添加，请选择其 SKU。
+Kode {0} sudah ada di daftar.	Code {0} is already in the list.	编码 {0} 已在列表中。
+Kode {0}: {1} SKU dari data sebelumnya	Code {0}: {1} SKUs from previous data	编码 {0}：来自之前数据的 {1} 个 SKU
+Kontrak {0} sudah berakhir {1} tetapi masih digaji.	{0}'s contract ended {1} but is still being paid.	{0} 的合同已于 {1} 到期，但仍在发薪。
+Masih dipakai {0} pengguna. Ganti peran mereka dulu.	Still used by {0} users. Change their role first.	仍有 {0} 名用户在使用，请先更换他们的角色。
+Melebihi batas potongan {0}% (PP 36/2021)	Exceeds the {0}% deduction cap (PP 36/2021)	超过 {0}% 扣款上限（PP 36/2021）
+NIK sudah dipakai oleh {0}.	ID number is already used by {0}.	身份证号已被 {0} 使用。
+NPWP {0} belum diisi (Beranda → Badan Usaha)	{0}'s tax ID not filled (Home → Legal entities)	{0} 的税号未填写（首页 → 法人主体）
+Nama di Invoice: {0}	Name on invoice: {0}	发票上的名称：{0}
+Nomor invoice terakhir yang sudah terpakai (tahun {0})	Last invoice number used (year {0})	已使用的最后发票编号（{0} 年）
+Nomor terakhir terpakai ({0})	Last number used ({0})	最后使用编号（{0}）
+Nonaktifkan {0}? Tokonya dilepas; invoice & payroll lama tetap tersimpan.	Deactivate {0}? Its stores are released; old invoices & payrolls stay saved.	停用 {0}？其店铺将解除关联，旧发票与工资单仍保留。
+Password baru: {0} — berikan kepadanya.	New password: {0} — give it to them.	新密码：{0} — 请交给本人。
+Payroll dikunci. {0} slip gaji dibuat.	Payroll locked. {0} payslips created.	工资单已锁定，已生成 {0} 张工资条。
+Payroll {0} menunggu persetujuan Anda	Payroll {0} awaits your approval	工资单 {0} 等待您审批
+Payroll {0} sudah disetujui — kunci & bayar	Payroll {0} approved — lock & pay	工资单 {0} 已批准 — 请锁定并发放
+Pembayaran {0} dicatat.	Payment {0} recorded.	付款 {0} 已登记。
+Pemerintah biasanya mengumumkan SKB libur nasional & cuti bersama {0} sekitar bulan September–Oktober. Tim PayrollKu akan menambahkannya; Anda juga bisa menambah sendiri.	The government usually announces {0}'s national holidays & collective leave around September–October. The PayrollKu team will add them; you can also add them yourself.	政府通常在 9–10 月左右公布 {0} 年的国定假日与集体休假。PayrollKu 团队会添加，您也可以自行添加。
+Penggantian biaya kesehatan {0}	Health cost reimbursement {0}	医疗费用报销 {0}
+Penggantian biaya {0}	Reimbursement {0}	报销 {0}
+Perbaiki Invoice {0}	Fix invoice {0}	修改发票 {0}
+Periksa {0} tarif pajak & BPJS	Check {0} tax & BPJS rates	核查 {0} 年税率与 BPJS 费率
+Pindahkan invoice ini ke {0}?\n\nNomor invoice akan diganti mengikuti penomoran kelompok tersebut.	Move this invoice to {0}?\n\nThe invoice number will change to follow that group's numbering.	将此发票移至 {0}？\n\n发票编号将按该业务组的编号规则更改。
+Reimbursement {0} (bukan upah, tidak kena pajak)	Reimbursement {0} (not wages, non-taxable)	报销 {0}（非工资，免税）
+Rekap payroll {0}	Payroll summary {0}	工资汇总 {0}
+SKU {0} dicatat sebagai SKU baru. Pemilik akan meninjaunya saat persetujuan.	SKU {0} is recorded as a new SKU. The owner will review it at approval.	SKU {0} 已记为新 SKU，所有者将在审批时核查。
+SKU {0} tidak ada di master.	SKU {0} isn't in the master.	SKU {0} 不在主数据中。
+SKU {0} tidak ditemukan di master.	SKU {0} not found in the master.	主数据中未找到 SKU {0}。
+Sandi untuk {0}	Password for {0}	{0} 的密码
+Sebagian gagal: {0}	Partly failed: {0}	部分失败：{0}
+Setiap tanggal {0}	Every {0}th of the month	每月 {0} 日
+Setujui invoice {0}?	Approve invoice {0}?	批准发票 {0}？
+Sisa cuti {0}	Leave remaining {0}	剩余假期 {0}
+Sisa kasbon berjalan: {0}. Dipotong otomatis setelah pajak, bukan penghasilan, bukan dasar BPJS. Ditunda bila melebihi batas 50% potongan.	Outstanding cash advance: {0}. Deducted automatically after tax; not income, not a BPJS base. Deferred if it exceeds the 50% deduction cap.	未还预支：{0}。税后自动扣除，不属于收入，也不计入 BPJS 基数。若超过 50% 扣款上限则顺延。
+Skema: {0}. Perubahan disimpan sebagai riwayat dengan tanggal berlaku.	Scheme: {0}. Changes are kept as history with an effective date.	方案：{0}。修改将作为历史记录并带生效日期保存。
+Slip Gaji {0}	Payslip {0}	工资条 {0}
+Slip Gaji {0} {1}	Payslip {0} {1}	工资条 {0} {1}
+Status PTKP tidak dikenal: {0}	Unknown PTKP status: {0}	未知 PTKP 状态：{0}
+Sub-akun "{0}" dibuat. Masuk dengan username ini dan sandi yang Anda isi.	Sub-account "{0}" created. Sign in with this username and the password you entered.	子账号“{0}”已创建，请用此用户名及您设置的密码登录。
+Sudah ada {0} kasbon aktif (batas {1}).	There are already {0} active cash advances (limit {1}).	已有 {0} 笔进行中的预支（上限 {1}）。
+Supplier {0} ditambahkan.	Supplier {0} added.	供应商 {0} 已添加。
+Tarif {0} tidak ditemukan untuk tanggal {1}. Periksa menu Tarif & Regulasi.	No {0} rate found for {1}. Check the Rates & regulations menu.	未找到 {1} 的 {0} 费率，请检查“费率与法规”菜单。
+Termin {0} hari	{0}-day terms	账期 {0} 天
+Tersimpan: {0} — kosongkan jika tidak diubah	Saved: {0} — leave blank if unchanged	已保存：{0} — 不修改请留空
+Tersimpan: {0}. Kosongkan bila tidak diubah.	Saved: {0}. Leave blank if unchanged.	已保存：{0}。不修改请留空。
+Tidak ada barang {0} pada periode ini	No {0} items in this period	本期没有{0}商品
+Tinjau gaji {0}	Review salary {0}	审核工资 {0}
+Ubah peran: {0}	Change role: {0}	修改角色：{0}
+Username {0} sudah dipakai di perusahaan ini.	Username {0} is already used in this company.	用户名 {0} 在本公司已被使用。
+Varian baru dari {0}	New variant of {0}	{0} 的新规格
+gaji pokok + tunjangan tetap {0}	base salary + fixed allowances {0}	基本工资 + 固定津贴 {0}
+lewat {0} hari	{0} days overdue	逾期 {0} 天
+pendapatan kena pajak {0} + premi JKK/JKM/BPJS Kes perusahaan {1}	taxable income {0} + company JKK/JKM/BPJS Health premiums {1}	应税收入 {0} + 公司缴纳的 JKK／JKM／BPJS 医疗保费 {1}
+produk {0} ({1} SKU)	product {0} ({1} SKUs)	商品 {0}（{1} 个 SKU）
+rata-rata upah 12 bulan {0}	12-month average wage {0}	12 个月平均工资 {0}
+upah borongan periode ini {0}	piecework pay this period {0}	本期计件工资 {0}
+{0} (karyawan)	{0} (employee)	{0}（员工）
+{0} (semua varian)	{0} (all variants)	{0}（全部规格）
+{0} SKU dihapus.	{0} SKUs deleted.	已删除 {0} 个 SKU。
+{0} ada selisih	{0} with discrepancies	{0} 个有差异
+{0} barang · {1} SKU · {2} diterima baik. Setelah diajukan, data terkunci kecuali dikembalikan Pemilik.	{0} items · {1} SKUs · {2} received in good condition. Once submitted, the data is locked unless the owner returns it.	{0} 件商品 · {1} 个 SKU · {2} 件完好收货。提交后数据将锁定，除非所有者退回。
+{0} baris hasil kerja tersimpan.	{0} output rows saved.	已保存 {0} 行工作成果。
+{0} baris siap.	{0} rows ready.	{0} 行已就绪。
+{0} belum diset	{0} not set	{0} 未设置
+{0} cocok dengan label	{0} match the label	{0} 个与标签一致
+{0} data jam cocok, {1} hari kerja diproses.	{0} time records matched, {1} working days processed.	{0} 条打卡记录匹配，已处理 {1} 个工作日。
+{0} ditambahkan, {1} diperbarui, {2} gagal.	{0} added, {1} updated, {2} failed.	新增 {0}，更新 {1}，失败 {2}。
+{0} hari	{0} days	{0} 天
+{0} hari diproses ulang.	{0} days reprocessed.	已重新处理 {0} 天。
+{0} hari lagi	in {0} days	{0} 天后
+{0} hari lembur belum disetujui (tidak dibayar).	{0} overtime days not approved (unpaid).	{0} 天加班未批准（不支付）。
+{0} invoice	{0} invoices	{0} 张发票
+{0} invoice Anda sedang menunggu persetujuan Pemilik.	{0} of your invoices are awaiting owner approval.	您有 {0} 张发票正等待所有者审批。
+{0} invoice belum lunas	{0} unpaid invoices	{0} 张发票未结清
+{0} invoice dalam 7 hari	{0} invoices within 7 days	7 天内 {0} 张发票
+{0} invoice lama belum selesai.	{0} old invoices not finished.	{0} 张旧发票尚未完成。
+{0} invoice lewat jatuh tempo	{0} invoices overdue	{0} 张发票已逾期
+{0} karyawan	{0} employees	{0} 名员工
+{0} karyawan belum punya No. absen mesin	{0} employees have no machine attendance no.	{0} 名员工尚无打卡编号
+{0} karyawan belum punya no. rekening	{0} employees have no bank account no.	{0} 名员工尚无银行账号
+{0} karyawan bergaji bersih negatif. Perbaiki atau keluarkan dari payroll dulu.	{0} employees have negative net pay. Fix them or remove them from payroll first.	{0} 名员工实发工资为负，请先修正或将其移出工资单。
+{0} karyawan diperbarui.	{0} employees updated.	已更新 {0} 名员工。
+{0} kegiatan belum lengkap	{0} activities incomplete	{0} 项活动未填完
+{0} lembur disetujui.	{0} overtime entries approved.	已批准 {0} 条加班。
+{0} lembur menunggu persetujuan	{0} overtime entries awaiting approval	{0} 条加班待审批
+{0} pada {1}. Data tetap tersimpan sebagai dibatalkan.	{0} on {1}. The data stays saved as cancelled.	{0} 于 {1}。数据以“已取消”状态保留。
+{0} pengajuan cuti/izin	{0} leave/permission requests	{0} 条休假／请假申请
+{0} pengajuan kasbon	{0} cash advance requests	{0} 条预支申请
+{0} pengguna masih memakai peran ini. Pindahkan dulu ke peran lain.	{0} users still have this role. Move them to another role first.	仍有 {0} 名用户使用此角色，请先将其转到其他角色。
+{0} slip gaji dibuat ulang.	{0} payslips regenerated.	已重新生成 {0} 张工资条。
+{0} × 1 (masa kerja {1} bulan)	{0} × 1 ({1} months of service)	{0} × 1（工龄 {1} 个月）
+{0} × {1} hari hadir	{0} × {1} days present	{0} × {1} 天出勤
+{0} × {1}/12 (masa kerja {2} bulan)	{0} × {1}/12 ({2} months of service)	{0} × {1}/12（工龄 {2} 个月）
+{0}: qty diterima belum diisi.	{0}: qty received not filled.	{0}：未填写收货数量。
+· lembur {0}m ({1})	· overtime {0}m ({1})	· 加班 {0} 分钟（{1}）
+· selisih {0}{1}	· difference {0}{1}	· 差异 {0}{1}
+× {0}/{1} hari (prorata masuk/keluar)	× {0}/{1} days (prorated join/leave)	× {0}/{1} 天（入职／离职按比例）
+, {0} sedang di sesi SO lain	, {0} in another stock count	，{0} 正在其他盘点中
+, {0} sudah ada	, {0} already exist	，{0} 已存在
+File {0} dari {1}…	File {0} of {1}…	文件 {0}／{1}…
+Gaji admin & packer bulan {0}	Admin & packer salaries for {0}	{0} 月管理员与打包员工资
+Ganti data {0}, di luar itu dibiarkan	Replace {0} data, leave the rest	替换 {0} 的数据，其余保留
+Ganti isi {0} SKU kombinasi di file ini, resep lain dibiarkan	Replace the contents of {0} bundle SKUs in this file, leave other recipes	替换此文件中 {0} 个组合 SKU 的内容，其他配方保留
+Hapus faktur {0} beserta {1} barisnya?	Delete invoice {0} and its {1} rows?	删除发票 {0} 及其 {1} 行？
+Hapus invoice {0} beserta {1} barisnya?	Delete invoice {0} and its {1} rows?	删除发票 {0} 及其 {1} 行？
+Hapus resep {0} beserta {1} komponennya?	Delete recipe {0} and its {1} components?	删除配方 {0} 及其 {1} 个组成项？
+Harga Modal {0} produk diperbarui.	Cost price updated for {0} products.	已更新 {0} 个商品的成本价。
+Kosongkan seluruh {0} baris di {1}?	Clear all {0} rows in {1}?	清空 {1} 中的全部 {0} 行？
+Penarikan bulan {0}	Withdrawals for {0}	{0} 月提现
+Perbarui Harga Modal {0} SKU yang cocok, SKU baru ditambahkan	Update cost price for {0} matching SKUs, new SKUs are added	更新 {0} 个匹配 SKU 的成本价，新增新 SKU
+Perbarui {0} SKU yang sudah ada, tambahkan sisanya	Update {0} existing SKUs, add the rest	更新 {0} 个已有 SKU，其余新增
+Perkiraan {0} untuk {1} SKU — sebentar lagi.	About {0} for {1} SKUs — almost there.	预计 {1} 个 SKU 需 {0} — 马上就好。
+Perkiraan {0} untuk {1} SKU, dihitung setelah kode captcha diisi.	About {0} for {1} SKUs, counted from when the captcha is entered.	预计 {1} 个 SKU 需 {0}，从输入验证码后开始计算。
+Pesanan {0}, cair {1}	Orders {0}, paid out {1}	订单 {0}，到账 {1}
+Putuskan "{0}" dari Business Manager? Pengambilan data toko ini berhenti. Data yang sudah diimpor tetap aman, dan toko bisa dihubungkan lagi kapan saja.	Disconnect "{0}" from Business Manager? Data fetching for this store stops. Imported data stays safe, and the store can be reconnected any time.	从 Business Manager 断开“{0}”？将停止获取此店铺数据。已导入的数据仍安全，店铺可随时重新连接。
+Sudah tercatat {0} · {1}	Already recorded {0} · {1}	已登记 {0} · {1}
+Toko "{0}" tidak akan diambil lagi. Bisa diaktifkan kembali kapan saja.	Store "{0}" won't be fetched any more. It can be reactivated any time.	将不再获取店铺“{0}”的数据，可随时重新启用。
+{0} SKU diminta hitung ulang	{0} SKUs requested for recount	{0} 个 SKU 被要求重新清点
+{0} baris kembar di {1}	{0} duplicate rows in {1}	{1} 中有 {0} 行重复
+{0} berutang ke {1} {2}	{0} owes {1} {2}	{0} 欠 {1} {2}
+{0} foto gagal dimuat — linknya mungkin sudah mati	{0} photos failed to load — the links may be dead	{0} 张照片加载失败 — 链接可能已失效
+{0} foto terpasang ke SKU-nya.	{0} photos attached to their SKUs.	{0} 张照片已关联到对应 SKU。
+{0} pasangan dilewati karena jumlahnya kosong atau nol.	{0} pairs skipped because the quantity is empty or zero.	{0} 组因数量为空或为零被跳过。
+{0} pesanan baru, {1} status berubah	{0} new orders, {1} status changes	新订单 {0} 张，状态变更 {1} 张
+{0} produk · {1} halaman · {2}	{0} products · {1} pages · {2}	{0} 个商品 · {1} 页 · {2}
+{0} produk · {1} kategori · {2} halaman A4	{0} products · {1} categories · {2} A4 pages	{0} 个商品 · {1} 个分类 · {2} 页 A4
+{0} transaksi rek koran masuk ke Jurnal Manual (bisa dilihat & diubah di sana).	{0} bank statement transactions went into Manual journals (view & edit them there).	{0} 笔银行对账单交易已计入手工凭证（可在那里查看和修改）。
+· hitung ke-{0}	· count #{0}	· 第 {0} 次清点

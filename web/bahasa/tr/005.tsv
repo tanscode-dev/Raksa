@@ -1,0 +1,416 @@
+No. karyawan	Employee No.	员工编号
+No. kontrak	Contract No.	合同编号
+No. Pesanan	Order No.	订单号
+No. Pesanan Terhubung	Linked order No.	关联订单号
+No. rekening	Account number	银行账号
+No. rekening 5–20 digit	Account number 5–20 digits	银行账号 5–20 位
+No. rekening sama dengan karyawan lain.	Same account number as another employee.	银行账号与其他员工相同。
+Nomor dokumen bentrok, coba simpan lagi.	Document number clash, try saving again.	单据编号冲突，请重新保存。
+nomor faktur	invoice number	发票号
+Nomor kontrak	Contract number	合同编号
+Nomor Pesanan	Order number	订单号
+Nomor pesanan	Order number	订单号
+nomor pesanan	order number	订单号
+Nomor pesanan tidak ditemukan di upload	Order number not found in the upload	上传数据中未找到订单号
+Nomor Rak	Shelf number	货架编号
+Nomor rekening hanya angka	Account number must be digits only	银行账号只能是数字
+Nomor retur	Return number	退货编号
+Nomor terakhir diatur di Invoice → Pengaturan	The last number is set in Invoice → Settings	最后编号在 发票 → 设置 中设定
+Nonaktifkan pengguna	Deactivate user	停用用户
+Notif uji dikirim, tunggu beberapa detik	Test notification sent, wait a few seconds	测试通知已发送，请稍候几秒
+Notif uji tidak terkirim:	Test notification not sent:	测试通知未发送：
+Notifikasi di HP	Phone notifications	手机通知
+Notifikasi dimatikan di perangkat ini	Notifications are off on this device	此设备已关闭通知
+NPWP belum diisi	Tax ID not filled	税号未填写
+NPWP harus 15 atau 16 digit	Tax ID must be 15 or 16 digits	税号必须为 15 或 16 位
+NPWP harus 15 atau 16 digit.	Tax ID must be 15 or 16 digits.	税号必须为 15 或 16 位。
+NPWP perusahaan	Company tax ID	公司税号
+NPWP perusahaan belum diisi (Pengaturan → Perusahaan)	Company tax ID not filled (Settings → Company)	公司税号未填写（设置 → 公司）
+Nyala — 12 hari/tahun dibayar	On — 12 paid days/year	开启 — 每年 12 天带薪
+Nyala — cuti tahunan dibayar	On — paid annual leave	开启 — 带薪年假
+Nyala — maks. setengah hari	On — max. half a day	开启 — 最多半天
+Omzet bruto per bulan	Gross revenue per month	每月营业总额
+Ongkir Pengembalian (opsional)	Return shipping (optional)	退货运费（可选）
+Ongkir pengembalian barang	Return shipping	退货运费
+ongkir pengembalian barang karena kesalahan pembeli	return shipping due to buyer error	因买家原因的退货运费
+ongkir pengembalian barang yang ditanggung pembeli	buyer-paid return shipping	买家承担的退货运费
+ongkir pesanan gagal kirim	failed delivery shipping	配送失败运费
+ongkir retur	return shipping	退货运费
+Ongkir Retur Ditanggung Penjual	Seller-paid return shipping	卖家承担退货运费
+Ongkir retur yang ditanggung penjual	Seller-paid return shipping	卖家承担的退货运费
+ongkos kirim dibayar oleh penjual	shipping paid by seller	卖家支付的运费
+Ongkos Kirim Pengembalian Barang	Return shipping cost	退货运费
+ongkos kirim pengembalian barang	return shipping cost	退货运费
+ongkos kirim yang dibayarkan ke jasa kirim	shipping paid to the courier	支付给快递的运费
+Ongkos Masuk	Inbound cost	进货运费
+Ongkos masuk / biaya lain	Inbound cost / other costs	进货运费／其他费用
+Opsional. Akun portal cukup pakai username.	Optional. A portal account just needs a username.	可选。员工门户账号只需用户名。
+Orang ini masuk ke Business Manager dengan username	This person signs in to Business Manager with username	此人使用以下用户名登录 Business Manager
+Otomatis dari PayrollKu · baca-saja	Automatic from PayrollKu · read-only	自动来自 PayrollKu · 只读
+Otomatis dari Raksa	Automatic from Raksa	自动来自 Raksa
+Otorisasi & kirim	Authorise & send	授权并发送
+Otorisasi & kirim ke BigSeller	Authorise & send to BigSeller	授权并发送到 BigSeller
+Otorisasi hanya oleh pemilik.	Only the owner can authorise.	仅所有者可授权。
+owner (ditolak BigSeller)	owner (rejected by BigSeller)	所有者（被 BigSeller 拒绝）
+PACKING BENAR	CORRECT PACKING	打包正确
+PACKING SALAH	WRONG PACKING	打包错误
+Packing salah	Wrong packing	打包错误
+Packing untuk:	Packing for:	打包对象：
+pada akun piutang platform ini, sisi Debit.	on this platform's receivable account, debit side.	在此平台的应收科目借方。
+Pajak & bank	Tax & bank	税务与银行
+Pajak atas bunga bank	Tax on bank interest	银行利息税
+pajak penghasilan pasal 22	income tax article 22	第 22 条所得税
+pajak penjualan atas voucher gmv max	sales tax on gmv max voucher	GMV Max 优惠券销售税
+Pajak, bank & akuntansi	Tax, bank & accounting	税务、银行与会计
+Pakai file dari tombol	Use the file from the button	使用按钮生成的文件
+Paket akan kembali ke toko. Input retur saat paket sampai.	The parcel will come back. Enter the return when it arrives.	包裹将退回店铺，到达后请录入退货。
+Paket batal setelah dikirim, akan kembali ke toko	Parcel cancelled after shipping, will come back	包裹发货后取消，将退回店铺
+Panduan halaman ini	Guide for this page	本页指南
+Pas untuk Anda	Right for you	适合您
+Pasangkan nama di Raksa ke karyawan	Link Raksa names to employees	将 Raksa 中的姓名关联到员工
+Pasangkan nama Raksa / ubah	Link Raksa name / change	关联 Raksa 姓名／修改
+Password baru	New password	新密码
+Password baru dibuat.	New password created.	新密码已创建。
+Password baru harus berbeda dari yang lama.	The new password must differ from the old one.	新密码必须与旧密码不同。
+Password berhasil diganti.	Password changed successfully.	密码修改成功。
+Payroll & Slip Gaji	Payroll & payslips	工资与工资单
+Payroll & slip gaji	Payroll & payslips	工资与工资单
+Payroll harus disetujui dulu	Payroll must be approved first	工资单须先批准
+Payroll periode ini untuk badan usaha tersebut sudah ada.	Payroll for this period already exists for that entity.	该主体本期工资单已存在。
+Payroll tidak ditemukan	Payroll not found	未找到工资单
+Payroll untuk periode ini sudah ada.	Payroll for this period already exists.	本期工资单已存在。
+PayrollKu lengkap + database karyawan	Full PayrollKu + employee database	完整 PayrollKu + 员工数据库
+Pcs dikeluarkan gudang	Pcs released by warehouse	仓库出库件数
+Pcs rusak	Damaged pcs	损坏件数
+PDF tidak bisa dibaca:	PDF can't be read:	无法读取 PDF：
+Pegang rak	Shelf in charge	负责货架
+Pelunasan kasbon via potong gaji	Cash advance repaid via salary deduction	通过扣工资偿还预支
+Pelunasan utang	Debt repayment	偿还债务
+Pelunasan utang supplier	Supplier payable settlement	支付供应商欠款
+Pembatalan diproses: denda tetap, stok dikoreksi	Cancellation processed: fine stays, stock corrected	取消已处理：罚款保留，库存已更正
+Pembayaran	Payments	付款
+Pembayaran belum diterima pada saat invoice ini dicetak.	Payment not yet received when this invoice was printed.	打印此发票时尚未收到付款。
+Pembebanan biaya gaji per badan usaha	Payroll cost allocation per entity	按主体分摊工资成本
+Pembeli bilang barang beda dari foto	Buyer says the item differs from the photo	买家称商品与图片不符
+Pembelian	Purchases	采购
+Pembelian aset tetap	Purchase of fixed assets	购置固定资产
+Pembelian bangunan	Purchase of buildings	购置建筑
+Pembelian dari Invoice Manager disegarkan	Purchases refreshed from Invoice Manager	已从发票管理刷新采购
+Pembelian kendaraan	Purchase of vehicles	购置车辆
+Pembelian peralatan & inventaris	Purchase of equipment & fixtures	购置设备与器具
+Pembelian Persediaan	Inventory purchases	采购库存
+Pembelian persediaan	Inventory purchases	采购库存
+Pembukuan berhasil dipulihkan.	Books restored successfully.	账簿已成功恢复。
+Pembukuan perangkat ini diangkat ke server	This device's books moved to the server	此设备的账簿已上传到服务器
+Pemetaan belum lengkap.	Mapping incomplete.	映射尚未完成。
+Pemilik & penerima tersimpan	Owner & saved recipients	所有者与已保存收款人
+Pemilik (semua akses)	Owner (all access)	所有者（全部权限）
+Pemilik akun ini:	Owner of this account:	此账号的所有者：
+Pemilik · semua akses	Owner · all access	所有者 · 全部权限
+Pemilik —	Owner —	所有者 —
+Pemotong (badan usaha)	Withholder (legal entity)	扣缴人（法人主体）
+Penarikan dana dari saldo marketplace	Withdrawal from marketplace balance	从平台余额提现
+penarikan dana dibuat di tabel Penarikan Dana.	withdrawals are created in the Withdrawals table.	提现记录在“提现”表中生成。
+Penarikan dana ke bank	Withdrawal to bank	提现到银行
+Penarikan dana ke rekening	Withdrawal to account	提现到账户
+Penarikan saldo Lazada	Lazada balance withdrawal	Lazada 余额提现
+Penarikan saldo Shopee	Shopee balance withdrawal	Shopee 余额提现
+Penarikan saldo TikTok Shop	TikTok Shop balance withdrawal	TikTok Shop 余额提现
+Pendapatan	Revenue	收入
+Pendapatan & beban lain	Other income & expenses	其他收入与费用
+Pendapatan Denda & Potongan Karyawan	Employee fines & deductions income	员工罚款与扣款收入
+Pendapatan denda & potongan karyawan	Employee fines & deductions income	员工罚款与扣款收入
+Pendapatan Lain	Other income	其他收入
+Pendapatan Lain-lain	Miscellaneous income	杂项收入
+Pendapatan lain-lain	Miscellaneous income	杂项收入
+Pendapatan Neto Belum Diakui	Unrecognised net revenue	未确认净收入
+Pending & gudang	Pending & warehouse	待处理与仓库
+Pending: pengurangan SKU Gudang Besar	Pending: main warehouse SKU deduction	待处理：大仓库 SKU 扣减
+Penerima bukan karyawan — tidak bisa lewat gaji.	Recipient isn't an employee — can't pay via payroll.	收款人不是员工 — 无法通过工资支付。
+Penerimaan	Receipts	收款
+Penerimaan lain (jurnal manual)	Other receipts (manual journal)	其他收款（手工凭证）
+Pengajuan terkirim ke HR.	Request sent to HR.	申请已发送给人事。
+Pengaman agar stok tidak terpotong dua kali	Safeguard so stock isn't deducted twice	防止库存被重复扣减
+Pengaturan Katalog	Catalogue settings	目录设置
+Pengaturan katalog	Catalogue settings	目录设置
+Pengaturan payroll	Payroll settings	工资设置
+Pengaturan payroll tersimpan.	Payroll settings saved.	工资设置已保存。
+Pengaturan perusahaan	Company settings	公司设置
+Pengecekan status langganan saat masuk	Subscription check on sign-in	登录时检查订阅状态
+Pengeluaran lain (jurnal manual)	Other payments (manual journal)	其他支出（手工凭证）
+PENGEMBALIAN	RETURN	退货
+Pengembalian Barang & Dana	Return & refund	退货退款
+pengembalian biaya kirim	shipping refund	运费退还
+Pengembalian dana di dalam pesanan	Refund within the order	订单内退款
+Pengembalian Dana ke Pembeli	Refund to buyer	退款给买家
+pengembalian dana komisi afiliasi	affiliate commission refund	联盟佣金退还
+Pengembalian dari pembeli	Returns from buyers	买家退货
+Pengembalian setelah dana cair (sheet Adjustment)	Refund after payout (Adjustment sheet)	结算后退款（调整表）
+Pengembalian setelah dana cair, dari sheet Adjustment	Refund after payout, from the Adjustment sheet	结算后退款，来自调整表
+Pengganti berbeda dengan sistem	Replacement differs from system	替换品与系统不一致
+Pengganti konfirmasi manual	Manual confirmation replacement	手动确认的替换品
+Penggantian Biaya Operasional dan Keperluan Perusahaan	Reimbursement of operating and company expenses	营运及公司费用报销
+Penggantian biaya · Setujui & bayar	Reimbursements · Approve & pay	费用报销 · 审批与支付
+Penggantian BigSeller belum diinput	BigSeller replacement not entered	BigSeller 替换尚未录入
+Pengguna	Users	用户
+Pengguna & log	Users & log	用户与日志
+pengguna ini	this user	此用户
+Pengguna sesuai kebutuhan	Users as needed	按需添加用户
+Pengguna tambahan	Additional users	额外用户
+pengguna tambahan	additional users	额外用户
+Penghasilan dari pesanan	Order income	订单收入
+Penghasilan Kena Pajak	Taxable income	应税所得
+Penghasilan Tidak Kena Pajak	Non-taxable income threshold (PTKP)	免税所得额（PTKP）
+penghasilan yang diterima	income received	已收收入
+Penghasilan yang telah dikenai PPh Final	Income already subject to final income tax	已缴纳最终所得税的收入
+Penghitung barang masuk	Incoming goods counter	入库清点员
+Pengurangan stok	Stock decrease	库存减少
+Penjualan Antar Badan Usaha	Inter-entity sales	主体间销售
+Penjualan Bruto	Gross sales	销售总额
+Penjualan bruto	Gross sales	销售总额
+Penjualan Manual	Manual sales	手动销售
+Penjualan manual	Manual sales	手动销售
+Penjualan Neto	Net sales	销售净额
+Penjualan neto	Net sales	销售净额
+Penjualan neto di laporan ini	Net sales in this report	本报表中的销售净额
+Penyesuaian dari periode sebelumnya	Prior-period adjustments	以前期间调整
+penyesuaian harga	price adjustment	价格调整
+Penyesuaian harga (%)	Price adjustment (%)	价格调整（%）
+Penyesuaian pos yang tidak menggerakkan kas	Adjustments for non-cash items	非现金项目调整
+Penyusutan Periode	Depreciation for the period	本期折旧
+per bulan ·	per month ·	每月 ·
+Per cabang/departemen	Per branch/department	按分店／部门
+Per denda pilih	For each fine choose	每笔罚款选择
+Per hari	Per day	每天
+Per hari hadir	Per day present	按出勤天
+Per karyawan per periode	Per employee per period	每位员工每期
+Per masa pajak	Per tax period	按纳税期
+Per program, karyawan & perusahaan	Per programme, employee & company	按项目、员工与公司
+Per toko	Per store	按店铺
+per toko ·	per store ·	按店铺 ·
+Per toko, posisi sampai	Per store, position as of	按店铺，截至
+PERAN	ROLE	角色
+Peran & otorisasi	Roles & authorisation	角色与授权
+Peran baru	New role	新角色
+Peran dan kewenangannya	Roles and their permissions	角色及其权限
+Peran dibuat.	Role created.	角色已创建。
+Peran dihapus.	Role deleted.	角色已删除。
+Peran diperbarui.	Role updated.	角色已更新。
+Peran gabungan	Combined role	组合角色
+peran gabungan	combined role	组合角色
+Peran tidak ditemukan.	Role not found.	未找到角色。
+Perbandingan per bulan ·	Comparison by month ·	按月比较 ·
+Perbandingan per toko ·	Comparison by store ·	按店铺比较 ·
+peredaran bruto pertama tiap tahun pajak	first gross turnover each tax year	每个纳税年度的首笔营业总额
+peredaran bruto pertama tiap tahun pajak (OP)	first gross turnover each tax year (individuals)	每个纳税年度的首笔营业总额（个人）
+Peredaran bruto rentang ini	Gross turnover for this range	此区间营业总额
+Peredaran bruto sudah melewati Rp 4,8 miliar setahun.	Gross turnover has exceeded Rp 4.8 billion a year.	年营业总额已超过 Rp 48 亿。
+Perhatian: Robot 2 juga sedang dijalankan oleh	Note: Robot 2 is also being run by	注意：机器人 2 也正由以下人员运行
+Perhatikan bahwa dampaknya ke laba ada	Note that the effect on profit is	请注意，对利润的影响为
+Perhiasan, jam, barang mewah	Jewellery, watches, luxury goods	珠宝、手表、奢侈品
+Periksa email Anda	Check your email	请查收邮件
+Periksa internet lalu muat ulang.	Check your internet, then reload.	请检查网络后重新加载。
+Periksa isian keputusan denda.	Check the fine decision entries.	请检查罚款决定的填写。
+Periksa isian.	Check your entries.	请检查填写内容。
+Periksa kembali isian Anda.	Please check your entries again.	请再次检查您的填写内容。
+Periksa kembali isian.	Check the entries again.	请再次检查填写内容。
+Periksa lalu kirim untuk review.	Check, then send for review.	检查后提交审核。
+Periksa peringatan lalu setujui.	Check warnings, then approve.	检查提醒后批准。
+Periksa tarif	Check rates	检查费率
+Periode	Period	期间
+Periode akhir	End period	结束期间
+Periode belum benar.	Period isn't valid.	期间不正确。
+Periode ini sudah dibuat per badan usaha. Pilih badan usaha.	This period is set up per legal entity. Choose an entity.	本期已按法人主体创建，请选择主体。
+Periode mulai	Start period	开始期间
+Periode tidak valid	Invalid period	期间无效
+Perkiraan denda	Estimated fine	预估罚款
+Perlakuan barang retur	Return item treatment	退货商品处理方式
+Perlakuan Pajak	Tax treatment	税务处理
+perlu Anda isi	you need to fill in	需要您填写
+perlu Anda jalankan	you need to run	需要您运行
+perlu Anda pasang	you need to install	需要您安装
+Perlu diambil / dicek di gudang	Needs picking / checking in the warehouse	需在仓库取货／核查
+Perlu dicek	Needs checking	需核查
+Perlu dicek (crosscheck)	Needs checking (cross-check)	需核查（交叉核对）
+Perlu dihitung picker	Picker needs to count	需由拣货员清点
+Perlu direkam	Needs recording	需要录制
+Perlu hak akses "Pengaturan" untuk mengubah.	Needs "Settings" permission to change.	需要“设置”权限才能修改。
+Perlu keputusan	Needs a decision	需要决定
+Perlu konfirmasi	Needs confirmation	需要确认
+Perlu perhatian:	Needs attention:	需注意：
+perlu tindakan	action needed	需要处理
+Permintaan data	Data requests	数据请求
+Permintaan perubahan data dari karyawan	Data change requests from employees	员工资料修改申请
+Permintaan perubahan dikirim ke HR untuk disetujui.	Change request sent to HR for approval.	修改申请已发送给人事审批。
+Permintaan terkirim ke Pemilik perusahaan.	Request sent to the company owner.	申请已发送给公司所有者。
+Permintaan tidak dikenal	Unknown request	未知申请
+Permintaan tidak ditemukan / sudah diproses	Request not found / already processed	未找到申请／已处理
+Perpanjang atau akhiri (kompensasi PKWT dihitung otomatis).	Extend or end (fixed-term compensation is calculated automatically).	续签或终止（定期合同补偿金自动计算）。
+Persediaan Barang Dagang	Merchandise inventory	库存商品
+Persediaan barang dagang	Merchandise inventory	库存商品
+Persetujuan diperlukan untuk melanjutkan.	Approval is required to continue.	需获批准才能继续。
+Persetujuan lembur	Overtime approval	加班审批
+Persiapan (sekali, ±1 hari)	Setup (once, ±1 day)	准备工作（一次性，约 1 天）
+pertama. Akun karyawan dibuat nanti dari menu Akun Login.	first. Employee accounts are created later from the Login accounts menu.	。员工账号稍后在“登录账号”菜单中创建。
+Perubahan akun neraca lainnya	Changes in other balance sheet accounts	其他资产负债表科目变动
+Perubahan gaji lebih dari (%)	Salary change over (%)	工资变动超过（%）
+Perubahan modal kerja	Changes in working capital	营运资金变动
+Perubahan stok	Stock changes	库存变动
+Perubahan stok:	Stock changes:	库存变动：
+Perusahaan	Company	公司
+Perusahaan belum dipilih.	No company selected.	尚未选择公司。
+Perusahaan relasi	Related company	关联公司
+Perusahaan tidak ditemukan	Company not found	未找到公司
+Pesanan baru	New orders	新订单
+pesanan baru,	new orders,	新订单，
+Pesanan belum ada di data upload	Order not in the uploaded data yet	上传数据中尚无此订单
+Pesanan berisi SKU ini	Orders containing this SKU	含此 SKU 的订单
+Pesanan dibatalkan setelah konfirmasi manual	Order cancelled after manual confirmation	手动确认后订单被取消
+pesanan hilang	lost order	订单丢失
+Pesanan per bulan	Orders per month	每月订单
+Pesanan per SKU	Orders per SKU	每个 SKU 的订单
+Pesanan → Semua Pesanan	Orders → All orders	订单 → 全部订单
+PIC Rak	Shelf PIC	货架负责人
+PIC rak belum ada untuk SKU ini. Pilih siapa PIC-nya:	No shelf PIC for this SKU yet. Choose who's in charge:	此 SKU 尚无货架负责人，请选择负责人：
+Pilih	Choose	选择
+Pilih 5 atau 6 hari	Choose 5 or 6 days	选择 5 天或 6 天
+Pilih badan usaha (CV/PT) untuk payroll ini.	Choose the legal entity (CV/PT) for this payroll.	请为此工资单选择法人主体（CV/PT）。
+Pilih badan usaha (pemotong) dulu	Choose the legal entity (withholder) first	请先选择法人主体（扣缴人）
+Pilih baris	Select rows	选择行
+Pilih bulan	Choose month	选择月份
+Pilih data lembur.	Select overtime data.	请选择加班数据。
+Pilih dulu nama toko di buku ini untuk	First choose the store name in this book for	请先在此账簿中选择店铺名称，用于
+Pilih file export platform	Choose platform export file	选择平台导出文件
+Pilih karyawan dan pekerjaan.	Choose employee and job.	请选择员工和工作。
+Pilih karyawan dari halaman rekap.	Choose an employee from the summary page.	请从汇总页选择员工。
+Pilih karyawan…	Choose employee…	选择员工…
+Pilih minimal 1 hari	Choose at least 1 day	至少选择 1 天
+Pilih minimal satu pesanan	Choose at least one order	至少选择一张订单
+Pilih nama karyawan	Choose employee name	选择员工姓名
+Pilih penyebab rusak.	Choose the cause of damage.	请选择损坏原因。
+Pilih peran	Choose role	选择角色
+Pilih periode cepat	Quick period	快捷期间
+Pilih perusahaan	Choose company	选择公司
+Pilih rentang bulan	Choose month range	选择月份区间
+Pilih semua di halaman ini	Select all on this page	全选本页
+Pilih semua yang belum punya SKU Gudang di halaman ini	Select all without a warehouse SKU on this page	选择本页所有尚无仓库 SKU 的项
+Pilih SKU	Choose SKU	选择 SKU
+Pilih SKU dan isi jumlah	Choose SKU and enter quantity	选择 SKU 并填写数量
+Pilih SKU dan isi qty (> 0).	Choose SKU and enter qty (> 0).	选择 SKU 并填写数量（> 0）。
+Pilih tampilan	Choose view	选择视图
+Pilih toko yang ditampilkan	Choose stores to show	选择要显示的店铺
+pilih tokonya dulu	choose the store first	请先选择店铺
+Pilih…	Choose…	选择…
+Pindah: bayar lewat gaji	Switch: pay via payroll	切换：通过工资支付
+Pindahkan ke	Move to	移至
+Pindahkan ke orang lain	Move to someone else	移给其他人
+Pindahkan pengaturan ke BM	Move settings to BM	将设置移至 BM
+Pinjaman modal usaha, paylater, dan utang di luar supplier.	Business loans, paylater, and non-supplier debts.	经营贷款、先买后付及供应商以外的债务。
+Piutang	Receivables	应收款
+Piutang Antar Badan Usaha	Inter-entity receivables	主体间应收款
+Piutang Karyawan (Kasbon)	Employee receivables (cash advances)	员工应收款（预支）
+Piutang karyawan (kasbon)	Employee receivables (cash advances)	员工应收款（预支）
+Piutang Lain-lain	Other receivables	其他应收款
+Piutang lain-lain	Other receivables	其他应收款
+Piutang Marketplace — Lazada	Marketplace receivable — Lazada	平台应收款 — Lazada
+Piutang Marketplace — Shopee	Marketplace receivable — Shopee	平台应收款 — Shopee
+Piutang Marketplace — TikTok Shop	Marketplace receivable — TikTok Shop	平台应收款 — TikTok Shop
+Piutang Pesanan Belum Dicairkan	Receivable — orders not yet disbursed	应收款 — 订单款未结算
+Piutang pesanan belum dicairkan	Receivable — orders not yet disbursed	应收款 — 订单款未结算
+PKP dibulatkan ke bawah (Rp)	Taxable income rounded down (Rp)	应税所得向下取整（Rp）
+PKWT (kontrak)	Fixed-term (contract)	定期（合同）
+PKWT wajib punya tanggal berakhir	A fixed-term contract must have an end date	定期合同必须有到期日
+PKWT yang habis ≤ 60 hari	Fixed-term contracts ending ≤ 60 days	≤ 60 天内到期的定期合同
+Portal Karyawan	Employee portal	员工门户
+Posisi / jabatan	Position / title	职位／头衔
+Posisi akhir tiap bulan sampai	Month-end position up to	每月月末状况，截至
+Posisi keuangan pada akhir tiap bulan · sampai	Financial position at each month-end · up to	每月末财务状况 · 截至
+Posisi keuangan per toko · sampai	Financial position by store · up to	按店铺财务状况 · 截至
+Potong setelah pajak	Deduct after tax	税后扣除
+Potongan	Deductions	扣款
+Potongan kehadiran	Attendance deductions	考勤扣款
+Potongan keterlambatan	Lateness deduction	迟到扣款
+Potongan lain	Other deductions	其他扣款
+Potongan lain (denda/lainnya)	Other deductions (fines/other)	其他扣款（罚款／其他）
+potongan ongkos kirim dari jasa kirim	courier shipping discount	快递运费折扣
+Potongan sebelum pajak	Pre-tax deductions	税前扣款
+Potongan setelah pajak	After-tax deductions	税后扣款
+Potongan setengah hari	Half-day deduction	半天扣款
+Potongan tidak hadir	Absence deduction	缺勤扣款
+PPh 21 (ditanggung perusahaan)	Income tax (company-paid)	个税（公司承担）
+PPh 21 ditanggung perusahaan (net) — bukan biaya fiskal	Company-paid income tax (net) — not tax-deductible	公司承担的个税（税后）— 不可税前扣除
+PPh 22 Dipungut Marketplace (Kredit Pajak)	Art. 22 tax withheld by marketplace (tax credit)	平台代扣第 22 条税（税收抵免）
+PPh 22 sudah dipungut marketplace	Art. 22 tax already withheld by marketplace	平台已代扣第 22 条税
+PPh Badan 22% atas PKP di atas	22% corporate tax on taxable income above	对以上应税所得征收 22% 企业所得税
+PPh Final periode	Final income tax for the period	本期最终所得税
+PPh Final tidak dihitung	Final income tax not calculated	未计算最终所得税
+PPh Final UMKM 0,5% (dihitung terpisah di Laba Rugi)	SME final income tax 0.5% (calculated separately in P&L)	中小企业最终所得税 0.5%（在利润表中单独计算）
+PPh Orang Pribadi tarif Pasal 17 atas PKP di atas	Individual income tax at Art. 17 rates on taxable income above	对以上应税所得按第 17 条税率征收个人所得税
+Prive pemilik	Owner's drawings	业主提款
+Produk & Pesanan	Products & orders	商品与订单
+Produk hanya ada di Invoice	Product only in Invoice	商品仅在发票中
+Produk mana yang masuk	Which products are included	包含哪些商品
+program layanan terkelola biaya per pesanan	managed service program fee per order	托管服务计划每单费用
+program layanan terkelola pajak penjualan	managed service program sales tax	托管服务计划销售税
+Proses pembatalan pesanan	Order cancellation process	订单取消处理
+PTKP wajib pajak sendiri	Taxpayer's own PTKP	纳税人本人 PTKP
+Pulihkan dari cadangan	Restore from backup	从备份恢复
+Punya akun portal	Has a portal account	已有员工门户账号
+Qty konfirmasi melebihi pesanan	Confirmed qty exceeds the order	确认数量超过订单
+qty retur	return qty	退货数量
+Qty rusak	Damaged qty	损坏数量
+qty terjual x selisih harga modal	qty sold × cost price difference	售出数量 × 成本价差
+Rak (setelah barang dihitung)	Shelf (after items are counted)	货架（清点后）
+Raksa gagal membaca file	Raksa couldn't read the file	Raksa 无法读取文件
+Raksa ke BigSeller	Raksa to BigSeller	Raksa 到 BigSeller
+Raksa tidak selesai memproses dalam 3 menit	Raksa didn't finish processing within 3 minutes	Raksa 未能在 3 分钟内处理完毕
+Raksa · Lihat	Raksa · View	Raksa · 查看
+Raksa — kontrol kasus & stok	Raksa — case & stock control	Raksa — 案件与库存管控
+Rata-rata 3 bulan terakhir	Last 3 months average	最近 3 个月平均
+Rata-rata tertimbang seluruh pembelian	Weighted average of all purchases	全部采购的加权平均
+REKAM: klik tombol Impor di halaman Penambahan Stok	RECORD: click Import on the Stock increase page	录制：在库存增加页面点击“导入”
+REKAM: klik tombol Impor di halaman Pengurangan Stok	RECORD: click Import on the Stock decrease page	录制：在库存减少页面点击“导入”
+Rekap masa + ekspor XML BPMP	Period summary + BPMP XML export	期间汇总 + BPMP XML 导出
+Rekap per karyawan	Summary per employee	按员工汇总
+Rekap per Produk	Summary per product	按商品汇总
+Rekening	Bank account	银行账户
+Rekening ini milik	This account belongs to	此账户属于
+Rekening Koran Bank	Bank statement	银行对账单
+Rekening perusahaan (sumber dana)	Company account (source of funds)	公司账户（资金来源）
+Rekonsiliasi fiskal berlaku per wajib pajak.	Tax reconciliation applies per taxpayer.	纳税调整按纳税人进行。
+Rekonsiliasi Saldo	Balance reconciliation	余额核对
+Rekonsiliasi saldo kas	Cash balance reconciliation	现金余额核对
+Rencana stok dihitung setelah data pesanan masuk.	The stock plan is calculated once order data is in.	订单数据录入后计算备货计划。
+Rentang laporan	Report range	报表区间
+Rentang tanggal	Date range	日期范围
+Rentang tanggal tidak valid	Invalid date range	日期范围无效
+Resep SKU kombinasi & variasi produk	Bundle SKU recipes & product variants	组合 SKU 配方与商品规格
+RETUR	RETURN	退货
+Retur & Potongan Penjualan	Sales returns & allowances	销售退回与折让
+Retur & potongan penjualan	Sales returns & allowances	销售退回与折让
+Retur biasa (layak jual / rusak)	Regular return (resellable / damaged)	普通退货（可售／损坏）
+Retur dengan packing salah	Return with wrong packing	打包错误的退货
+Retur perlu diproses	Returns to process	待处理退货
+Retur SKU di luar pesanan (stok dari Raksa)	Return of an SKU not in the order (stock from Raksa)	订单外 SKU 的退货（库存来自 Raksa）
+Retur tanpa pengajuan (stok dari Raksa)	Return without request (stock from Raksa)	未申请的退货（库存来自 Raksa）
+Retur tanpa pengajuan: +qty dari Raksa	Return without request: +qty from Raksa	未申请的退货：Raksa +数量
+Ringkas per hari	Summary per day	按日汇总
+Ringkas per hari & jenis	Summary per day & type	按日及类型汇总
+Ringkas per SKU per bulan	Summary per SKU per month	按 SKU 按月汇总
+Ringkas per tanggal & tipe transaksi	Summary per date & transaction type	按日期及交易类型汇总
+Ringkasan Pajak	Tax summary	税务摘要
+Riwayat impor	Import history	导入记录
+Riwayat kontrak	Contract history	合同记录
+Riwayat pembukuan bertahun-tahun	Multi-year bookkeeping history	多年账务记录
+Riwayat robot	Robot history	机器人记录
+Riwayat Robot 2 (server GitHub)	Robot 2 history (GitHub server)	机器人 2 记录（GitHub 服务器）
+Riwayat tidak masuk & izin	Absence & permission history	缺勤与请假记录
+Robot 1 berjalan di tab baru	Robot 1 is running in a new tab	机器人 1 正在新标签页中运行
+Robot 1 diminta jalan	Robot 1 requested to run	已请求运行机器人 1
+Robot 1 manual (UI.Vision di laptop ini)	Robot 1 manual (UI.Vision on this laptop)	机器人 1 手动（本机 UI.Vision）
+Robot 1: Impor pesanan ke Raksa	Robot 1: import orders into Raksa	机器人 1：将订单导入 Raksa
+Robot 2 (uji coba)	Robot 2 (trial)	机器人 2（试运行）
+Robot 2 manual (UI.Vision di laptop ini)	Robot 2 manual (UI.Vision on this laptop)	机器人 2 手动（本机 UI.Vision）
+Robot 2 otomatis (server GitHub)	Robot 2 automatic (GitHub server)	机器人 2 自动（GitHub 服务器）
+Robot 2 otomatis dimatikan	Robot 2 automatic is off	机器人 2 自动已关闭
+Robot 2: Kirim penambahan & pengurangan stok	Robot 2: send stock increases & decreases	机器人 2：发送库存增加与减少

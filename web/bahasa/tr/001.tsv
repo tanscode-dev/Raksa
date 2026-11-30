@@ -1,0 +1,497 @@
+Batal	Cancel	取消
+Hapus	Delete	删除
+Masuk	Sign in	登录
+Nama	Name	名称
+BERHASIL	SUCCESS	成功
+Format tanggal: dd/mm/yyyy	Date format: dd/mm/yyyy	日期格式：dd/mm/yyyy
+Hapus baris	Delete row	删除此行
+Jumlah	Quantity	数量
+Kata sandi	Password	密码
+Kata sandi baru	New password	新密码
+Keluar	Sign out	退出
+Kembali	Back	返回
+Laporan	Reports	报表
+Nilai	Amount	金额
+Pengaturan	Settings	设置
+Pilih dari kalender	Pick from calendar	从日历选择
+Pilih semua	Select all	全选
+Selesai	Done	完成
+Selisih	Difference	差异
+Simpan	Save	保存
+SKU Gudang	Warehouse SKU	仓库 SKU
+Status	Status	状态
+Tanggal	Date	日期
+Tidak	No	否
+Tutup	Close	关闭
+Ubah	Edit	编辑
++ Tambah toko	+ Add store	+ 添加店铺
+30 hari	30 days	30 天
+Ada selisih	Discrepancy found	有差异
+Aktif	Active	启用
+Anda masuk sebagai	Signed in as	当前登录账号
+Badan usaha	Legal entity	法人主体
+Badan usaha (CV/PT)	Legal entity (CV/PT)	法人主体（CV/PT）
+Barang Masuk	Incoming goods	入库
+BATAL	CANCELLED	已取消
+Batalkan	Cancel	取消
+Beban Kesejahteraan & Kesehatan Karyawan	Employee welfare & health expense	员工福利与健康费用
+belum ada data	no data yet	暂无数据
+Belum dibayar	Unpaid	未付款
+Belum dikirim	Not shipped	未发货
+Berhasil	Success	成功
+Buat akun	Create account	创建账号
+Buka	Open	打开
+Buka menu	Open menu	打开菜单
+Bulan	Month	月份
+Catatan	Notes	备注
+Coba lagi	Try again	重试
+Data	Data	数据
+Dibatalkan	Cancelled	已取消
+Dikirim	Shipped	已发货
+Ekspor BigSeller	BigSeller export	BigSeller 导出
+GAGAL	FAILED	失败
+Gagal	Failed	失败
+Gudang	Warehouse	仓库
+Harga	Price	价格
+Harga Modal	Cost price	成本价
+Harga Satuan	Unit price	单价
+Hari ini	Today	今天
+Impor	Import	导入
+Impor file	Import file	导入文件
+Impor pesanan BigSeller	Import BigSeller orders	导入 BigSeller 订单
+Jumlah SKU	SKU count	SKU 数量
+Karyawan	Employees	员工
+Kembali ke halaman masuk	Back to sign-in	返回登录页
+Keterangan	Description	说明
+Konfirmasi	Confirmation	确认
+Lihat	View	查看
+Lihat ringkasan	View summary	查看概览
+Lihat semua	View all	查看全部
+Lupa kata sandi	Forgot password	忘记密码
+Lupa kata sandi?	Forgot password?	忘记密码？
+Masa Pajak	Tax period	纳税期
+Master Data	Master data	主数据
+Membuat akun…	Creating account…	正在创建账号…
+Modal	Cost	成本
+Nama grup usaha	Business group name	企业集团名称
+Nama pengguna	Username	用户名
+nama produk	product name	产品名称
+Nama Produk	Product name	产品名称
+Nama toko baru	New store name	新店铺名称
+Nama usaha	Business name	企业名称
+Nama Variasi	Variant name	规格名称
+Nonaktif	Inactive	停用
+Pajak	Tax	税务
+Pemilik	Owner	所有者
+Pengembalian	Return	退货
+Pengguna & Akses	Users & access	用户与权限
+Per bulan	Per month	每月
+Peran	Role	角色
+persen dari omzet neto	percent of net revenue	占净营业额的百分比
+Pesanan	Orders	订单
+Pilih usaha	Choose business	选择企业
+Prive (Pengambilan Pemilik)	Owner's drawings	业主提款
+Rak	Shelf	货架
+Retur	Return	退货
+SELESAI	COMPLETED	已完成
+Sembunyikan kata sandi	Hide password	隐藏密码
+Semua	All	全部
+Semua SKU	All SKUs	全部 SKU
+Semua toko	All stores	全部店铺
+Setoran Pajak	Tax payment	缴税
+Setujui	Approve	批准
+Status Pesanan	Order status	订单状态
+Sudah beres	All done	已处理完
+Sudah punya akun?	Already have an account?	已有账号？
+Tambah	Add	添加
+Tambah SKU	Add SKU	添加 SKU
+Tampilkan kata sandi	Show password	显示密码
+Tersimpan di server	Saved to server	已保存到服务器
+tidak ada	none	无
+Tidak ada SKU yang cocok.	No matching SKUs.	没有匹配的 SKU。
+tidak berlaku untuk badan usaha	not applicable to legal entities	不适用于法人主体
+Tidak berubah	Unchanged	未变化
+Tidak kawin	Single	未婚
+Tidak — bukan PKP	No — not a VAT-registered business	否 — 非增值税登记企业
+Toko	Store	店铺
+Total	Total	合计
+Tutup menu	Close menu	关闭菜单
+Ulangi kata sandi	Repeat password	再次输入密码
+Ulangi kata sandi baru	Repeat new password	再次输入新密码
+Unduh	Download	下载
+Unduh Excel	Download Excel	下载 Excel
+Unduh PDF	Download PDF	下载 PDF
+Unduh template	Download template	下载模板
+Waktu Pesanan Dibuat	Order created at	下单时间
+% di atas modal	% above cost	% 高于成本
++ Baris baru	+ New row	+ 新增行
++ Faktur baru	+ New invoice	+ 新建发票
++ Invoice baru	+ New invoice	+ 新建发票
++ Jurnal baru	+ New journal entry	+ 新建凭证
++ Kelompok baru	+ New group	+ 新建分组
++ Penerima baru (isi manual)	+ New recipient (manual)	+ 新收款人（手动填写）
++ Resep baru	+ New recipe	+ 新建配方
++ Sesi SO baru	+ New stock count	+ 新建盘点
++ SKU baru	+ New SKU	+ 新建 SKU
++ Tambah	+ Add	+ 添加
++ Tambah barang	+ Add item	+ 添加商品
++ Tambah baris	+ Add row	+ 添加行
++ Tambah komponen	+ Add component	+ 添加组成项
++ Tambah peran gabungan / umum…	+ Add combined / general role…	+ 添加组合／通用角色…
++ Tambah SKU berbeda	+ Add different SKU	+ 添加其他 SKU
+1 SKU, banyak pesanan	1 SKU, many orders	1 个 SKU，多张订单
+1. Absensi	1. Attendance	1. 考勤
+1. Data yang kami proses	1. Data we process	1. 我们处理的数据
+1. Pilih file ekspor mesin	1. Choose the machine export file	1. 选择打卡机导出文件
+1. Pilih SKU	1. Choose SKUs	1. 选择 SKU
+1. Unduh template	1. Download the template	1. 下载模板
+15 atau 16 digit	15 or 16 digits	15 或 16 位数字
+2. Ambil stok & kunci	2. Fetch stock & lock	2. 获取库存并锁定
+2. Buka aplikasi, tekan	2. Open the app, tap	2. 打开应用，点击
+2. Kunci stok	2. Lock stock	2. 锁定库存
+2. Laporan Standar mesin terdeteksi	2. Machine standard report detected	2. 已识别打卡机标准报表
+2. Lembur & cuti	2. Overtime & leave	2. 加班与休假
+2. Unggah file yang sudah diisi	2. Upload the completed file	2. 上传填写好的文件
+21 hari	21 days	21 天
+22 hari	22 days	22 天
+25 hari	25 days	25 天
+26 hari	26 days	26 天
+3 · Impor	3 · Import	3 · 导入
+3. Ketik 6 angka yang muncul di aplikasi.	3. Enter the 6-digit code shown in the app.	3. 输入应用中显示的 6 位数字。
+3. Pastikan paket sudah diambil	3. Make sure orders have been picked	3. 确认订单已拣货
+4. Hitung & input	4. Count & enter	4. 清点并录入
+5 hari (Senin–Jumat, 8 jam/hari)	5 days (Mon–Fri, 8 h/day)	5 天（周一至周五，每天 8 小时）
+5. Periksa peringatan	5. Check warnings	5. 检查提醒
+6 bulan terakhir	Last 6 months	最近 6 个月
+6 hari (Senin–Sabtu, 7 jam/hari)	6 days (Mon–Sat, 7 h/day)	6 天（周一至周六，每天 7 小时）
+6. Review → Setujui	6. Review → Approve	6. 审核 → 批准
+7 Hari	7 days	7 天
+7 hari	7 days	7 天
+8. Kunci	8. Lock	8. 锁定
+Abaikan toko	Ignore store	忽略店铺
+Absen hari ini	Today's attendance	今日考勤
+Absen lewat HP tidak diaktifkan untuk perusahaan Anda.	Phone check-in is not enabled for your company.	贵公司未开启手机打卡。
+Absen masuk	Clock in	上班打卡
+Absen masuk (selfie)	Clock in (selfie)	上班打卡（自拍）
+Absensi & cuti	Attendance & leave	考勤与休假
+Absensi harian	Daily attendance	每日考勤
+Absensi, lembur, borongan	Attendance, overtime, piecework	考勤、加班、计件
+Absensi, lembur, cuti & borongan	Attendance, overtime, leave & piecework	考勤、加班、休假与计件
+Ada angka yang tidak valid.	Some numbers are invalid.	有数字无效。
+Ada denda packer & stok berubah.	Packer fined & stock changed.	打包员有罚款，库存已变动。
+Ada denda packer.	Packer fined.	打包员有罚款。
+Ada denda PIC.	PIC fined.	负责人有罚款。
+Ada di daftar Stock-In/Retur BigSeller	Listed in BigSeller Stock-In/Returns	已在 BigSeller 入库／退货列表中
+Ada di Stock-In/Retur BigSeller	In BigSeller Stock-In/Returns	在 BigSeller 入库／退货中
+Ada pengajuan retur di marketplace	Return requested on the marketplace	平台上有退货申请
+Ada pengajuan retur, barang belum dicatat	Return requested, item not recorded yet	有退货申请，商品尚未登记
+Ada perbaikan baru di Business Manager.	Business Manager has been updated.	Business Manager 有新的更新。
+Ada perbaikan baru di Seller Fintech.	Seller Fintech has been updated.	Seller Fintech 有新的更新。
+ada selisih	discrepancy	有差异
+Ada SKU yang belum sama — cek lalu kirim/cek ulang.	Some SKUs still don't match — check, then resend/recheck.	有 SKU 仍不一致 — 请检查后重新发送／复核。
+ada yang bisa dilihat di sini	there's something to see here	这里有内容可查看
+Ada yang gagal	Something failed	有项目失败
+Admin bisa melihat kasus yang diinput orang lain	Admins can see cases entered by others	管理员可查看他人录入的案件
+Admin input manual, perlu dicek	Entered manually by admin, needs checking	管理员手动录入，需核查
+Admin tidak punya tugas tertunda.	Admin has no pending tasks.	管理员没有待办事项。
+Ajukan cuti / izin	Request leave / permission	申请休假／请假
+Ajukan penghapusan akun dan data pribadi Anda?	Request deletion of your account and personal data?	申请删除您的账号和个人数据？
+Ajukan perubahan data	Request data change	申请修改资料
+Akan dibayar lewat gaji (hitung ulang payroll).	Will be paid through payroll (recalculate payroll).	将通过工资发放（请重新计算工资）。
+Akan dibayar transfer terpisah.	Will be paid by separate transfer.	将单独转账支付。
+Akhiri kontrak	End contract	终止合同
+Akses pengguna	User access	用户权限
+Akses penuh diberikan (semua aplikasi & data bersama).	Full access granted (all apps & shared data).	已授予完全权限（所有应用与共享数据）。
+Aksi tidak dikenal	Unknown action	未知操作
+AKTIF	ACTIVE	启用
+Aktif (Ya/Tidak)	Active (Yes/No)	启用（是／否）
+aktif (ya/tidak)	active (yes/no)	启用（是／否）
+Aktifkan backup otomatis sebelum memasukkan data asli	Turn on automatic backup before entering real data	录入真实数据前请开启自动备份
+Akun	Account	账户
+Akun & Saldo Awal	Accounts & opening balances	科目与期初余额
+Akun & saldo awal, periode, tutup buku, hapus data	Accounts & opening balances, periods, closing, delete data	科目与期初余额、会计期间、结账、删除数据
+Akun Anda belum terhubung ke data karyawan.	Your account isn't linked to an employee record yet.	您的账号尚未关联员工资料。
+Akun Beban	Expense account	费用科目
+Akun beban BPJS	BPJS expense account	BPJS 费用科目
+Akun beban gaji	Salary expense account	工资费用科目
+Akun beban tunjangan PPh	Income-tax allowance expense account	个税补贴费用科目
+Akun belum terhubung	Account not linked	账号未关联
+Akun Debit	Debit account	借方科目
+akun debit	debit account	借方科目
+Akun ini belum aktif. Hubungi Owner.	This account isn't active yet. Contact the owner.	此账号尚未启用，请联系所有者。
+Akun ini belum dikonfirmasi. Buka tautan di email Anda dulu.	This account isn't confirmed. Open the link in your email first.	此账号尚未确认，请先打开邮件中的链接。
+Akun ini belum punya hak	This account has no permission yet	此账号尚无权限
+Akun ini tidak punya akses Hitung Barang.	This account has no access to Item Counter.	此账号无权使用货品计数。
+Akun Kredit	Credit account	贷方科目
+akun kredit	credit account	贷方科目
+Akun lawan	Contra account	对方科目
+Akun piutang karyawan	Employee receivable account	员工应收款科目
+Akun portal dibuat.	Portal account created.	员工门户账号已创建。
+Akun portal:	Portal account:	员工门户账号：
+Akun portal: memakai email pribadi	Portal account: uses personal email	员工门户账号：使用个人邮箱
+Akun siap. Berikan ke karyawan:	Account ready. Give this to the employee:	账号已就绪，请交给员工：
+Akun utang BPJS	BPJS payable account	应付 BPJS 科目
+Akun utang gaji	Salary payable account	应付工资科目
+Akun utang PPh 21	PPh 21 payable account	应交个税科目
+Akun, Saldo Awal & Pengaturan	Accounts, opening balances & settings	科目、期初余额与设置
+Alamat email belum benar.	Email address is not valid.	邮箱地址不正确。
+Alasan	Reason	原因
+Alasan (wajib)	Reason (required)	原因（必填）
+Alasan / keterangan	Reason / notes	原因／说明
+Alasan BPJS tidak diikuti	Reason for not joining BPJS	未参加 BPJS 的原因
+Alasan dilewati	Reason skipped	跳过原因
+Alasan koreksi wajib diisi	A correction reason is required	必须填写更正原因
+Alasan Pembatalan	Cancellation reason	取消原因
+alasan penyesuaian	adjustment reason	调整原因
+Ambil dari sumber yang satunya	Take from the other source	从另一来源获取
+Ambil jumlah paket dari Raksa	Get parcel count from Raksa	从 Raksa 获取包裹数量
+Ambil sekarang	Fetch now	立即获取
+Ambil stok & kunci	Fetch stock & lock	获取库存并锁定
+Ambil ulang dari Raksa, Invoice & Seller. Aman diulang.	Re-fetch from Raksa, Invoice & Seller. Safe to repeat.	从 Raksa、发票与 Seller 重新获取，可放心重复操作。
+Anda tidak memiliki izin melihat gaji karyawan ini.	You don't have permission to view this employee's salary.	您无权查看该员工的工资。
+Anda tidak punya akses ke halaman tersebut.	You don't have access to that page.	您无权访问该页面。
+Anda tidak punya akses untuk data ini.	You don't have access to this data.	您无权访问此数据。
+Anda tidak punya akses untuk mengubah aturan.	You don't have permission to change the rules.	您无权修改规则。
+Anda tidak punya akses untuk mengubah data perusahaan.	You don't have permission to change company data.	您无权修改公司资料。
+Anda tidak punya akses untuk mengubah mode tampilan.	You don't have permission to change the display mode.	您无权更改显示模式。
+Anda tidak punya akses untuk tindakan ini.	You don't have permission for this action.	您无权执行此操作。
+Anggap selalu kembali ke persediaan	Always treat as returned to inventory	一律视为退回库存
+Anggap selalu tidak kembali	Always treat as not returned	一律视为未退回
+Angka Pasti dari Marketplace	Exact figures from marketplace	平台确切数据
+Anulir: isi nilai (maks. nilai denda) dan alasan.	Waive: enter amount (max. the fine) and reason.	免除：请填写金额（不超过罚款）和原因。
+Apakah packer sudah packing dengan benar?	Did the packer pack correctly?	打包员是否正确打包？
+Aplikasi belum siap	App not ready	应用尚未就绪
+arahkan kursor untuk rincian	hover for details	悬停查看明细
+Area disimpan untuk hitungan berikutnya	Area saved for the next count	区域已保存，供下次清点使用
+Arsip detail tidak terunduh — datanya sudah masuk	Detail archive not downloaded — data already imported	明细存档未下载 — 数据已导入
+Arus Kas	Cash flow	现金流量
+Arus kas dari aktivitas investasi	Cash flow from investing activities	投资活动现金流量
+Arus kas dari aktivitas operasi	Cash flow from operating activities	经营活动现金流量
+Arus kas dari aktivitas pendanaan	Cash flow from financing activities	筹资活动现金流量
+Asal harga & stok	Price & stock source	价格与库存来源
+Aset / Tahun	Assets / year	资产／年
+aset baru mulai disusutkan pada bulan setelah perolehan	new assets start depreciating the month after acquisition	新资产自取得次月开始折旧
+Atas nama	Account holder	户名
+atau	or	或
+atau hasil	or result	或结果
+Atau masuk sebagai sub-akun (tanpa kode):	Or sign in as a sub-account (no code):	或以子账号登录（无需验证码）：
+atau salin isinya dari Excel dan tempel di kotak tempel.	or copy from Excel and paste into the paste box.	或从 Excel 复制内容并粘贴到粘贴框中。
+atau seret file ke sini — boleh	or drag a file here — allowed	或将文件拖到这里 — 支持
+Atur di Business Manager ↗	Manage in Business Manager ↗	在 Business Manager 中管理 ↗
+Atur kelompok usaha (CV/PT)	Manage business groups (CV/PT)	管理企业分组（CV/PT）
+atur ulang kata sandi	reset password	重置密码
+Aturan di atas batas	Rules above the limit	超出上限的规则
+Aturan pergerakan stok per jenis kasus	Stock movement rules per case type	各案件类型的库存变动规则
+Aturan tersimpan.	Rules saved.	规则已保存。
+Audit log & Pengaturan	Audit log & settings	审计日志与设置
+Awal periode absensi	Attendance period start	考勤周期开始
+Backup otomatis belum aktif	Automatic backup not active	自动备份尚未开启
+Badan	Entity	主体
+Badan (CV/PT)	Entity (CV/PT)	主体（CV/PT）
+Badan Usaha	Legal entities	法人主体
+Badan Usaha (CV/PT)	Legal entity (CV/PT)	法人主体（CV/PT）
+Badan usaha (CV/PT/OP) di grup ini	Legal entities (CV/PT/sole prop.) in this group	本集团的法人主体（CV/PT/个体）
+Badan usaha (PT, CV, firma)	Legal entity (PT, CV, firm)	法人主体（PT、CV、合伙）
+Badan usaha baru	New legal entity	新建法人主体
+Badan usaha dinonaktifkan.	Legal entity deactivated.	法人主体已停用。
+Badan usaha disimpan.	Legal entity saved.	法人主体已保存。
+Badan usaha tidak dikenal.	Unknown legal entity.	未知法人主体。
+Badan usaha tidak ditemukan	Legal entity not found	未找到法人主体
+Badan usaha:	Legal entity:	法人主体：
+Bagian yang bebas PPh Final (ambang Rp	Portion exempt from final income tax (threshold Rp	免征最终所得税部分（门槛 Rp
+Bagikan → Tambah ke Layar Utama	Share → Add to Home Screen	分享 → 添加到主屏幕
+BANDING DITERIMA, DANA DIKEMBALIKAN KE PENJUAL	APPEAL ACCEPTED, FUNDS RETURNED TO SELLER	申诉成功，款项退回卖家
+BANDING DITOLAK	APPEAL REJECTED	申诉被驳回
+BANDING DITOLAK, DANA DIKEMBALIKAN KE PEMBELI	APPEAL REJECTED, FUNDS RETURNED TO BUYER	申诉被驳回，款项退回买家
+Bandingkan dua peran	Compare two roles	比较两个角色
+Bandingkan per bulan	Compare by month	按月比较
+Bandingkan per bulan, platform & toko	Compare by month, platform & store	按月、平台和店铺比较
+Bandingkan per toko	Compare by store	按店铺比较
+Bandingkan peran	Compare roles	比较角色
+Bangunan Tidak Permanen	Non-permanent buildings	非永久性建筑
+Bank (gaji)	Bank (payroll)	银行（工资）
+Bank gajian utama	Main payroll bank	主要发薪银行
+Barang kembali dari pembeli.	Item returned by the buyer.	商品已由买家退回。
+Barang masuk	Incoming goods	入库
+Barang masuk (termasuk beda model) menambah stok.	Incoming goods (incl. different model) add to stock.	入库（含不同款式）会增加库存。
+Barang masuk beda model	Incoming goods, different model	入库（不同款式）
+Barang masuk: +qty per SKU	Incoming goods: +qty per SKU	入库：每个 SKU +数量
+Barang Rusak	Damaged goods	损坏商品
+Barang rusak	Damaged goods	损坏商品
+Barang rusak karena kelalaian	Damaged through negligence	因疏忽损坏
+Barang rusak karena kelalaian penanganan.	Damaged through careless handling.	因处理不当而损坏。
+Barang rusak lainnya	Other damaged goods	其他损坏商品
+Barang tidak lengkap	Incomplete items	商品不齐
+Barang yang diajukan di komplain belum tercatat kembali.	Items in the complaint haven't been recorded as returned.	投诉中的商品尚未登记退回。
+Barang yang diambil dari rak ternyata rusak	Item taken from the shelf was found damaged	从货架取出的商品发现已损坏
+Barang yang dikembalikan bukan dari toko kami	Returned item is not from our store	退回的商品不是本店的
+Barang yang dikembalikan pembeli	Items returned by buyers	买家退回的商品
+Barang yang kembali ke gudang	Items returned to the warehouse	退回仓库的商品
+Barang yang tidak kembali	Items not returned	未退回的商品
+baris berhasil diimpor.	rows imported successfully.	行已成功导入。
+Baris di halaman kategori	Rows on the category page	分类页的行
+baris di halaman kategori	rows on the category page	分类页的行
+Baris di halaman lanjutan	Rows on the continuation page	续页的行
+baris di halaman lanjutan	rows on the continuation page	续页的行
+baris dilewati supaya tidak terhitung dua kali.	rows skipped to avoid double counting.	行已跳过，避免重复计算。
+Baris gagal	Failed rows	失败的行
+baris ini	this row	此行
+Baris ini kembar dengan baris lain di formulir ini	This row duplicates another row in this form	此行与本表单中另一行重复
+baris penjualan	sales rows	销售行
+baris pesanan	order rows	订单行
+baris PESANAN BATAL	CANCELLED ORDER rows	已取消订单行
+baris PESANAN BELUM SELESAI	UNFINISHED ORDER rows	未完成订单行
+baris Total di kaki sheet	Total row at the bottom of the sheet	表格底部的合计行
+Baris yang gagal:	Failed rows:	失败的行：
+BARU	NEW	新
+Baru saja dimasukkan	Just added	刚刚添加
+Batal pilih	Deselect	取消选择
+Batal setelah dikirim (ada di Stock-In/Retur BigSeller)	Cancelled after shipping (in BigSeller Stock-In/Returns)	发货后取消（在 BigSeller 入库／退货中）
+Batalkan catatan bulan ini	Cancel this month's record	取消本月记录
+Batalkan catatan?	Cancel this record?	取消此记录？
+Batalkan denda	Cancel fine	取消罚款
+Batalkan kasus	Cancel case	取消案件
+Batalkan pergerakan stok ini?	Cancel this stock movement?	取消此库存变动？
+Batalkan perubahan	Discard changes	放弃修改
+Batalkan sesi	Cancel session	取消盘点
+Batalkan sesi SO?	Cancel this stock count?	取消此次盘点？
+Batas potongan 50%	50% deduction cap	扣款上限 50%
+Batas setengah hari	Half-day threshold	半天界限
+Batch ditandai sudah diimpor.	Batch marked as imported.	批次已标记为已导入。
+Bayar lewat gaji hanya untuk karyawan — pilih karyawannya.	Payroll payment is for employees only — choose the employee.	通过工资支付仅限员工 — 请选择员工。
+Beban Administrasi Bank	Bank charges	银行手续费
+Beban Biaya Layanan Marketplace	Marketplace service fee expense	平台服务费
+Beban BPJS Ditanggung Perusahaan	Employer BPJS expense	公司承担的 BPJS 费用
+Beban Bunga	Interest expense	利息费用
+Beban bunga	Interest expense	利息费用
+Beban Gaji & Upah	Salaries & wages expense	工资薪金费用
+Beban Iklan Marketplace	Marketplace advertising expense	平台广告费
+Beban Jamuan & Entertainment	Entertainment expense	招待费
+Beban Komisi / Biaya Administrasi MP	Marketplace commission / admin fee	平台佣金／手续费
+Beban Komisi Afiliasi / AMS	Affiliate commission / AMS expense	联盟佣金／AMS 费用
+Beban Konsumsi & Rapat	Meals & meetings expense	餐饮与会议费
+Beban Lain	Other expenses	其他费用
+Beban lain yang ditandai beda temporer	Other expenses marked as temporary differences	标记为暂时性差异的其他费用
+Beban Lain-lain	Miscellaneous expenses	杂项费用
+Beban Listrik, Air & Internet	Electricity, water & internet expense	水电网费
+Beban Marketplace	Marketplace expenses	平台费用
+Beban marketplace	Marketplace expenses	平台费用
+Beban Marketplace Lainnya	Other marketplace expenses	其他平台费用
+Beban Ongkir Ditanggung Penjual	Seller-paid shipping expense	卖家承担运费
+Beban Ongkir Retur Ditanggung Penjual	Seller-paid return shipping expense	卖家承担退货运费
+Beban Operasional	Operating expenses	营业费用
+Beban operasional	Operating expenses	营业费用
+Beban Packing & Perlengkapan	Packing & supplies expense	包装与耗材费用
+Beban Pemasaran Lain (di luar MP)	Other marketing (outside marketplaces)	其他营销费用（平台外）
+Beban Penyusutan	Depreciation expense	折旧费用
+Beban penyusutan bangunan	Building depreciation	建筑折旧
+Beban penyusutan kendaraan	Vehicle depreciation	车辆折旧
+Beban penyusutan peralatan	Equipment depreciation	设备折旧
+Beban Perjalanan Dinas & Akomodasi	Business travel & lodging expense	差旅与住宿费
+Beban PPh (tidak boleh jadi pengurang, Pasal 9)	Income tax expense (non-deductible, Art. 9)	所得税费用（不可税前扣除，第 9 条）
+Beban PPh Final UMKM	SME final income tax expense	中小企业最终所得税
+Beban Program Marketplace (GO/Promo Xtra)	Marketplace program fees (GO/Promo Xtra)	平台活动费用（GO/Promo Xtra）
+Beban Proses Pesanan	Order processing fee	订单处理费
+Beban Sewa	Rent expense	租金费用
+Beban Transportasi & Pengiriman	Transport & delivery expense	运输与配送费用
+Beberapa langkah persiapan belum selesai.	Some setup steps aren't finished.	部分准备步骤尚未完成。
+Beberapa slip per lembar A4, dengan garis potong	Several payslips per A4 sheet, with cut lines	每张 A4 印多张工资单，带裁切线
+Beberapa toko dalam satu platform	Several stores on one platform	同一平台多个店铺
+Beli rak & meja packing: sebagian tunai, sebagian utang	Buy shelves & packing tables: part cash, part credit	购买货架与打包台：部分现金、部分赊账
+BELUM	NOT YET	未完成
+Belum absen	Not clocked in	未打卡
+Belum ada akses	No access yet	暂无权限
+Belum ada akses Seller Fintech	No Seller Fintech access yet	暂无 Seller Fintech 权限
+Belum ada akun. Buat akun	No account yet. Create one	还没有账号？创建账号
+Belum ada badan usaha.	No legal entities yet.	暂无法人主体。
+Belum ada biaya entertainment pada periode ini.	No entertainment expenses in this period.	本期暂无招待费。
+Belum ada catatan	No records yet	暂无记录
+Belum ada catatan persetujuan.	No approval records yet.	暂无审批记录。
+Belum ada cincin	No rings yet	暂无戒指
+Belum ada data	No data yet	暂无数据
+Belum ada data absensi bulan ini	No attendance data this month	本月暂无考勤数据
+Belum ada data gaji.	No salary data yet.	暂无工资数据。
+Belum ada data mutasi saldo.	No balance movements yet.	暂无余额变动数据。
+Belum ada data.	No data yet.	暂无数据。
+Belum ada dokumen.	No documents yet.	暂无文件。
+Belum ada formulir.	No forms yet.	暂无表单。
+Belum ada foto	No photo yet	暂无照片
+Belum ada hak akses	No permissions yet	暂无权限
+Belum ada hitung ulang.	No recounts yet.	暂无重新清点。
+belum ada jurnal cut-off	no cut-off journal yet	暂无截止凭证
+Belum ada karyawan	No employees yet	暂无员工
+Belum ada karyawan aktif pada periode ini.	No active employees in this period.	本期没有在职员工。
+Belum ada karyawan. Tambahkan di PayrollKu.	No employees yet. Add them in PayrollKu.	暂无员工，请在 PayrollKu 中添加。
+Belum ada kelompok.	No groups yet.	暂无分组。
+Belum ada komponen.	No components yet.	暂无组成项。
+Belum ada kontrak.	No contracts yet.	暂无合同。
+belum ada logo	no logo yet	暂无标志
+Belum ada modal di Seller Fintech untuk kode ini.	No cost in Seller Fintech for this code yet.	Seller Fintech 中暂无此编码的成本。
+Belum ada nama dari Raksa.	No names from Raksa yet.	暂无来自 Raksa 的姓名。
+Belum ada nomor rekening.	No bank account number yet.	暂无银行账号。
+Belum ada payroll	No payroll yet	暂无工资单
+Belum ada peran.	No roles yet.	暂无角色。
+Belum ada perubahan sejak katalog dibuat.	No changes since the catalogue was created.	目录创建后暂无变动。
+Belum ada pesanan 30 hari terakhir.	No orders in the last 30 days.	最近 30 天没有订单。
+Belum ada produk yang lolos saringan	No products match the filter yet	暂无符合筛选条件的产品
+Belum ada saran	No suggestions yet	暂无建议
+Belum ada sesi SO.	No stock counts yet.	暂无盘点。
+Belum ada shift. Buat di Pengaturan → Data Master.	No shifts yet. Create them in Settings → Master data.	暂无班次，请在 设置 → 主数据 中创建。
+Belum ada SKU di katalog.	No SKUs in the catalogue yet.	目录中暂无 SKU。
+Belum ada SKU.	No SKUs yet.	暂无 SKU。
+Belum ada slip gaji.	No payslips yet.	暂无工资单。
+Belum aktif di perangkat ini.	Not active on this device yet.	此设备尚未启用。
+Belum bayar	Unpaid	未付款
+belum berhak	not eligible yet	尚无资格
+Belum bisa input.	Can't enter counts yet.	暂时无法录入。
+Belum bisa terhubung	Can't connect yet	暂时无法连接
+Belum di-scan	Not scanned	未扫描
+Belum Dibayar	Unpaid	未付款
+belum dicek	not checked	未检查
+Belum dicetak	Not printed	未打印
+belum dikunci	not locked	未锁定
+belum dinyalakan	not turned on	未开启
+Belum dipakai	Not used yet	未使用
+Belum diproses di BigSeller	Not processed in BigSeller	BigSeller 中未处理
+belum lengkap	incomplete	未完成
+Belum lengkap.	Incomplete.	尚不完整。
+Belum login	Not signed in	未登录
+belum masuk	not in yet	未录入
+Belum pasti, cek BigSeller	Uncertain, check BigSeller	尚不确定，请查看 BigSeller
+Belum pernah diambil	Never fetched	从未获取
+Belum punya akun portal	No portal account yet	尚无员工门户账号
+Belum punya akun?	Don't have an account?	还没有账号？
+Belum punya SKU Gudang	No warehouse SKU yet	尚无仓库 SKU
+belum Stock-In	not stocked in	未入库
+Belum tercatat	Not recorded	未登记
+Bentuk usaha	Business type	企业类型
+Berhak setelah (bulan)	Eligible after (months)	满（月）后享有
+Berhak upah lembur	Eligible for overtime pay	可领加班费
+Berhasil:	Successful:	成功：
+Berhenti bila BigSeller tidak menampilkan pesan berhasil	Stop if BigSeller shows no success message	若 BigSeller 未显示成功提示则停止
+Berhenti dengan pesan jelas bila Raksa gagal membaca file.	Stop with a clear message if Raksa can't read the file.	若 Raksa 无法读取文件，则停止并给出明确提示。
+Beri waktu sampai 5 menit untuk file besar	Allow up to 5 minutes for large files	大文件最多需要 5 分钟
+berikan langsung ke orangnya, minta segera diganti	hand it to the person directly and ask them to change it right away	请直接交给本人，并要求其立即修改
+Biarkan kosong	Leave blank	留空
+Biarkan sebagai kredit pajak saja	Keep as a tax credit only	仅作为税收抵免保留
+Biaya	Fees	费用
+Biaya Admin	Admin fee	手续费
+biaya admin	admin fee	手续费
+Biaya Administrasi	Administration fee	手续费
+biaya administrasi	administration fee	手续费
+Biaya administrasi bank	Bank administration fee	银行手续费
+biaya afiliasi	affiliate fee	联盟佣金
+biaya akses keuntungan eksklusif	exclusive benefits access fee	专属权益使用费
+biaya asuransi	insurance fee	保险费
+Biaya dan penggantian	Fees and reimbursements	费用与报销
+Biaya Dibayar di Muka	Prepaid expenses	预付费用
+Biaya dibayar di muka	Prepaid expenses	预付费用
+Biaya Dilayani Tokopedia	Tokopedia fulfilment fee	Tokopedia 代发货费用
+biaya dilayani tokopedia	tokopedia fulfilment fee	Tokopedia 代发货费用
+Biaya Gratis Ongkir XTRA	Free Shipping XTRA fee	免运费 XTRA 费用
+biaya gratis ongkir xtra	free shipping xtra fee	免运费 XTRA 费用
+Biaya Gratis Ongkir XTRA - Ukuran Biasa (Kategori H)	Free Shipping XTRA fee - Regular size (Category H)	免运费 XTRA 费用 - 普通尺寸（H 类）
+biaya iklan	advertising fee	广告费
+Biaya Iklan (Isi Saldo Otomatis)	Advertising fee (auto top-up)	广告费（自动充值）
+Biaya iklan dibayar tunai/transfer	Advertising paid by cash/transfer	广告费以现金／转账支付
+biaya iklan gmv max	gmv max advertising fee	GMV Max 广告费

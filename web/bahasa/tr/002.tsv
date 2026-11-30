@@ -1,0 +1,397 @@
+*Jumlah Penambahan Stok	*Stock increase quantity	*库存增加数量
+*Jumlah Pengurangan Stok	*Stock decrease quantity	*库存减少数量
+1-125 Piutang Pesanan Belum Dicairkan	1-125 Receivable — orders not yet disbursed	1-125 应收款 — 订单款未结算
+1-140 Persediaan Barang Dagang	1-140 Merchandise inventory	1-140 库存商品
+1/173 × upah sebulan (PP 35/2021), dasar upah lembur.	1/173 × monthly wage (PP 35/2021), the overtime pay base.	1/173 × 月工资（PP 35/2021），加班费计算基数。
+1150 Piutang Karyawan (Kasbon)	1150 Employee receivable (cash advance)	1150 员工应收款（预支）
+2110 Utang Gaji	2110 Salaries payable	2110 应付工资
+4-100 Penjualan Bruto	4-100 Gross sales	4-100 销售总额
+5-100 Harga Pokok Penjualan	5-100 Cost of goods sold	5-100 销售成本
+6-170 Beban Marketplace Lainnya	6-170 Other marketplace expenses	6-170 其他平台费用
+6100 Beban Gaji	6100 Salary expense	6100 工资费用
+6120 Beban Tunjangan PPh	6120 Income-tax allowance expense	6120 个税补贴费用
+akun 5-110, bergerak berlawanan	account 5-110, moves the opposite way	科目 5-110，反向变动
+baris PENYESUAIAN ikut terpanen dari berkas yang sama	ADJUSTMENT rows are picked up from the same file	同一文件中的调整行也会一并读取
+Beli antar badan usaha ·	Inter-entity purchase ·	主体间采购 ·
+biaya isi saldo otomatis	auto top-up fee	自动充值费用
+Biaya jabatan	Occupational expense deduction	职务费用扣除
+biaya kampanye	campaign fee	活动费用
+Biaya kesehatan karyawan	Employee health costs	员工医疗费用
+biaya kirim	shipping fee	运费
+Biaya Komisi Afiliasi / AMS	Affiliate commission / AMS fee	联盟佣金／AMS 费用
+biaya komisi ams	ams commission fee	AMS 佣金
+biaya komisi platform	platform commission fee	平台佣金
+Biaya Lain	Other fees	其他费用
+biaya lain	other fees	其他费用
+biaya lainnya	other fees	其他费用
+biaya lainnya biaya transaksi	other fees transaction fee	其他费用 交易手续费
+biaya layanan	service fee	服务费
+Biaya Layanan / Transaksi	Service / transaction fee	服务费／交易手续费
+biaya layanan biaya transaksi	service fee transaction fee	服务费 交易手续费
+biaya layanan brands crazy deal flash sale	brands crazy deal flash sale service fee	品牌疯狂特惠秒杀服务费
+biaya layanan cashback bonus	cashback bonus service fee	返现奖励服务费
+Biaya Layanan Gratis Ongkir XTRA (Kategori H)	Free Shipping XTRA service fee (Category H)	免运费 XTRA 服务费（H 类）
+biaya layanan khusus live	live-selling service fee	直播专项服务费
+biaya layanan khusus platform	platform special service fee	平台专项服务费
+biaya layanan mall	mall service fee	商城服务费
+biaya layanan penginstalan	installation service fee	安装服务费
+biaya layanan pre order	pre-order service fee	预售服务费
+biaya layanan program bebas ongkir	free shipping program service fee	包邮计划服务费
+biaya layanan program eams	eams program service fee	EAMS 计划服务费
+biaya layanan promo xtra	promo xtra service fee	Promo Xtra 服务费
+Biaya Marketplace	Marketplace fees	平台费用
+Biaya Marketplace Lainnya	Other marketplace fees	其他平台费用
+Biaya Operasional	Operating expenses	营业费用
+Biaya operasional	Operating expenses	营业费用
+Biaya operasional yang tidak boleh dikurangkan	Non-deductible operating expenses	不可抵扣的营业费用
+biaya pembayaran	payment fee	支付手续费
+biaya pemrosesan pesanan	order processing fee	订单处理费
+biaya penarikan	withdrawal fee	提现手续费
+biaya penyesuaian	adjustment fee	调整费用
+Biaya perusahaan	Company cost	公司成本
+biaya platform	platform fee	平台费
+biaya program paylater	paylater program fee	先买后付计划费用
+Biaya Proses Pesanan	Order processing fee	订单处理费
+biaya proses pesanan	order processing fee	订单处理费
+biaya sumber daya campaign	campaign resource fee	活动资源费
+Biaya: ke badan usaha ini	Cost: to this legal entity	费用：计入此法人主体
+Bidang usaha	Line of business	经营领域
+BigSeller ke Raksa	BigSeller to Raksa	BigSeller 到 Raksa
+BigSeller memproses ekspor dulu, tunggu sampai 5 menit	BigSeller is processing the export, wait up to 5 minutes	BigSeller 正在处理导出，请等待最多 5 分钟
+BigSeller minta kode captcha.	BigSeller is asking for a captcha code.	BigSeller 要求输入验证码。
+BigSeller sekarang	BigSeller now	BigSeller 当前
+bila jurnal cut-off dibuat	if a cut-off journal is created	若创建截止凭证
+Bisa berbeda dari yang dipesan	May differ from what was ordered	可能与订购的不同
+Bisa diambil lagi setelah selesai.	Can be fetched again once finished.	完成后可再次获取。
+Bisa diganti kapan saja lewat tombol di pojok atas.	You can change it any time with the button at the top.	可随时通过顶部按钮更改。
+bisa diklaim ke supplier	can be claimed from the supplier	可向供应商索赔
+Bisa diperbarui nanti dari detail retur.	Can be updated later from the return details.	稍后可在退货详情中更新。
+Bisa diubah selama belum diambilkan dari gudang.	Can be changed until picked from the warehouse.	在仓库取货前可修改。
+Bisa diubah setelah dipilih	Can be changed after selection	选择后可修改
+Boleh melihat gaji karyawan yang ditandai rahasia	May view salaries marked confidential	可查看标记为保密的员工工资
+BPJS ada yang 'T' tetapi alasan kosong	Some BPJS marked 'N' without a reason	有 BPJS 标为“否”但未填写原因
+BPJS perusahaan	Employer BPJS	公司 BPJS
+Buang perubahan pada resep ini?	Discard changes to this recipe?	放弃对此配方的修改？
+Buat & hitung payroll, slip gaji, file bank	Create & run payroll, payslips, bank files	创建并计算工资、工资单、银行文件
+Buat & hitung · slip · file bank	Create & run · payslips · bank file	创建并计算 · 工资单 · 银行文件
+Buat & isi barang diterima	Create & fill received goods	创建并填写收货
+Buat akun Owner	Create owner account	创建所有者账号
+Buat akun portal	Create portal account	创建员工门户账号
+Buat akun portal karyawan	Create employee portal account	创建员工门户账号
+Buat pengguna	Create user	创建用户
+Buat sub-akun	Create sub-account	创建子账号
+Buat sub-akun (username)	Create sub-account (username)	创建子账号（用户名）
+Buat versi baru	Create new version	创建新版本
+Buka & putuskan	Open & decide	打开并决定
+Buka aplikasi	Open app	打开应用
+Buka barang ›	Open items ›	打开商品 ›
+Buka BigSeller di tab baru (sudah login)	Open BigSeller in a new tab (signed in)	在新标签页打开 BigSeller（已登录）
+Buka bukti (link)	Open evidence (link)	打开凭证（链接）
+Buka Dashboard	Open dashboard	打开仪表盘
+Buka di Business Manager	Open in Business Manager	在 Business Manager 中打开
+Buka halaman hitung	Open counting page	打开清点页面
+Buka halaman ini dari Business Manager:	Open this page from Business Manager:	请从 Business Manager 打开此页面：
+Buka halaman Pesanan BigSeller di tab baru (sudah login)	Open BigSeller Orders in a new tab (signed in)	在新标签页打开 BigSeller 订单页（已登录）
+Buka Hitung Barang ›	Open Item Counter ›	打开货品计数 ›
+Buka kalender periode	Open period calendar	打开期间日历
+Buka kembali periode	Reopen period	重新打开期间
+Buka Konfirmasi	Open confirmations	打开确认
+Buka laporan keuangan	Open financial reports	打开财务报表
+Buka menu Ekspor	Open Export menu	打开导出菜单
+Buka Pending	Open pending	打开待处理
+Buka pilihan Jenis Ekspor	Open Export Type options	打开导出类型选项
+Buka Raksa (tab pertama)	Open Raksa (first tab)	打开 Raksa（第一个标签页）
+Buka Raksa lewat Business Manager untuk memakai label QR.	Open Raksa through Business Manager to use QR labels.	请通过 Business Manager 打开 Raksa 以使用二维码标签。
+Buka ulang halaman ini lalu coba lagi.	Reload this page and try again.	请重新打开此页面后重试。
+Bukan akun Anda? Masuk dengan akun lain	Not your account? Sign in with another one	不是您的账号？使用其他账号登录
+Bukan barang toko	Not a store item	非本店商品
+Bukan barang toko, jadi ditulis bebas	Not a store item, so enter it freely	非本店商品，可自由填写
+Bukan biaya usaha (NDE). Dicatat sebagai Prive pemilik.	Not a business expense (non-deductible). Recorded as owner's drawings.	非经营费用（不可抵扣），记为业主提款。
+Bukan karyawan	Not an employee	非员工
+Buku belum seimbang.	The books don't balance.	账目不平衡。
+Bulan ini	This month	本月
+bulan ini	this month	本月
+bulan perolehan (penuh)	month of acquisition (full)	取得当月（全月）
+Bulan perolehan, penuh (sama dengan fiskal)	Month of acquisition, full (same as tax)	取得当月全月（与税务一致）
+bulan perolehan, penuh — sama dengan fiskal	month of acquisition, full — same as tax	取得当月全月 — 与税务一致
+bulan setelah perolehan	month after acquisition	取得次月
+Bulan tertinggi	Highest month	最高月份
+Bulanan, dipotong bila tidak hadir	Monthly, deducted when absent	按月，缺勤时扣除
+Butik, fesyen, barang premium	Boutique, fashion, premium goods	精品、时装、高端商品
+Butuh bantuan? Lihat	Need help? See	需要帮助？请查看
+Cabang / lokasi	Branch / location	分店／地点
+Cacat supplier	Supplier defect	供应商瑕疵
+Cara bayar hanya bisa diubah sebelum dibayar.	Payment method can only be changed before payment.	付款方式仅可在付款前修改。
+Cara denda dihitung	How fines are calculated	罚款计算方式
+Cara pembayaran	Payment method	付款方式
+Cari	Search	搜索
+Cari batch tanggal	Search batch date	搜索批次日期
+Cari nama	Search name	搜索姓名
+Cari nomor / penerima	Search number / recipient	搜索编号／收款人
+Cari nomor pesanan / resi	Search order no. / tracking no.	搜索订单号／运单号
+Cari SKU / nama	Search SKU / name	搜索 SKU／名称
+Cari SKU / nama / rak	Search SKU / name / shelf	搜索 SKU／名称／货架
+Cari SKU atau nama	Search SKU or name	搜索 SKU 或名称
+Cari SKU atau nama, mis. CINFY-GOLD-C atau cincin infinity	Search SKU or name, e.g. CINFY-GOLD-C or infinity ring	搜索 SKU 或名称，如 CINFY-GOLD-C 或 infinity 戒指
+Cari SKU kombinasi atau komponen	Search bundle SKU or component	搜索组合 SKU 或组成项
+Cari SKU, nama, atau kategori	Search SKU, name or category	搜索 SKU、名称或分类
+Cari SKU, nama, no. faktur, supplier…	Search SKU, name, invoice no., supplier…	搜索 SKU、名称、发票号、供应商…
+Catat & setujui kasbon	Record & approve cash advances	登记并审批预支
+Catat izin / tidak masuk	Record permission / absence	登记请假／缺勤
+Catat pesanan yang barangnya kosong dan diganti barang lain.	Record orders where the item was out of stock and replaced.	登记缺货并用其他商品替换的订单。
+Catat rak kosong	Record empty shelf	登记空货架
+Catatan (untuk semua)	Notes (for everyone)	备注（所有人可见）
+Catatan (wajib bila ditolak)	Notes (required if rejected)	备注（驳回时必填）
+Catatan 1	Note 1	备注 1
+catatan 1	note 1	备注 1
+Catatan 2	Note 2	备注 2
+catatan 2	note 2	备注 2
+Catatan robot	Robot log	机器人日志
+Catatan tidak ditemukan.	Record not found.	未找到记录。
+Catatan untuk penghitung (opsional)	Note for the counter (optional)	给清点人员的备注（可选）
+Catatan:	Notes:	备注：
+CCTV tidak diperiksa	CCTV not checked	未查看监控
+CCTV TIDAK JELAS	CCTV UNCLEAR	监控不清晰
+Centang dulu SKU yang mau dihitung ulang	Tick the SKUs to recount first	请先勾选需重新清点的 SKU
+Cetak / Simpan PDF	Print / Save PDF	打印／保存 PDF
+Cicilan dipotong otomatis dari gaji setelah disetujui.	Instalments are deducted from salary automatically once approved.	批准后分期款将自动从工资中扣除。
+Coba buka link	Try opening the link	尝试打开链接
+cocok dengan pencarian	match the search	与搜索匹配
+Cocokkan dengan Laporan Penghasilan Marketplace	Reconcile with the marketplace income report	与平台收入报告核对
+Contoh label muncul di sini.	A sample label appears here.	标签示例显示在这里。
+Contoh paket isi 3 SKU	Sample parcel with 3 SKUs	含 3 个 SKU 的包裹示例
+Crosscheck retur:	Return cross-check:	退货核对：
+Crosscheck: nomor pesanan tidak ditemukan	Cross-check: order number not found	核对：未找到订单号
+cth. ditransfer ke BCA a.n. ...	e.g. transferred to BCA acc. name ...	例如：转账至 BCA 户名 ...
+cth. ulang tahun perusahaan, libur daerah.	e.g. company anniversary, regional holiday.	例如：公司周年庆、地方假日。
+Cuti	Leave	休假
+Cuti & izin	Leave & permission	休假与请假
+Cuti bersama	Collective leave	集体休假
+Cuti bersama (semua)	Collective leave (all)	集体休假（全员）
+Cuti bersama memotong cuti tahunan	Collective leave reduces annual leave	集体休假抵扣年假
+Cuti disetujui.	Leave approved.	休假已批准。
+Cuti ditolak.	Leave rejected.	休假已驳回。
+Cuti duka	Bereavement leave	丧假
+Cuti melahirkan	Maternity leave	产假
+Cuti menikah	Marriage leave	婚假
+Cuti tahunan	Annual leave	年假
+Cuti tanpa upah	Unpaid leave	无薪假
+Cuti/Sakit	Leave/Sick	休假／病假
+CV/PT, NPWP & rekening	CV/PT, tax ID & bank accounts	CV/PT、税号与银行账户
+Daftar akun	Chart of accounts	科目表
+Daftar Harga	Price list	价目表
+Daftar harga	Price list	价目表
+Daftar karyawan	Employee list	员工列表
+Daftar nominatif (wajib agar biaya jamuan bisa dibiayakan)	Entertainment list (required to deduct entertainment costs)	招待费明细表（招待费抵扣必备）
+Dampak bersih ke laba	Net effect on profit	对利润的净影响
+Dampak bersih ke Laba Kotor	Net effect on gross profit	对毛利的净影响
+Dampak ke HPP barang terjual	Effect on COGS	对销售成本的影响
+Dampak ke Laba Bersih	Effect on net profit	对净利润的影响
+Dampak ke Selisih Harga Perolehan	Effect on purchase price variance	对采购价差的影响
+Dampak Laba	Profit effect	利润影响
+Dampak Selisih Perolehan	Purchase variance effect	采购差异影响
+dan denda ke PIC rak menjadi aktif	and the shelf PIC fine becomes active	且货架负责人的罚款生效
+dan sandi di bawah.	and the password below.	以及下方的密码。
+DANA DIKEMBALIKAN KE PEMBELI	FUNDS RETURNED TO BUYER	款项已退回买家
+Dapat Lembur (Y/T)	Overtime eligible (Y/N)	可加班（是／否）
+Dari	From	从
+dari absensi mesin	from the attendance machine	来自打卡机
+Dari aplikasi: Harga Jual Normal di Master Produk	From the app: normal selling price in Product Master	来自应用：产品主数据中的正常售价
+Dari aplikasi: Harga Modal × markup	From the app: cost price × markup	来自应用：成本价 × 加价
+Dari aplikasi: stok akhir hari ini	From the app: today's closing stock	来自应用：今日期末库存
+dari app	from the app	来自应用
+Dari berkas impor katalog	From the catalogue import file	来自目录导入文件
+dari BigSeller (sheet Rincian SKU Kombinasi).	from BigSeller (Bundle SKU Details sheet).	来自 BigSeller（组合 SKU 明细表）。
+dari borongan/paket	from piecework/parcels	来自计件／包裹
+Dari bulan	From month	起始月份
+Dari Chrome Web Store, gratis.	From the Chrome Web Store, free.	来自 Chrome 网上应用店，免费。
+Dari data pesanan yang diupload & kasus yang sudah dicatat	From uploaded orders & recorded cases	来自已上传的订单和已登记的案件
+Dari Invoice	From Invoice	来自发票
+Dari Invoice Manager	From Invoice Manager	来自发票管理
+Dari Invoice Manager:	From Invoice Manager:	来自发票管理：
+dari katalog?	from the catalogue?	从目录中？
+dari penjualan neto	of net sales	占净销售额
+Dari portal karyawan.	From the employee portal.	来自员工门户。
+Dari Raksa	From Raksa	来自 Raksa
+Dari Seller	From Seller	来自 Seller
+Dari tanggal	From date	起始日期
+dari yang sebenarnya.	from the actual figure.	与实际数值相比。
+Dasar lembur minimal (% dari total upah)	Minimum overtime base (% of total wage)	加班基数下限（占总工资 %）
+Dasar pengenaan pajak	Tax base	计税基础
+Dasar usulan harga modal	Basis for suggested cost price	建议成本价依据
+Data 1721-A1	1721-A1 data	1721-A1 数据
+Data absensi tidak valid.	Attendance data is invalid.	考勤数据无效。
+Data bersama & pengaturan	Shared data & settings	共享数据与设置
+Data borongan tidak valid.	Piecework data is invalid.	计件数据无效。
+Data contoh dimuat	Sample data loaded	已载入示例数据
+Data contoh dimuat ulang	Sample data reloaded	已重新载入示例数据
+Data gaji rahasia	Confidential salary data	保密工资数据
+Data historis	Historical data	历史数据
+Data karyawan	Employee data	员工资料
+Data karyawan tersimpan.	Employee data saved.	员工资料已保存。
+Data Katalog	Catalogue data	目录数据
+Data marketplace selesai diambil.	Marketplace data fetched.	平台数据已获取完成。
+Data master	Master data	主数据
+Data Masuk	Incoming data	录入数据
+Data mentah	Raw data	原始数据
+Data pending diperbarui (owner)	Pending data updated (owner)	待处理数据已更新（所有者）
+Data periode ini sudah ada.	Data for this period already exists.	本期数据已存在。
+Data perusahaan tersimpan.	Company data saved.	公司资料已保存。
+Data perusahaan tidak ada	No company data	无公司资料
+Data perusahaan, shift, jabatan, hari libur, aturan payroll	Company data, shifts, positions, holidays, payroll rules	公司资料、班次、职位、节假日、工资规则
+Data pesanan terakhir diupload:	Last order upload:	最近一次上传订单：
+Data pribadi tersembunyi	Personal data hidden	个人资料已隐藏
+Data semua karyawan	All employee data	全部员工资料
+Data sensitif	Sensitive data	敏感数据
+Data sensitif ▸	Sensitive data ▸	敏感数据 ▸
+Data tidak terbaca	Data unreadable	数据无法读取
+Data tidak valid	Invalid data	数据无效
+Data tidak valid.	Invalid data.	数据无效。
+Data usaha	Business data	企业资料
+data yang ditempel	pasted data	粘贴的数据
+Data yang sama sudah ada (duplikat).	The same data already exists (duplicate).	相同数据已存在（重复）。
+Debit/kredit siap input ke software akuntansi	Debit/credit ready for accounting software	借贷数据可直接录入会计软件
+Denda	Fines	罚款
+Denda (semua)	Fines (all)	罚款（全部）
+Denda aktif di Raksa:	Active fines in Raksa:	Raksa 中生效的罚款：
+Denda bulan berjalan	Fines this month	本月罚款
+Denda dari Raksa	Fines from Raksa	来自 Raksa 的罚款
+denda dianulir	fine waived	罚款已免除
+denda dibatalkan	fine cancelled	罚款已取消
+Denda ke packer	Fine to packer	罚打包员
+Denda ke PIC rak	Fine to shelf PIC	罚货架负责人
+Denda menjadi Rp0.	Fine becomes Rp0.	罚款变为 Rp0。
+Denda menurut jenis kesalahan	Fines by type of mistake	按错误类型统计罚款
+Denda per karyawan	Fines per employee	每位员工罚款
+Denda per orang	Fines per person	每人罚款
+Denda Saya	My fines	我的罚款
+Denda tetap berlaku seperti semula.	The fine stays as it was.	罚款保持不变。
+Denda untuk	Fine for	罚款对象
+Denda yang dianulir wajib diisi nilai dan alasannya.	A waived fine needs an amount and a reason.	免除罚款需填写金额和原因。
+Departemen	Department	部门
+Deteksi otomatis dari data platform	Auto-detect from platform data	根据平台数据自动识别
+Di atas 100.000 pesanan/bulan	Over 100,000 orders/month	每月超过 100,000 单
+Di daftar	In list	在列表中
+di Edge Function	in an Edge Function	在 Edge Function 中
+di Google Drive: nama file foto memuat kode ini.	in Google Drive: the photo file name contains this code.	在 Google Drive 中：照片文件名包含此编码。
+Di halaman Kasbon	On the Cash advance page	在预支页面
+di HP.	on your phone.	在手机上。
+Di katalog	In catalogue	在目录中
+Di rak	On shelf	在货架上
+di Safari, lalu pilih	in Safari, then choose	在 Safari 中，然后选择
+Di sampul dan kaki halaman	On the cover and footer	在封面和页脚
+Di sisi Anda	On your side	在您这边
+Di sisi aplikasi	On the app side	在应用这边
+di Supabase	in Supabase	在 Supabase 中
+Diajukan komplain	Complaint filed	已提出投诉
+Diambil dari akun Business Manager yang sedang login	Taken from the signed-in Business Manager account	取自当前登录的 Business Manager 账号
+diambil dari rak	taken from shelf	已从货架取出
+diatur di Business Manager → Badan Usaha	managed in Business Manager → Legal entities	在 Business Manager → 法人主体 中管理
+dibagi ke tiap baris menurut nilainya	split across rows by value	按金额分摊到各行
+DIBATALKAN	CANCELLED	已取消
+dibatalkan (barang tidak jadi keluar)	cancelled (item didn't leave)	已取消（商品未出库）
+Dibatalkan oleh pembeli	Cancelled by buyer	买家取消
+Dibatalkan owner	Cancelled by owner	所有者已取消
+Dibatalkan setelah dikirim	Cancelled after shipping	发货后取消
+Dibayar bersama gaji	Paid with salary	随工资发放
+Dibayar Dari	Paid from	付款账户
+Dibayar paling lambat (hari sebelum hari raya)	Pay at the latest (days before the holiday)	最迟支付（节日前天数）
+Dibayar perusahaan (tidak memengaruhi gaji bersih)	Paid by the company (doesn't affect net pay)	公司支付（不影响实发工资）
+dibuatkan otomatis saat Anda membuat pengguna pertama	created automatically when you create the first user	创建第一个用户时自动生成
+dibuka lagi	reopened	已重新打开
+Dicocokkan dengan	Matched with	已匹配
+Diganti di BigSeller	Replaced in BigSeller	已在 BigSeller 中替换
+Diganti di BigSeller siang hari, setelah upload pagi	Replaced in BigSeller in the afternoon, after the morning upload	在早上上传后，于中午在 BigSeller 中替换
+Diganti ke (penerima)	Changed to (recipient)	改为（收款人）
+dihapus dari buku. Usulannya akan muncul lagi.	removed from the books. The suggestion will reappear.	已从账簿删除，建议会再次出现。
+Dihitung dari data pesanan Anda sendiri, bukan perkiraan	Calculated from your own order data, not estimates	基于您自己的订单数据计算，并非估算
+Dihitung ulang:	Recalculated:	已重新计算：
+Dijalankan dari tombol di Raksa: tab ini adalah Raksa	Started from the Raksa button: this tab is Raksa	由 Raksa 中的按钮启动：此标签页即 Raksa
+Dikeluarkan gudang, belum dihitung	Released by warehouse, not counted yet	仓库已出库，尚未清点
+Dikembalikan ke draft.	Returned to draft.	已退回草稿。
+DIKIRIM	SHIPPED	已发货
+dikirim dari gudang	shipped from warehouse	从仓库发出
+Dikirim sebagai ganti	Shipped as a replacement	作为替代品发出
+Dikirim untuk review.	Sent for review.	已提交审核。
+dipakai apa adanya dari Master Produk	used as-is from the Product Master	直接沿用产品主数据
+Dipakai di	Used in	用于
+dipakai di	used in	用于
+Dipakai di slip gaji, laporan, dan bukti potong pajak.	Used on payslips, reports and tax withholding slips.	用于工资单、报表和扣税凭证。
+Dipakai juga sebagai nama di kepala laporan Seller Fintech	Also used as the name in Seller Fintech report headers	也用作 Seller Fintech 报表抬头名称
+Diperlukan agar impor fingerprint bisa dicocokkan.	Needed so fingerprint imports can be matched.	用于匹配指纹打卡导入数据。
+Dipesan (kosong)	Ordered (out of stock)	已订购（缺货）
+disesuaikan dengan kebutuhan	adjusted as needed	按需调整
+DISETUJUI	APPROVED	已批准
+Disetujui dari	Approved from	批准自
+Disetujui owner	Approved by owner	所有者已批准
+Disetujui · belum dibayar	Approved · unpaid	已批准 · 未付款
+Disetujui, belum dibayar	Approved, unpaid	已批准，未付款
+Disetujui. Jurnal beban masuk ke Seller.	Approved. Expense journal posted to Seller.	已批准，费用凭证已计入 Seller。
+diskon dari penjual	seller discount	卖家折扣
+diskon produk dari penjual	seller product discount	卖家商品折扣
+diskon produk dari shopee	shopee product discount	Shopee 商品折扣
+diskon voucher yang ditanggung penjual	seller-funded voucher discount	卖家承担的优惠券折扣
+Ditandai dibayar. Jurnal pembayaran masuk ke Seller.	Marked as paid. Payment journal posted to Seller.	已标记为已付款，付款凭证已计入 Seller。
+Ditandai sudah diimpor:	Marked as imported:	已标记为已导入：
+Ditandai sudah diverifikasi.	Marked as verified.	已标记为已核实。
+Ditanggung karyawan (%)	Paid by employee (%)	员工承担（%）
+Ditanggung perusahaan (%)	Paid by company (%)	公司承担（%）
+Ditarik dari Saldo	Withdrawn from balance	从余额提取
+DITOLAK	REJECTED	已驳回
+Ditolak	Rejected	已驳回
+Ditolak BigSeller	Rejected by BigSeller	被 BigSeller 拒绝
+Ditolak owner	Rejected by owner	所有者已驳回
+Ditutup (pengaturan)	Closed (settings)	已关闭（设置）
+Dokumen diunggah.	Document uploaded.	文件已上传。
+Draft otomatis, belum diverifikasi admin	Auto draft, not verified by admin	自动草稿，管理员尚未核实
+Draft payroll dibuat dan dihitung otomatis.	Payroll draft created and calculated automatically.	工资草稿已自动创建并计算。
+Ekspor	Export	导出
+Ekspor Coretax BPMP · dari masa	Coretax BPMP export · from period	Coretax BPMP 导出 · 起始期间
+Ekspor ke BigSeller	Export to BigSeller	导出到 BigSeller
+Ekspor stok/penyesuaian	Export stock/adjustments	导出库存／调整
+Email atau kata sandi salah.	Wrong email or password.	邮箱或密码错误。
+Email atau kata sandi tidak cocok.	Email and password don't match.	邮箱与密码不匹配。
+Email atau username	Email or username	邮箱或用户名
+Email ini sudah terdaftar. Silakan masuk.	This email is already registered. Please sign in.	此邮箱已注册，请直接登录。
+Email perusahaan	Company email	公司邮箱
+Email terverifikasi. Silakan masuk.	Email verified. Please sign in.	邮箱已验证，请登录。
+Email tidak valid	Invalid email	邮箱无效
+Email, atau nama pengguna staf	Email, or staff username	邮箱或员工用户名
+Error di Raksa:	Error in Raksa:	Raksa 出错：
+estimasi ongkos kirim ditanggung penjual	estimated seller-paid shipping	卖家承担的预估运费
+File impor	Import file	导入文件
+File lebih dari 10 MB	File larger than 10 MB	文件超过 10 MB
+File tidak bisa dibuka:	File can't be opened:	无法打开文件：
+file tidak ditemukan	file not found	未找到文件
+fiskal selalu dimulai pada bulan dilakukannya pengeluaran	for tax, it always starts in the month of the expenditure	税务上一律从支出当月开始
+Folder tidak bisa dipakai:	Folder can't be used:	文件夹无法使用：
+Format baris tidak valid	Invalid row format	行格式无效
+Format belum dikenali	Format not recognised	无法识别格式
+Format tanggal	Date format	日期格式
+Formulir dibatalkan (data tetap tersimpan).	Form cancelled (data is kept).	表单已取消（数据仍保留）。
+Formulir penggantian biaya baru	New reimbursement form	新报销单
+Formulir tidak dalam status menunggu persetujuan.	The form isn't awaiting approval.	该表单不在待审批状态。
+Formulir tidak ditemukan.	Form not found.	未找到表单。
+Formulir yang sudah dibayar tidak bisa dibatalkan.	A paid form can't be cancelled.	已付款的表单无法取消。
+Formulir yang sudah disetujui/dibayar tidak bisa diubah.	An approved/paid form can't be edited.	已批准／已付款的表单无法修改。
+Foto & lokasi hanya dipakai untuk verifikasi kehadiran.	Photo & location are only used to verify attendance.	照片和位置仅用于核实出勤。
+Foto belum ada.	No photo yet.	暂无照片。
+Foto belum terunggah	Photo not uploaded yet	照片尚未上传
+Foto label yang cocok dihapus otomatis setelah 90 hari	Matched label photos are deleted automatically after 90 days	已匹配的标签照片 90 天后自动删除
+foto produk	product photo	商品照片
+Foto tersimpan	Photo saved	照片已保存
+Foto tidak bisa dimuat	Photo can't be loaded	照片无法加载
+Foto tidak bisa dimuat. Coba lagi.	Photo can't be loaded. Try again.	照片无法加载，请重试。
+Foto tidak valid.	Invalid photo.	照片无效。
+Foto untuk cek	Photo for checking	用于核对的照片
+GA ADA NAMA	NO NAME	无姓名
+Gagal kirim / paket kembali	Delivery failed / parcel returned	配送失败／包裹退回
+Gagal membaca	Failed to read	读取失败
+Gagal membaca file:	Failed to read file:	读取文件失败：
+Gagal membuat akun	Failed to create account	创建账号失败
+Gagal membuat invoice:	Failed to create invoice:	创建发票失败：
+Gagal membuat link	Failed to create link	创建链接失败
+Gagal membuat PDF:	Failed to create PDF:	创建 PDF 失败：
+Gagal membuka aplikasi	Failed to open app	打开应用失败
+Gagal meminta robot jalan	Failed to start the robot	启动机器人失败
+Gagal memuat data	Failed to load data	加载数据失败

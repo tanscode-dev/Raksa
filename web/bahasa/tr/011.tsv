@@ -1,0 +1,70 @@
+Ketik kode SKU atau nama produk, lalu centang SKU yang mau dihitung (boleh banyak sekaligus). SKU Gudang (GUDANG-…) ikut otomatis: karyawan mengisi stok rak dan gudang terpisah.	Type an SKU code or product name, then tick the SKUs to count (several at once is fine). Warehouse SKUs (GUDANG-…) are added automatically: staff enter shelf and warehouse stock separately.	输入 SKU 编码或商品名称，然后勾选要清点的 SKU（可一次多选）。仓库 SKU（GUDANG-…）会自动加入：员工分别填写货架和仓库库存。
+Robot mengambil stok BigSeller SKU-SKU ini (disimpan sebagai stok sebelum SO), lalu menolkan stok Tersedia lewat Pengurangan Stok supaya tidak ada pesanan baru selama dihitung. Pesanan yang sudah masuk tetap bisa diproses.	The robot fetches BigSeller stock for these SKUs (saved as pre-count stock), then zeroes available stock via Stock decrease so no new orders come in during the count. Orders already received can still be processed.	机器人获取这些 SKU 的 BigSeller 库存（保存为盘点前库存），然后通过库存减少将可用库存清零，避免清点期间产生新订单。已有订单仍可正常处理。
+Menolkan stok Tersedia SKU itu di BigSeller (Pengurangan Stok), jadi produk tampak habis di toko sampai SO selesai.	Zeroes available stock for those SKUs in BigSeller (Stock decrease), so the products appear sold out in the store until the count is done.	将这些 SKU 在 BigSeller 的可用库存清零（库存减少），因此在盘点完成前商品在店铺中显示为售罄。
+Saat dikunci ada {0} pcs sudah teralokasi ke pesanan. Pastikan semua paket pesanan SKU ini sudah diambil dari rak sebelum mulai menghitung (supaya tidak ikut terhitung).	At locking, {0} pcs were already allocated to orders. Make sure all orders for these SKUs have been picked from the shelf before you start counting (so they aren't counted).	锁定时已有 {0} 件分配给订单。开始清点前，请确认这些 SKU 的所有订单都已从货架取走（以免被计入）。
+Stok yang tadi dinolkan akan dikembalikan robot ke BigSeller (sebesar stok sebelum dikunci). Hasil hitung tidak dipakai.	The zeroed stock will be restored to BigSeller by the robot (equal to the stock before locking). The count results aren't used.	已清零的库存将由机器人恢复到 BigSeller（等于锁定前的库存），不使用清点结果。
+Akun ini belum punya hak Stock Opname. Minta pemilik mencentang Stock Opname (Input hitungan / Atur sesi / Otorisasi) di Business Manager → Pengguna & Akses.	This account has no Stock Count access yet. Ask the owner to tick Stock Count (Enter counts / Manage sessions / Authorise) in Business Manager → Users & access.	此账号尚无盘点权限。请所有者在 Business Manager → 用户与权限 中勾选“盘点”（录入清点／管理盘点／授权）。
+BigSeller minta kode captcha. {0}	BigSeller is asking for a captcha. {0}	BigSeller 要求输入验证码。{0}
+Kode diterima. Robot sedang login ke BigSeller… (biasanya kurang dari 30 detik)	Code received. The robot is signing in to BigSeller… (usually under 30 seconds)	验证码已收到，机器人正在登录 BigSeller…（通常不到 30 秒）
+Mulai dengan Sesi SO baru, lalu pilih SKU yang mau dihitung.	Start with a new stock count, then choose the SKUs to count.	先新建盘点，然后选择要清点的 SKU。
+Setelah dikirim, hasil tidak bisa diubah lagi, kecuali dikembalikan untuk dihitung ulang.	Once submitted, results can't be changed unless returned for a recount.	提交后结果无法再修改，除非被退回重新清点。
+Sesi tidak ditemukan. Kembali	Count not found. Back	未找到盘点。返回
+Sudah dikonfirmasi {0} · {1}	Confirmed {0} · {1}	已确认 {0} · {1}
+{0} dari {1} SKU sudah dihitung{2}.	{0} of {1} SKUs counted{2}.	已清点 {0}／{1} 个 SKU{2}。
+{0} dari {1} SKU sudah dihitung.	{0} of {1} SKUs counted.	已清点 {0}／{1} 个 SKU。
+Perlu perhatian: {0}	Needs attention: {0}	需要注意：{0}
+Lihat / pilih SKU	View / choose SKUs	查看／选择 SKU
+Buka di Business Manager	Open in Business Manager	在 Business Manager 中打开
+Hitung {0}	Count {0}	清点 {0}
+Draf	Draft	草稿
+Dibuat	Created	创建时间
+Dibuat {0} · {1}	Created {0} · {1}	创建于 {0} · {1}
+Review & otorisasi	Review & authorise	审核与授权
+Stok BigSeller	BigSeller stock	BigSeller 库存
+SKU di sesi ini ({0})	SKUs in this count ({0})	本次盘点的 SKU（{0}）
+Ambil stok & kunci {0} SKU	Fetch stock & lock {0} SKUs	获取库存并锁定 {0} 个 SKU
+Riwayat sesi ({0})	Count history ({0})	盘点记录（{0}）
+Riwayat sesi	Count history	盘点记录
+— Buat sesi	— Created the count	— 创建盘点
+Buat sesi	Create count	创建盘点
+Pilih semua ({0})	Select all ({0})	全选（{0}）
+{0} hasil	{0} results	{0} 条结果
++ gudang	+ warehouse	+ 仓库
++gudang	+warehouse	+仓库
+Tambah {0} SKU ke sesi	Add {0} SKUs to the count	添加 {0} 个 SKU 到盘点
+{0} SKU ditambahkan, {1} sedang di sesi SO lain	{0} SKUs added, {1} in another stock count	已添加 {0} 个 SKU，{1} 个正在其他盘点中
+{0} SKU ditambahkan	{0} SKUs added	已添加 {0} 个 SKU
+{0} SKU ditambahkan, {1} sudah ada	{0} SKUs added, {1} already in	已添加 {0} 个 SKU，{1} 个已存在
+Mengambil stok BigSeller {0} SKU (stok sebelum SO).	Fetching BigSeller stock for {0} SKUs (pre-count stock).	获取 {0} 个 SKU 的 BigSeller 库存（盘点前库存）。
+Robot mengunci…	Robot locking…	机器人锁定中…
+Robot SO · Ambil stok & kunci	Count robot · Fetch stock & lock	盘点机器人 · 获取库存并锁定
+Robot SO · Kembalikan stok	Count robot · Restore stock	盘点机器人 · 恢复库存
+Robot SO · Kirim ke BigSeller	Count robot · Send to BigSeller	盘点机器人 · 发送到 BigSeller
+Robot SO · Uji baca stok	Count robot · Test stock read	盘点机器人 · 测试读取库存
+Ketik huruf/angka di gambar:	Type the letters/numbers in the image:	输入图片中的字母／数字：
+Menunggu kode captcha	Waiting for the captcha	等待验证码
+Perkiraan {0} untuk {1} SKU, dihitung setelah kode captcha diisi. Halaman ini diperbarui sendiri.	About {0} for {1} SKUs, counted from when the captcha is entered. This page updates itself.	预计 {1} 个 SKU 需 {0}，从输入验证码后开始计算。此页面会自动更新。
+Perkiraan {0} untuk {1} SKU — sebentar lagi. Halaman ini diperbarui sendiri.	About {0} for {1} SKUs — almost there. This page updates itself.	预计 {1} 个 SKU 需 {0} — 马上就好。此页面会自动更新。
+{0} SKU terkunci (Tersedia dinolkan), {1} dilewati.	{0} SKUs locked (available zeroed), {1} skipped.	已锁定 {0} 个 SKU（可用库存清零），跳过 {1} 个。
+{0} SKU terkunci (Tersedia dinolkan).	{0} SKUs locked (available zeroed).	已锁定 {0} 个 SKU（可用库存清零）。
+{0} SKU belum terkunci	{0} SKUs not locked	{0} 个 SKU 未锁定
+(tidak dihitung):	(not counted):	（不清点）：
+— SKU tidak ada di BigSeller	— SKU not in BigSeller	— BigSeller 中没有此 SKU
+Bisa dikirim setelah semua SKU dihitung ({0} lagi).	Can be submitted once all SKUs are counted ({0} to go).	所有 SKU 清点完后即可提交（还剩 {0} 个）。
+Belum	Not yet	未完成
+Rak: {0}	Shelf: {0}	货架：{0}
+semua	all	全部
+Sistem = stok Tersedia BigSeller saat dikunci + pergerakan Raksa yang belum terkirim. Hitung SKU = rak + gudang. Merah = selisih ≥ batas.	System = BigSeller available stock at locking + Raksa movements not yet sent. SKU count = shelf + warehouse. Red = difference ≥ limit.	系统 = 锁定时 BigSeller 可用库存 + 尚未发送的 Raksa 变动。SKU 清点 = 货架 + 仓库。红色 = 差异 ≥ 阈值。
+{0} · hitung ke-{1}	{0} · count #{1}	{0} · 第 {1} 次清点
+{0} dari {1} SKU cocok. Diotorisasi {2} · {3}.	{0} of {1} SKUs matched. Authorised by {2} · {3}.	{1} 个 SKU 中 {0} 个一致。授权人 {2} · {3}。
+Hasil per SKU	Results per SKU	各 SKU 结果
+SKU: BigSeller {0} ≠ hitung {1}	SKU: BigSeller {0} ≠ count {1}	SKU：BigSeller {0} ≠ 清点 {1}
+Gudang: BigSeller {0} ≠ hitung {1}	Warehouse: BigSeller {0} ≠ count {1}	仓库：BigSeller {0} ≠ 清点 {1}
+Ada selisih	Has differences	有差异
+Cocok	Match	一致
+Lebih / kurang	Over / short	多出／短少
+Nilai selisih (modal)	Difference value (cost)	差异金额（成本）
+SKU dihitung	SKUs counted	已清点 SKU
+On hand	On hand	在库
+Teralokasi	Allocated	已分配
+Tersedia	Available	可用

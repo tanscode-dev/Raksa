@@ -1,0 +1,571 @@
+%s · Invoice Manager	%s · Invoice Manager	%s · 发票管理
+(dari harga invoice ini; ubah lewat harga di atas)	(from this invoice's prices; change via the prices above)	（来自本发票的价格；请在上方价格处修改）
+(tanpa kode)	(no code)	（无编码）
+(tanpa supplier)	(no supplier)	（无供应商）
++ tambah penerimaan	+ add receipt	+ 添加收货单
+. Nomor tidak bisa dimundurkan.	. The number can't be moved back.	。编号不能回退。
+0 jika supplier tidak memungut PPN.	0 if the supplier doesn't charge VAT.	若供应商不收增值税则填 0。
+1 baris = 1 SKU. Produk dengan varian (ukuran/warna) ditulis beberapa baris dengan SKU Induk yang sama.	1 row = 1 SKU. Products with variants (size/colour) take several rows with the same parent SKU.	1 行 = 1 个 SKU。有规格（尺寸／颜色）的商品写成多行，使用相同的父 SKU。
+2FA berhasil diaktifkan. Mulai sekarang, setiap login akan meminta kode dari aplikasi authenticator.	2FA is on. From now on, every sign-in will ask for a code from your authenticator app.	两步验证已启用。今后每次登录都需要验证器应用中的验证码。
+8–30 hari lagi	in 8–30 days	8–30 天后
+> 30 hari lagi	in > 30 days	30 天以上
+AP Aging per supplier	Payables aging by supplier	按供应商的应付账龄
+Ada selisih	Has discrepancies	有差异
+Admin Gudang	Warehouse admin	仓库管理员
+Admin akan melihat alasan ini dan bisa memperbaiki lalu mengajukan ulang. Harga yang sudah diisi tetap tersimpan.	The admin will see this reason and can fix and resubmit. Prices already entered stay saved.	管理员会看到此原因，可修改后重新提交，已填写的价格仍会保留。
+Akses penuh (seperti Pemilik)	Full access (like Owner)	完全权限（同所有者）
+Aksi ini membutuhkan verifikasi 2FA. Silakan masuk ulang.	This action needs 2FA verification. Please sign in again.	此操作需要两步验证，请重新登录。
+Akun Anda belum terhubung ke perusahaan.	Your account isn't linked to a company yet.	您的账号尚未关联公司。
+Akun Anda dinonaktifkan. Hubungi Pemilik.	Your account has been deactivated. Contact the owner.	您的账号已停用，请联系所有者。
+Akun Dinonaktifkan	Account deactivated	账号已停用
+Akun Nonaktif	Inactive account	账号未启用
+Akun Saya	My account	我的账号
+Akun dinonaktifkan. Ia tidak bisa login lagi.	Account deactivated. They can no longer sign in.	账号已停用，该用户无法再登录。
+Akun ini menjadi akun	This account becomes an	此账号将成为
+Alasan (wajib)	Reason (required)	原因（必填）
+Alasan dibatalkan	Cancellation reason	取消原因
+Alasan dikembalikan	Return reason	退回原因
+Alasan membatalkan invoice ini (wajib):	Reason for cancelling this invoice (required):	取消此发票的原因（必填）：
+Alasan pembatalan (wajib)	Cancellation reason (required)	取消原因（必填）
+Alasan pengembalian (wajib)	Return reason (required)	退回原因（必填）
+Alasan wajib diisi (minimal 3 huruf).	Reason is required (at least 3 letters).	原因必填（至少 3 个字）。
+Alokasi ke SKU:	Allocate to SKU:	分摊到 SKU：
+Alokasi ongkir	Shipping allocation	运费分摊
+Alokasi: rata per satuan	Allocation: equal per unit	分摊：按单位平均
+Anda yang mengajukan invoice ini, jadi persetujuan harus oleh orang lain.	You submitted this invoice, so someone else must approve it.	此发票由您提交，因此必须由他人审批。
+Aplikasi sudah terpasang di perangkat ini.	The app is already installed on this device.	应用已安装在此设备上。
+Arsip Invoice Lama	Old invoice archive	旧发票存档
+Awalan nomor	Number prefix	编号前缀
+Barang di invoice	Items on invoice	发票上的商品
+Barang tanpa kode	Items without code	无编码商品
+Batalkan invoice	Cancel invoice	取消发票
+Batalkan pembayaran	Cancel payment	取消付款
+Batalkan pembayaran ini?	Cancel this payment?	取消这笔付款？
+Batas peringatan harga (%)	Price alert threshold (%)	价格提醒阈值（%）
+Batas peringatan harga harus 0–100%.	The price alert threshold must be 0–100%.	价格提醒阈值必须在 0–100% 之间。
+Batas peringatan perubahan harga (%)	Price change alert threshold (%)	价格变动提醒阈值（%）
+Belum Bayar	Unpaid	未付款
+Belum ada HPP	No COGS yet	暂无销售成本
+Belum ada barang.	No items yet.	暂无商品。
+Belum ada catatan	No notes yet	暂无备注
+Belum ada di master · ditinjau Pemilik saat persetujuan	Not in master yet · the owner reviews it at approval	尚未在主数据中 · 所有者审批时核查
+Belum ada hutang supplier	No supplier payables yet	暂无应付供应商款项
+Belum ada invoice	No invoices yet	暂无发票
+Belum ada invoice yang diajukan Admin.	No invoices submitted by admins yet.	管理员尚未提交发票。
+Belum ada invoice yang disetujui.	No approved invoices yet.	暂无已批准的发票。
+Belum ada invoice yang menunggu persetujuan Pemilik.	No invoices awaiting owner approval.	暂无待所有者审批的发票。
+Belum ada kemasan.	No packaging yet.	暂无包装。
+Belum ada perubahan.	No changes yet.	暂无更改。
+Belum ada produk	No products yet	暂无商品
+Belum ada supplier.	No suppliers yet.	暂无供应商。
+Belum ada.	None yet.	暂无。
+Belum disetujui	Not approved yet	未批准
+Belum lengkap	Incomplete	未完成
+Belum lunas (semua)	Unpaid (all)	未结清（全部）
+Biaya lain/sat.	Other cost/unit	其他费用／单位
+Biaya lain/sat.*	Other cost/unit*	其他费用／单位*
+Biaya lapisan tertua yang masih ada stok	Cost of the oldest layer still in stock	仍有库存的最早批次成本
+Bobot = perbandingan harga per satuan (1 = sama, 1,5 = 50% lebih mahal).	Weight = unit price ratio (1 = same, 1.5 = 50% more expensive).	权重 = 单价比例（1 = 相同，1.5 = 贵 50%）。
+Buat Password Baru	Create new password	创建新密码
+Buat peran	Create role	创建角色
+Buat sub akun	Create sub-account	创建子账号
+Buka invoice yang ada selisih dan pastikan fisik barang sudah dicek ulang sebelum disetujui.	Open invoices with discrepancies and make sure the goods were physically rechecked before approval.	打开有差异的发票，确认审批前已复核实物。
+Buka menu	Open menu	打开菜单
+Bukti harus berupa foto.	Evidence must be a photo.	凭证必须是照片。
+Business Manager → Pengguna &amp; Akses	Business Manager → Users &amp; access	Business Manager → 用户与权限
+Business Manager → Pengguna & Akses	Business Manager → Users & access	Business Manager → 用户与权限
+Cari SKU / produk	Search SKU / product	搜索 SKU／商品
+Cari SKU, nama, varian, atau kode supplier	Search SKU, name, variant or supplier code	搜索 SKU、名称、规格或供应商编码
+Catatan harga (opsional)	Price note (optional)	价格备注（可选）
+Cek email Anda	Check your email	请查收邮件
+Coba ubah kata kunci atau rentang tanggal.	Try changing the keyword or date range.	请尝试更改关键词或日期范围。
+Contoh "20", "20-22", atau "HIJAU"	E.g. "20", "20-22" or "GREEN"	例如 “20”、“20-22” 或 “绿色”
+Contoh: "15-19" atau "S, M, L".	E.g. "15-19" or "S, M, L".	例如：“15-19” 或 “S, M, L”。
+DIBATALKAN	CANCELLED	已取消
+DOKUMEN	DOCUMENT	单据
+DRAFT — BELUM DIPOSTING	DRAFT — NOT POSTED	草稿 — 未过账
+Daftar Perusahaan	Register company	注册公司
+Daftar ini mengikuti peran di Business Manager.	This list follows roles in Business Manager.	此列表沿用 Business Manager 中的角色。
+Dari tanggal	From date	开始日期
+Data ini dipakai di kop PDF dan penomoran invoice.	This data is used in the PDF letterhead and invoice numbering.	此资料用于 PDF 抬头与发票编号。
+Data tidak dihapus: invoice ditandai dibatalkan, stok dibalik, dan lapisan biaya HPP dibatalkan. Tidak bisa dibatalkan jika sudah ada pembayaran aktif.	Data isn't deleted: the invoice is marked cancelled, stock is reversed, and COGS cost layers are cancelled. Can't be cancelled if there are active payments.	数据不会删除：发票标记为已取消，库存冲回，成本批次取消。若已有有效付款则无法取消。
+Data tidak valid.	Invalid data.	数据无效。
+Detail Produk	Product details	商品详情
+Dibagi ke HPP sesuai porsi nilai barang.	Split into COGS by share of goods value.	按商品价值比例分摊到销售成本。
+Dibatalkan oleh	Cancelled by	取消人
+Dibatalkan pada	Cancelled on	取消时间
+Dikembalikan ke Admin	Returned to admin	已退回管理员
+Disetujui oleh	Approved by	审批人
+Disetujui pada	Approved on	审批时间
+Diskon baris	Line discount	行折扣
+Diskon invoice	Invoice discount	发票折扣
+Diterima oleh	Received by	收货人
+Email atau password salah.	Wrong email or password.	邮箱或密码错误。
+Email baru	New email	新邮箱
+Email berhasil diganti.	Email changed.	邮箱已更改。
+Email ini belum dikonfirmasi.	This email isn't confirmed yet.	此邮箱尚未确认。
+Email ini sudah terdaftar.	This email is already registered.	此邮箱已注册。
+Email ini sudah terdaftar. Silakan masuk.	This email is already registered. Please sign in.	此邮箱已注册，请登录。
+Email itu sudah dipakai akun lain.	That email is already used by another account.	该邮箱已被其他账号使用。
+Email tidak valid.	Invalid email.	邮箱无效。
+File tidak bisa dibaca. Pastikan formatnya .xlsx, .xls, atau .csv.	Can't read the file. Make sure it's .xlsx, .xls or .csv.	无法读取文件，请确认格式为 .xlsx、.xls 或 .csv。
+Fokuskan klaim ke supplier dan SKU dengan nilai kerugian terbesar.	Focus claims on the suppliers and SKUs with the largest losses.	将索赔重点放在损失金额最大的供应商和 SKU 上。
+Format email tidak valid.	Invalid email format.	邮箱格式无效。
+Foto barang rusak, pisahkan dari stok, lalu ajukan retur atau potongan tagihan ke supplier.	Photograph the damaged items, separate them from stock, then request a return or bill reduction from the supplier.	拍下损坏商品，与库存分开，然后向供应商申请退货或减免货款。
+Foto bon	Receipt photo	票据照片
+Gagal menyimpan.	Failed to save.	保存失败。
+Ganti Email	Change email	更改邮箱
+HPP & Harga	COGS & prices	成本与价格
+HPP & Riwayat Harga	COGS & price history	成本与价格历史
+HPP / Satuan	COGS / unit	成本／单位
+HPP Awal = modal per satuan untuk stok sebelum ada pembelian di aplikasi (angka saja). Setelah ada pembelian disetujui, HPP dihitung otomatis dari harga beli.	Opening COGS = cost per unit for stock before any purchases in the app (numbers only). Once a purchase is approved, COGS is calculated automatically from the purchase price.	期初成本 = 应用中尚无采购前库存的单位成本（仅填数字）。采购获批后，成本根据进价自动计算。
+HPP FIFO / satuan	FIFO COGS / unit	先进先出成本／单位
+HPP FIFO saat ini	Current FIFO COGS	当前先进先出成本
+HPP Rata-rata	Average COGS	平均成本
+HPP Rata-rata / satuan	Average COGS / unit	平均成本／单位
+HPP Rata-rata saat ini	Current average COGS	当前平均成本
+HPP awal per satuan	Opening COGS per unit	期初单位成本
+HPP awal tidak valid.	Invalid opening COGS.	期初成本无效。
+HPP muncul otomatis setelah Pemilik menyetujui invoice supplier. Isi harga di invoice yang berstatus Diajukan, lalu setujui.	COGS appears automatically after the owner approves the supplier invoice. Fill in prices on invoices with status Submitted, then approve.	所有者批准供应商发票后，成本会自动显示。请为“已提交”状态的发票填写价格，然后审批。
+HPP pembelian / satuan	Purchase COGS / unit	采购成本／单位
+HPP pembelian terakhir	Latest purchase COGS	最近一次采购成本
+Hanya Pemilik yang login dengan email.	Only the owner signs in with email.	只有所有者使用邮箱登录。
+Hapus kode	Delete code	删除编码
+Hapus kode supplier ini?	Delete this supplier code?	删除此供应商编码？
+Hapus lampiran	Remove attachment	删除附件
+Hapus varian	Delete variant	删除规格
+Harga / pcs	Price / pc	单价／件
+Harga Beli / Satuan	Purchase price / unit	进价／单位
+Harga beli	Purchase price	进价
+Harga beli / satuan	Purchase price / unit	进价／单位
+Harga beli terakhir	Latest purchase price	最近进价
+Harga beli/sat.	Purchase price/unit	进价／单位
+Harga belum diisi	Price not filled	未填价格
+Harga belum diisi.	Price not filled.	未填价格。
+Harga belum lengkap	Prices incomplete	价格未填完
+Harga dihitung per	Price calculated per	价格计算单位
+Harga lengkap. Menunggu persetujuan Pemilik.	Prices complete. Awaiting owner approval.	价格已填完，等待所有者审批。
+Harga per Satuan Bon	Price per receipt unit	每票据单位价格
+Harga per box	Price per box	每箱价格
+Harga per pcs	Price per pc	每件价格
+Harga per satuan	Price per unit	单价
+Harga tersimpan (belum lengkap).	Prices saved (incomplete).	价格已保存（未填完）。
+Harga tersimpan. Invoice siap disetujui.	Prices saved. Invoice ready for approval.	价格已保存，发票可提交审批。
+Harga, supplier & HPP	Prices, supplier & COGS	价格、供应商与成本
+Harga/box	Price/box	价格／箱
+Harga/pcs	Price/pc	价格／件
+Harga/sat.	Price/unit	价格／单位
+Hutang & pembayaran	Payables & payments	应付款与付款
+Hutang Supplier	Supplier payables	应付供应商款
+Hutang tercatat otomatis saat Pemilik menyetujui invoice supplier. Isi termin pembayaran di langkah Harga agar jatuh temponya benar.	Payables are recorded automatically when the owner approves a supplier invoice. Fill in the payment terms in the Price step so the due date is right.	所有者批准供应商发票时自动登记应付款。请在“价格”步骤填写付款期限，以确保到期日正确。
+INVOICE	INVOICE	发票
+INVOICE PEMBELIAN	PURCHASE INVOICE	采购发票
+Import Master Produk	Import product master	导入商品主数据
+Import Produk	Import products	导入商品
+Input Barang	Enter items	录入商品
+Input invoice	Enter invoice	录入发票
+Instal Invoice Manager	Install Invoice Manager	安装发票管理
+Invoice (HPP per SKU)	Invoice (COGS per SKU)	发票（各 SKU 成本）
+Invoice (SKU diterima)	Invoice (SKUs received)	发票（已收 SKU）
+Invoice (alokasi HPP per SKU)	Invoice (COGS allocation per SKU)	发票（各 SKU 成本分摊）
+Invoice (harga item)	Invoice (item prices)	发票（商品价格）
+Invoice (harga per box)	Invoice (price per box)	发票（每箱价格）
+Invoice (item supplier)	Invoice (supplier items)	发票（供应商商品）
+Invoice (penerimaan)	Invoice (receipts)	发票（收货）
+Invoice Baru	New invoice	新建发票
+Invoice Manager	Invoice Manager	发票管理
+Invoice Pembelian	Purchase invoice	采购发票
+Invoice Supplier	Supplier invoice	供应商发票
+Invoice baru diajukan	New invoice submitted	新发票已提交
+Invoice berikutnya:	Next invoice:	下一张发票：
+Invoice diajukan	Invoice submitted	发票已提交
+Invoice diajukan ke Pemilik.	Invoice submitted to the owner.	发票已提交给所有者。
+Invoice dibatalkan.	Invoice cancelled.	发票已取消。
+Invoice dikembalikan ke Admin.	Invoice returned to admin.	发票已退回管理员。
+Invoice menunggu harga & persetujuan	Invoices awaiting prices & approval	待填价格与审批的发票
+Invoice pembelian	Purchase invoice	采购发票
+Invoice sudah disetujui dan terkunci. Koreksi hanya lewat pembatalan.	The invoice is approved and locked. Corrections only via cancellation.	发票已批准并锁定，只能通过取消进行更正。
+Invoice supplier	Supplier invoice	供应商发票
+Invoice supplier, HPP, dan hutang dalam satu tempat	Supplier invoices, COGS and payables in one place	供应商发票、成本与应付款集中管理
+Invoice tidak valid.	Invalid invoice.	发票无效。
+Isi No. & tanggal invoice supplier.	Fill in the supplier invoice no. & date.	请填写供应商发票号与日期。
+Isi cepat: "15-19" atau "S, M, L"	Quick fill: "15-19" or "S, M, L"	快速填写：“15-19” 或 “S, M, L”
+Isi kemasan	Pack contents	包装内数量
+Isi minimal satu varian.	Fill in at least one variant.	请至少填写一个规格。
+Isi nama kemasan dan jumlah isinya.	Fill in the packaging name and its quantity.	请填写包装名称及内含数量。
+Isi per Satuan	Qty per unit	每单位数量
+Isi per box	Qty per box	每箱数量
+Isi per satuan	Qty per unit	每单位数量
+Isi tanggal terima.	Fill in the received date.	请填写收货日期。
+Isi ukuran, contoh: "20" atau "20-22".	Enter the size, e.g. "20" or "20-22".	请填写尺寸，例如 “20” 或 “20-22”。
+Jangan simpan	Don't save	不保存
+Jatuh Tempo	Due date	到期日
+Jatuh tempo 7 hari ke depan	Due in the next 7 days	未来 7 天到期
+Jatuh tempo minggu ini	Due this week	本周到期
+Jatuh tempo ≤ 7 hari	Due in ≤ 7 days	≤ 7 天到期
+Jenis akun	Account type	账号类型
+Jumlah bayar wajib diisi.	Payment amount is required.	付款金额必填。
+Jumlah box	Number of boxes	箱数
+Jumlah invoice	Number of invoices	发票数量
+Kelola master produk	Manage product master	管理商品主数据
+Kelompok usaha	Business group	业务组
+Kelompok usaha (CV/PT)	Business group (CV/PT)	业务组（CV/PT）
+Kemasan	Packaging	包装
+Kemasan ditambahkan.	Packaging added.	包装已添加。
+Kemasan itu sudah ada.	That packaging already exists.	该包装已存在。
+Kemasan produk	Product packaging	商品包装
+Kembalikan ke Admin	Return to admin	退回管理员
+Kembalikan seluruh invoice ke Admin?	Return the whole invoice to the admin?	将整张发票退回管理员？
+Kerugian rusak/kurang	Damaged/short losses	损坏／短少损失
+Ketik 6 angka yang muncul di aplikasi ke kolom di bawah.	Type the 6 digits shown in the app into the field below.	请将应用中显示的 6 位数字输入下方。
+Ketik SKU atau nama produk	Type an SKU or product name	输入 SKU 或商品名称
+Ketik SKU, nama produk, atau kode supplier	Type an SKU, product name or supplier code	输入 SKU、商品名称或供应商编码
+Khusus Pemilik.	Owner only.	仅限所有者。
+Klik Simpan untuk menerapkan perubahan daftar penerimaan.	Click Save to apply the receipt list changes.	点击“保存”以应用收货单列表的更改。
+Kode 2FA salah atau sudah kedaluwarsa.	The 2FA code is wrong or expired.	两步验证码错误或已过期。
+Kode 6 angka	6-digit code	6 位验证码
+Kode Barang Supplier	Supplier item code	供应商商品编码
+Kode Box	Box code	箱号
+Kode Perusahaan (unik, tidak bisa diubah)	Company code (unique, can't be changed)	公司代码（唯一，不可修改）
+Kode QR 2FA	2FA QR code	两步验证二维码
+Kode barang (bon)	Item code (receipt)	商品编码（票据）
+Kode barang di supplier	Item code at supplier	供应商处的商品编码
+Kode barang di supplier ini	Item code at this supplier	此供应商的商品编码
+Kode barang supplier	Supplier item code	供应商商品编码
+Kode barang supplier tidak valid.	Invalid supplier item code.	供应商商品编码无效。
+Kode barang supplier wajib diisi.	Supplier item code is required.	供应商商品编码必填。
+Kode baru sudah dikirim. Cek inbox dan folder spam.	A new code has been sent. Check your inbox and spam folder.	新验证码已发送，请查看收件箱和垃圾邮件文件夹。
+Kode baru untuk SKU ini dari supplier ini.	New code for this SKU from this supplier.	此供应商为该 SKU 提供的新编码。
+Kode box	Box code	箱号
+Kode di supplier	Code at supplier	供应商编码
+Kode ini sudah tercatat untuk SKU tersebut.	This code is already recorded for that SKU.	此编码已登记在该 SKU 下。
+Kode produk	Product code	商品编码
+Kode produk hanya boleh huruf, angka, dan tanda - ( ) _ . /	Product codes may only contain letters, numbers and - ( ) _ . /	商品编码只能包含字母、数字及 - ( ) _ . /
+Kode produk wajib diisi.	Product code is required.	商品编码必填。
+Kode salah atau sudah kedaluwarsa.	The code is wrong or expired.	验证码错误或已过期。
+Kode salah atau sudah kedaluwarsa. Kirim ulang kode.	The code is wrong or expired. Resend the code.	验证码错误或已过期，请重新发送。
+Kode supplier	Supplier code	供应商编码
+Kode supplier:	Supplier code:	供应商编码：
+Kode supplier: ganti SUPPLIER A/B/C dengan nama supplier asli. Tambah kolom 'Kode Supplier: NAMA' untuk supplier lain.	Supplier code: replace SUPPLIER A/B/C with real supplier names. Add a 'Kode Supplier: NAME' column for other suppliers.	供应商编码：将 SUPPLIER A/B/C 替换为真实供应商名称。其他供应商请添加 “Kode Supplier: 名称” 列。
+Kode verifikasi	Verification code	验证码
+Konfirmasi email baru	Confirm new email	确认新邮箱
+Konfirmasi ke supplier: kembalikan kelebihan barang atau minta tagihan disesuaikan.	Confirm with the supplier: return the excess items or ask for the bill to be adjusted.	与供应商确认：退回多出的商品或要求调整账单。
+Konfirmasi ke supplier: minta kirim susulan atau potong tagihan sebesar nilai yang kurang.	Confirm with the supplier: ask for a follow-up delivery or a bill reduction equal to the shortfall.	与供应商确认：要求补发，或按短少金额减免账单。
+Konfirmasi password tidak sama.	Password confirmation doesn't match.	确认密码不一致。
+Kosongkan untuk nomor otomatis.	Leave blank for automatic numbering.	留空则自动编号。
+Lampirkan bukti (opsional)	Attach evidence (optional)	附上凭证（可选）
+Langkah invoice	Invoice steps	发票步骤
+Lapisan biaya HPP	COGS cost layers	成本批次
+Laporan Selisih	Discrepancy report	差异报告
+Laporan Selisih Barang	Goods discrepancy report	商品差异报告
+Laporan selisih	Discrepancy report	差异报告
+Lebih dari satu? Pisahkan dengan koma	More than one? Separate with commas	多个？请用逗号分隔
+Lengkapi Data Perusahaan	Complete company details	完善公司资料
+Lengkapi harga & supplier, lalu Pemilik akan menyetujui.	Complete the prices & supplier, then the owner will approve.	请填完价格与供应商，然后由所有者审批。
+Lengkapi supplier dan kode barangnya.	Complete the supplier and its item codes.	请填写供应商及其商品编码。
+Lewat 1–30 hari	1–30 days overdue	逾期 1–30 天
+Lewat 31–60 hari	31–60 days overdue	逾期 31–60 天
+Lewat 61–90 hari	61–90 days overdue	逾期 61–90 天
+Lewat > 90 hari	> 90 days overdue	逾期 90 天以上
+Lihat password	Show password	显示密码
+Lihat semua invoice	View all invoices	查看全部发票
+Link konfirmasi tidak valid atau sudah kedaluwarsa. Silakan masuk atau daftar ulang.	The confirmation link is invalid or expired. Please sign in or register again.	确认链接无效或已过期，请登录或重新注册。
+Link tidak lengkap	Incomplete link	链接不完整
+Lupa password? Hubungi Pemilik (atur di Business Manager).	Forgot your password? Contact the owner (managed in Business Manager).	忘记密码？请联系所有者（在 Business Manager 中设置）。
+Masih ada Item Supplier tanpa harga.	Some supplier items still have no price.	仍有供应商商品未填价格。
+Masih ada baris tanpa harga.	Some rows still have no price.	仍有行未填价格。
+Masih ada yang perlu dilengkapi.	Some things still need completing.	仍有内容需要补充。
+Master Produk	Product master	商品主数据
+Master produk & kode supplier baru diperbarui saat invoice disetujui, jadi perubahan sebelum itu tidak mengacak master.	The product master & supplier codes are only updated when the invoice is approved, so changes before that don't disturb the master.	商品主数据与供应商编码仅在发票批准时更新，因此之前的修改不会打乱主数据。
+Masuk...	Signing in...	正在登录...
+Masukkan kode angka dari email.	Enter the numeric code from the email.	请输入邮件中的数字验证码。
+Melihat dan mengisi harga, supplier, nomor invoice supplier, dan riwayat HPP.	View and fill in prices, suppliers, supplier invoice numbers and COGS history.	查看并填写价格、供应商、供应商发票号及成本历史。
+Melihat hutang supplier dan mencatat pembayaran.	View supplier payables and record payments.	查看应付供应商款并登记付款。
+Melihat invoice yang sudah diajukan (tanpa harga).	View submitted invoices (without prices).	查看已提交的发票（不含价格）。
+Melihat laporan rusak, kurang, dan lebih.	View damaged, short and excess reports.	查看损坏、短少和多出报告。
+Membuat akun...	Creating account...	正在创建账号...
+Membuat invoice baru, mengisi barang diterima, dan mengajukan.	Create new invoices, fill in received items, and submit.	新建发票、填写收货商品并提交。
+Memuat daftar produk…	Loading products…	正在加载商品列表…
+Menambah, mengubah, import, dan menghapus produk.	Add, edit, import and delete products.	添加、修改、导入和删除商品。
+Menentukan penomoran invoice dan masuk ke pembukuan kelompok ini di Seller.	Sets the invoice numbering and goes into this group's books in Seller.	决定发票编号，并计入 Seller 中该业务组的账簿。
+Menunggu Admin memperbaiki dan mengajukan ulang.	Waiting for the admin to fix and resubmit.	等待管理员修改并重新提交。
+Menyetujui, mengembalikan, dan membatalkan invoice.	Approve, return and cancel invoices.	审批、退回和取消发票。
+Minimal 8 karakter. Staf tidak bisa menggantinya sendiri.	At least 8 characters. Staff can't change it themselves.	至少 8 个字符，员工无法自行修改。
+Muncul peringatan jika harga naik/turun melebihi batas ini dibanding pembelian terakhir.	An alert appears if the price rises/falls beyond this limit compared with the last purchase.	若价格与上次采购相比涨跌超过此限，将显示提醒。
+Nama & tanda tangan	Name & signature	姓名与签名
+Nama Barang (Bon)	Item name (receipt)	商品名称（票据）
+Nama Produk	Product name	商品名称
+Nama barang (bon)	Item name (receipt)	商品名称（票据）
+Nama lengkap	Full name	全名
+Nama lengkap Anda	Your full name	您的全名
+Nama lengkap minimal 2 huruf.	Full name must be at least 2 letters.	全名至少 2 个字。
+Nama minimal 2 huruf.	Name must be at least 2 letters.	名称至少 2 个字。
+Nama pengguna	Username	用户名
+Nama pengguna atau password salah.	Wrong username or password.	用户名或密码错误。
+Nama peran minimal 2 huruf.	Role name must be at least 2 letters.	角色名称至少 2 个字。
+Nama peran, mis. Admin Akunting	Role name, e.g. Accounting admin	角色名称，例如：会计管理员
+Nama perusahaan	Company name	公司名称
+Nama perusahaan / toko	Company / store name	公司／店铺名称
+Nama perusahaan minimal 2 huruf.	Company name must be at least 2 letters.	公司名称至少 2 个字。
+Nama produk	Product name	商品名称
+Nama supplier	Supplier name	供应商名称
+Nama supplier baru	New supplier name	新供应商名称
+Nama supplier sudah ada.	Supplier name already exists.	供应商名称已存在。
+Nama supplier wajib diisi.	Supplier name is required.	供应商名称必填。
+Nilai kerugian	Loss value	损失金额
+Nilai kerugian (Rp)	Loss value (Rp)	损失金额（Rp）
+Nilai lebih	Excess value	多出金额
+No. Invoice	Invoice no.	发票号
+No. Invoice Internal	Internal invoice no.	内部发票号
+No. Invoice Supplier	Supplier invoice no.	供应商发票号
+No. inv. supplier	Supplier inv. no.	供应商发票号
+No. invoice	Invoice no.	发票号
+No. invoice internal	Internal invoice no.	内部发票号
+No. invoice supplier	Supplier invoice no.	供应商发票号
+Nomor invoice	Invoice number	发票编号
+Nomor terakhir	Last number	最后编号
+Nonaktif: tidak bisa login, data tetap tersimpan.	Inactive: can't sign in, data stays saved.	停用：无法登录，数据仍保留。
+Nonaktifkan 2FA? Akun Anda menjadi kurang aman.	Turn off 2FA? Your account will be less secure.	关闭两步验证？您的账号安全性将降低。
+Oleh Pemilik	By owner	由所有者
+Ongkir	Shipping	运费
+Ongkir + PPN − diskon, plus beban barang rusak/kurang, per satuan diterima baik	Shipping + VAT − discount, plus the cost of damaged/short items, per unit received in good condition	运费 + 增值税 − 折扣，加上损坏／短少商品的成本，按完好收货单位计
+Ongkos kirim	Shipping cost	运费
+PDF gagal dibuat. Coba muat ulang halaman (Ctrl+F5).	Failed to create the PDF. Try reloading the page (Ctrl+F5).	PDF 生成失败，请尝试刷新页面（Ctrl+F5）。
+PEMBAYARAN	PAYMENT	付款
+Password baru	New password	新密码
+Password baru harus berbeda dari password lama.	The new password must differ from the old one.	新密码不能与旧密码相同。
+Password berhasil diganti.	Password changed.	密码已更改。
+Password staf diatur oleh Pemilik di Business Manager.	Staff passwords are set by the owner in Business Manager.	员工密码由所有者在 Business Manager 中设置。
+Password wajib diisi.	Password is required.	密码必填。
+Pembayaran dibatalkan.	Payment cancelled.	付款已取消。
+Pembayaran supplier	Supplier payments	供应商付款
+Pendaftaran usaha & akun sekarang lewat Business Manager (business-manager-tanscode.vercel.app).	Business & account registration now goes through Business Manager (business-manager-tanscode.vercel.app).	企业与账号注册现通过 Business Manager 办理（business-manager-tanscode.vercel.app）。
+Penerimaan dalam invoice ini	Receipts in this invoice	本发票中的收货单
+Pengaturan Perusahaan	Company settings	公司设置
+Pengaturan disimpan.	Settings saved.	设置已保存。
+Pengguna & Peran	Users & roles	用户与角色
+Penomoran invoice internal	Internal invoice numbering	内部发票编号
+Per invoice	Per invoice	按发票
+Per supplier	Per supplier	按供应商
+Peran Invoice	Invoice roles	发票角色
+Peran disimpan.	Role saved.	角色已保存。
+Peran tidak valid.	Invalid role.	角色无效。
+Perangkat 2FA tidak ditemukan.	2FA device not found.	未找到两步验证设备。
+Perlu diproses	Needs processing	待处理
+Persetujuan Pemilik	Owner approval	所有者审批
+Pilih SKU untuk kode supplier.	Choose an SKU for the supplier code.	请为供应商编码选择 SKU。
+Pilih SKU yang akan dihapus.	Choose the SKUs to delete.	请选择要删除的 SKU。
+Pilih SKU.	Choose an SKU.	请选择 SKU。
+Pilih file Excel atau CSV	Choose an Excel or CSV file	选择 Excel 或 CSV 文件
+Pilih peran.	Choose a role.	请选择角色。
+Pilih semua di halaman ini	Select all on this page	全选本页
+Pilih supplier di bagian harga dulu, supaya kode barang supplier bisa dicek ke master supplier tersebut.	Choose the supplier in the price section first, so supplier item codes can be checked against that supplier's master.	请先在价格部分选择供应商，以便核对该供应商主数据中的商品编码。
+Pilih supplier terlebih dahulu.	Choose a supplier first.	请先选择供应商。
+Pilih supplier…	Choose supplier…	选择供应商…
+Pilih titik A	Choose point A	选择 A 点
+Pilih titik B	Choose point B	选择 B 点
+Pilihan kode supplier disimpan.	Supplier code choices saved.	供应商编码选择已保存。
+Pindai kode QR	Scan the QR code	扫描二维码
+Prefix invoice	Invoice prefix	发票前缀
+Prefix nomor invoice internal	Internal invoice number prefix	内部发票编号前缀
+Produk (SKU)	Product (SKU)	商品（SKU）
+Produk baru	New product	新商品
+Qty & stok SKU baru ini dipindah ke SKU tujuan. SKU baru tidak dimasukkan ke master.	This new SKU's qty & stock move to the target SKU. The new SKU isn't added to the master.	此新 SKU 的数量与库存将转到目标 SKU，新 SKU 不会加入主数据。
+Qty diterima	Qty received	收货数量
+Qty diterima selalu dicatat dalam satuan dasar. Kemasan membantu membandingkan qty bon dengan barang diterima.	Qty received is always recorded in the base unit. Packaging helps compare receipt qty with goods received.	收货数量始终按基本单位记录。包装用于对比票据数量与实收商品。
+Rata per satuan	Equal per unit	按单位平均
+Rata-rata	Average	平均
+Rata-rata tertimbang bergerak	Moving weighted average	移动加权平均
+Rincian barang kurang	Short items details	短少商品明细
+Rincian barang lebih	Excess items details	多出商品明细
+Rincian barang rusak	Damaged items details	损坏商品明细
+Rincian invoice	Invoice details	发票明细
+Rincian nilai kerugian	Loss value details	损失金额明细
+Riwayat Harga & HPP	Price & COGS history	价格与成本历史
+Riwayat harga beli	Purchase price history	进价历史
+Riwayat perubahan pengaturan	Settings change history	设置变更记录
+SKU baru	New SKU	新 SKU
+SKU baru diperbarui.	New SKU updated.	新 SKU 已更新。
+SKU induk tidak ditemukan.	Parent SKU not found.	未找到父 SKU。
+SKU ini juga dipakai di invoice lain yang belum disetujui.	This SKU is also used on other unapproved invoices.	此 SKU 也用于其他未批准的发票。
+SKU tujuan (sudah ada di master)	Target SKU (already in master)	目标 SKU（已在主数据中）
+SKU varian atau SKU induk	Variant SKU or parent SKU	规格 SKU 或父 SKU
+SKU wajib diisi.	SKU is required.	SKU 必填。
+SKU yang sudah pernah dipakai di invoice tidak akan dihapus (cukup dinonaktifkan). Kode supplier & HPP awal SKU yang dihapus ikut terhapus.	SKUs already used on invoices won't be deleted (just deactivated). Supplier codes & opening COGS of deleted SKUs are deleted too.	已在发票中使用过的 SKU 不会被删除（仅停用）。被删除 SKU 的供应商编码与期初成本也会一并删除。
+SKU yang sudah pernah dipakai di invoice tidak bisa dihapus, cukup dinonaktifkan.	SKUs already used on invoices can't be deleted, only deactivated.	已在发票中使用过的 SKU 不能删除，只能停用。
+SUPPLIER	SUPPLIER	供应商
+Saat barang dari supplier datang, tekan “Invoice Baru” lalu salin data dari bon.	When goods arrive from a supplier, press "New invoice" and copy the data from the receipt.	供应商到货时，点击“新建发票”，然后照票据录入数据。
+Sama dengan nama pengguna di Business Manager.	Same as the username in Business Manager.	与 Business Manager 中的用户名相同。
+Sampai tanggal	To date	结束日期
+Satu SKU punya 2 kode di supplier yang sama? Tulis dipisah koma, mis. A12-S, A12S.	One SKU has 2 codes at the same supplier? Separate them with commas, e.g. A12-S, A12S.	同一 SKU 在同一供应商有 2 个编码？用逗号分隔，例如 A12-S, A12S。
+Satuan &amp; kemasan	Units &amp; packaging	单位与包装
+Satuan & kemasan	Units & packaging	单位与包装
+Satuan Bon	Receipt unit	票据单位
+Satuan bebas: pcs, pasang, lusin, kg, meter, roll, box, dll.	Any unit: pcs, pair, dozen, kg, metre, roll, box, etc.	单位不限：件、双、打、千克、米、卷、箱等。
+Satuan dasar	Base unit	基本单位
+Satuan dasar disimpan.	Base unit saved.	基本单位已保存。
+Selisih (Rata-rata − FIFO)	Difference (Average − FIFO)	差额（平均 − 先进先出）
+Semua (ringkas)	All (summary)	全部（摘要）
+Semua akses di atas, plus pengguna, peran, pengaturan, dan audit log.	All access above, plus users, roles, settings and the audit log.	以上全部权限，另加用户、角色、设置与审计日志。
+Semua harga per box wajib diisi.	All per-box prices are required.	所有每箱价格必填。
+Semua invoice sudah diproses. Invoice baru muncul di sini saat Admin menekan “Ajukan ke Pemilik”.	All invoices are processed. New invoices appear here when an admin presses "Submit to owner".	所有发票均已处理。管理员点击“提交给所有者”后，新发票会显示在这里。
+Semua orang	Everyone	所有人
+Semua status	All statuses	全部状态
+Semua supplier	All suppliers	全部供应商
+Sesi tidak ditemukan. Silakan masuk.	Session not found. Please sign in.	未找到会话，请登录。
+Setujui invoice	Approve invoice	审批发票
+Siap disetujui	Ready for approval	可审批
+Simpan keduanya	Save both	两者都保存
+Simpan kode	Save code	保存编码
+Simpan password	Save password	保存密码
+Simpan produk	Save product	保存商品
+Sisa Hari	Days left	剩余天数
+Sisa hutang	Remaining payable	剩余应付款
+Sisa stok	Remaining stock	剩余库存
+Staf login dengan nama pengguna & password Business Manager. Nama usaha diubah di Business Manager.	Staff sign in with their Business Manager username & password. The business name is changed in Business Manager.	员工使用 Business Manager 的用户名和密码登录。企业名称在 Business Manager 中修改。
+Status SKU induk	Parent SKU status	父 SKU 状态
+Status: Aktif / Nonaktif. Kolom kosong = tidak diubah.	Status: Active / Inactive. Empty column = unchanged.	状态：启用／停用。空白列 = 不修改。
+Stok (dari pembelian)	Stock (from purchases)	库存（来自采购）
+Stok dari pembelian	Stock from purchases	来自采购的库存
+Stok per harga (FIFO)	Stock by price (FIFO)	按价格的库存（先进先出）
+Subtotal (setelah diskon baris)	Subtotal (after line discounts)	小计（扣除行折扣后）
+Subtotal barang	Items subtotal	商品小计
+Sudah dibaca	Read	已读
+Sudah dibayar	Paid	已付
+Supplier & kode	Supplier & codes	供应商与编码
+Supplier belum dipilih	No supplier chosen	未选择供应商
+Supplier belum dipilih.	No supplier chosen.	未选择供应商。
+Supplier terakhir	Latest supplier	最近供应商
+TANDA TERIMA BARANG	GOODS RECEIPT	收货单
+Tambah Produk	Add product	添加商品
+Tambah barang	Add item	添加商品
+Tambah supplier	Add supplier	添加供应商
+Tambah varian	Add variant	添加规格
+Tambahkan ke Layar Utama	Add to Home Screen	添加到主屏幕
+Tambahkan ke layar utama	Add to home screen	添加到主屏幕
+Tampil di kop PDF.	Shown in the PDF letterhead.	显示在 PDF 抬头。
+Tanggal Bon	Receipt date	票据日期
+Tanggal Terima	Received date	收货日期
+Tanggal bayar	Payment date	付款日期
+Tanggal bayar wajib diisi (DD/MM/YYYY).	Payment date is required (DD/MM/YYYY).	付款日期必填（DD/MM/YYYY）。
+Tanggal berlaku wajib diisi (DD/MM/YYYY).	Effective date is required (DD/MM/YYYY).	生效日期必填（DD/MM/YYYY）。
+Tanggal bon	Receipt date	票据日期
+Tanggal bon wajib diisi (DD/MM/YYYY).	Receipt date is required (DD/MM/YYYY).	票据日期必填（DD/MM/YYYY）。
+Tanggal bon wajib diisi.	Receipt date is required.	票据日期必填。
+Tanggal invoice	Invoice date	发票日期
+Tanggal terima	Received date	收货日期
+Tanggal terima wajib diisi (DD/MM/YYYY).	Received date is required (DD/MM/YYYY).	收货日期必填（DD/MM/YYYY）。
+Tanggal terima wajib diisi.	Received date is required.	收货日期必填。
+Tanggal tidak boleh di masa depan.	The date can't be in the future.	日期不能晚于今天。
+Tanggal tidak valid.	Invalid date.	日期无效。
+Tanpa email. Login staf: Kode Perusahaan + username + password.	No email. Staff sign in: company code + username + password.	无需邮箱。员工登录：公司代码 + 用户名 + 密码。
+Tanpa kode supplier	No supplier code	无供应商编码
+Tarif PPN harus 0–100%.	VAT rate must be 0–100%.	增值税率必须在 0–100% 之间。
+Tercatat otomatis dan tidak bisa diubah/dihapus.	Recorded automatically and can't be edited/deleted.	自动记录，无法修改／删除。
+Terima dari	Received from	收货自
+Terima sampai	Received until	收货截至
+Terjadi kesalahan. Coba lagi.	Something went wrong. Try again.	出错了，请重试。
+Terlalu banyak percobaan. Tunggu sebentar lalu coba lagi.	Too many attempts. Wait a moment, then try again.	尝试次数过多，请稍后再试。
+Terlalu banyak permintaan email. Coba lagi beberapa menit lagi.	Too many email requests. Try again in a few minutes.	邮件请求过多，请几分钟后再试。
+Termin (hari)	Terms (days)	账期（天）
+Termin pembayaran (hari)	Payment terms (days)	付款账期（天）
+Termin pembayaran 0–365 hari.	Payment terms 0–365 days.	付款账期 0–365 天。
+Termin · jatuh tempo	Terms · due date	账期 · 到期日
+Tersimpan.	Saved.	已保存。
+Tgl. Invoice Supplier	Supplier invoice date	供应商发票日期
+Tgl. invoice	Invoice date	发票日期
+Tgl. invoice internal	Internal invoice date	内部发票日期
+Tgl. invoice supplier	Supplier invoice date	供应商发票日期
+Tgl. terakhir	Latest date	最近日期
+Tgl. terima	Received date	收货日期
+Tiap kelompok usaha (CV/PT) punya awalan dan urutan nomor sendiri. Kelompok diatur di Seller Fintech (tombol toko → Atur kelompok).	Each business group (CV/PT) has its own prefix and number sequence. Groups are set in Seller Fintech (store button → Manage groups).	每个业务组（CV/PT）都有自己的前缀和编号序列。业务组在 Seller Fintech 中设置（店铺按钮 → 管理业务组）。
+Tidak ada data	No data	无数据
+Tidak ada draft	No drafts	没有草稿
+Tidak ada draft.	No drafts.	没有草稿。
+Tidak ada draft. Tekan “Invoice Baru” saat barang dari supplier datang.	No drafts. Press "New invoice" when goods arrive from a supplier.	没有草稿。供应商到货时请点击“新建发票”。
+Tidak ada invoice pada filter ini	No invoices for this filter	此筛选条件下没有发票
+Tidak ada invoice yang cocok	No matching invoices	没有匹配的发票
+Tidak ada invoice yang dibatalkan.	No cancelled invoices.	没有已取消的发票。
+Tidak ada invoice yang sedang diperbaiki Admin.	No invoices being fixed by admins.	没有正在由管理员修改的发票。
+Tidak ada invoice.	No invoices.	没有发票。
+Tidak ada izin untuk mengubah data perusahaan.	No permission to change company data.	无权修改公司资料。
+Tidak ada pembelian pada filter ini	No purchases for this filter	此筛选条件下没有采购
+Tidak ada yang cocok	No matches	没有匹配项
+Tidak ada. Notifikasi muncul otomatis saat Admin menekan “Ajukan ke Pemilik”.	None. Notifications appear automatically when an admin presses "Submit to owner".	暂无。管理员点击“提交给所有者”时会自动通知。
+Tidak berubah	Unchanged	未变化
+Total diterima	Total received	收货合计
+Total hutang	Total payables	应付合计
+Total hutang supplier	Total supplier payables	应付供应商合计
+Total invoice	Invoice total	发票合计
+Total invoice harus lebih dari 0.	The invoice total must be more than 0.	发票合计必须大于 0。
+Total qty	Total qty	数量合计
+Tunggu sebentar sebelum mengirim ulang.	Wait a moment before resending.	请稍候再重新发送。
+Tutup menu	Close menu	关闭菜单
+Ubah filter supplier, umur, atau status.	Change the supplier, age or status filter.	请更改供应商、账龄或状态筛选。
+Ubah kata kunci atau filter.	Change the keyword or filter.	请更改关键词或筛选条件。
+Ubah periode atau supplier untuk melihat riwayat harga.	Change the period or supplier to see price history.	更改期间或供应商以查看价格历史。
+Umur hutang	Payable age	应付账龄
+Usaha baru dibuat lewat Business Manager (business-manager-tanscode.vercel.app).	New businesses are created through Business Manager (business-manager-tanscode.vercel.app).	新企业通过 Business Manager 创建（business-manager-tanscode.vercel.app）。
+Username (untuk login)	Username (for sign-in)	用户名（用于登录）
+Username 3–30 karakter: huruf kecil, angka, titik, strip, atau garis bawah (tanpa spasi).	Username 3–30 characters: lowercase letters, numbers, dots, dashes or underscores (no spaces).	用户名 3–30 个字符：小写字母、数字、点、短横线或下划线（不含空格）。
+Username wajib diisi.	Username is required.	用户名必填。
+Verifikasi 2 Langkah	2-step verification	两步验证
+Verifikasi 2 Langkah (2FA)	2-step verification (2FA)	两步验证（2FA）
+Verifikasi Email	Verify email	验证邮箱
+Wajib ganti password	Must change password	必须修改密码
+Wajib orang berbeda untuk mengajukan &amp; menyetujui invoice	Different people must submit &amp; approve invoices	提交与审批发票必须由不同人员
+Wajib orang berbeda untuk mengajukan & menyetujui invoice	Different people must submit & approve invoices	提交与审批发票必须由不同人员
+Ya, setujui	Yes, approve	是，批准
+Yang punya akses Invoice	Who has Invoice access	拥有发票权限的人员
+dari invoice disetujui	from approved invoices	来自已批准的发票
+dengan akses penuh.	with full access.	拥有完全权限。
+harga barang	item price	商品价格
+harga invoice	invoice price	发票价格
+invoice dan	invoices and	发票和
+jatuh tempo hari ini	due today	今天到期
+klik ikon pasang di ujung kanan kolom alamat, atau menu ⋮ →	click the install icon at the right end of the address bar, or menu ⋮ →	点击地址栏右侧的安装图标，或菜单 ⋮ →
+kode produk	product code	商品编码
+kode supplier	supplier code	供应商编码
+menunggu harga invoice diisi	waiting for invoice prices	等待填写发票价格
+mis. budi.gudang	e.g. budi.gudang	例如 budi.gudang
+mis. qty A-17 di bon 36, tercatat 26	e.g. qty A-17 on receipt is 36, recorded 26	例如：A-17 票据数量 36，登记为 26
+nomor invoice	invoice number	发票编号
+non aktif	inactive	未启用
+otomatis dari SKU	automatic from SKU	根据 SKU 自动生成
+pengaturan perusahaan	company settings	公司设置
+produk terhapus	product deleted	商品已删除
+semua varian	all variants	全部规格
+tanpa jatuh tempo	no due date	无到期日
+total baris	total rows	总行数
+· Total	· Total	· 合计
+· nonaktif	· inactive	· 已停用
+— pilih —	— choose —	— 选择 —
+● Belum tersimpan	● Not saved	● 未保存
+● belum disimpan	● not saved	● 未保存
+Ajukan ke Pemilik	Submit to owner	提交给所有者
+Diajukan	Submitted	已提交
+Draft	Draft	草稿
+Diperbaiki	Being fixed	修改中
+Kurang	Short	短少
+Lebih	Excess	多出
+Rusak	Damaged	损坏
+Selisih	Discrepancy	差异
+Lunas	Paid off	已结清
+Belum lunas	Unpaid	未结清
+Sebagian	Partial	部分
+Jatuh tempo	Due	到期
+Termin	Terms	账期
+Satuan	Unit	单位
+Supplier	Supplier	供应商
+Hutang	Payables	应付款
+HPP	COGS	成本
+Penerimaan	Receipts	收货
+Laporan	Reports	报表
+Produk	Products	商品
+Pengguna	Users	用户
+Peran	Roles	角色
+Pengaturan	Settings	设置
+Persetujuan	Approval	审批
+Pembayaran	Payments	付款
+Audit log	Audit log	审计日志
+Dashboard	Dashboard	仪表盘

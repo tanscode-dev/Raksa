@@ -1,0 +1,437 @@
+nama@email.com	name@email.com	name@email.com
+nama@perusahaan.com / username	name@company.com / username	name@company.com／用户名
+Robot 2: kirim stok ke BigSeller	Robot 2: send stock to BigSeller	机器人 2：将库存发送到 BigSeller
+Robot akan:	The robot will:	机器人将：
+Robot diminta jalan	Robot requested to run	已请求运行机器人
+Robot diminta membaca stok (tidak mengubah BigSeller)	Robot asked to read stock (doesn't change BigSeller)	已请求机器人读取库存（不修改 BigSeller）
+Robot diminta mengirim ke BigSeller	Robot asked to send to BigSeller	已请求机器人发送到 BigSeller
+Robot diminta mengirim/cek ulang	Robot asked to resend/recheck	已请求机器人重新发送／复核
+Robot diminta mengunci stok	Robot asked to lock stock	已请求机器人锁定库存
+Robot mengirim…	Robot is sending…	机器人正在发送…
+Robot sedang mengekspor dari BigSeller.	Robot is exporting from BigSeller.	机器人正在从 BigSeller 导出。
+RUSAK	DAMAGED	损坏
+Rusak	Damaged	损坏
+Rusak + SKU berbeda melebihi jumlah yang dihitung.	Damaged + different SKU exceeds the counted quantity.	损坏 + 不同 SKU 超过清点数量。
+Rusak semua	All damaged	全部损坏
+Rutinitas setiap bulan	Monthly routine	每月例行工作
+Saat cek rak / ambil barang	When checking the shelf / picking	检查货架／取货时
+Saat dibayar: Dr 2-143 / Cr 1-110 Bank.	When paid: Dr 2-143 / Cr 1-110 Bank.	付款时：借 2-143／贷 1-110 银行。
+Sakit dengan surat dokter (tidak dipotong)	Sick with doctor's note (not deducted)	有医生证明的病假（不扣薪）
+Salah jenis: seharusnya Kekurangan Stok	Wrong type: should be Out of stock	类型错误：应为缺货
+Salah kirim	Wrong item sent	错发
+Salah kirim (denda packer & stok berubah)	Wrong item sent (packer fined & stock changed)	错发（打包员罚款，库存变动）
+Salah kirim barang	Wrong item sent	错发商品
+Salah kirim: SKU dipesan kembali	Wrong item: ordered SKU back in stock	错发：订购的 SKU 退回库存
+Salah kirim: SKU terkirim	Wrong item: SKU that was sent	错发：已发出的 SKU
+SALDO	BALANCE	余额
+Saldo	Balance	余额
+Saldo Akhir	Closing balance	期末余额
+saldo akhir	closing balance	期末余额
+Saldo akhir kas & bank	Closing cash & bank balance	期末现金与银行余额
+Saldo akhir menurut marketplace	Closing balance per marketplace	平台期末余额
+Saldo akun Piutang Marketplace di pembukuan	Marketplace receivable balance in the books	账面平台应收款余额
+Saldo Awal	Opening balance	期初余额
+Saldo awal	Opening balance	期初余额
+Saldo awal belum seimbang.	Opening balances don't balance.	期初余额不平衡。
+Saldo Awal Debit	Opening debit balance	期初借方余额
+Saldo Awal Kredit	Opening credit balance	期初贷方余额
+Saldo awal menurut marketplace	Opening balance per marketplace	平台期初余额
+saldo berjalan	running balance	滚动余额
+Saldo Marketplace	Marketplace balance	平台余额
+Saldo Marketplace Belum Ditarik	Marketplace balance not withdrawn	平台未提现余额
+Saldo Menurun	Declining balance	余额递减法
+Saldo Penjual	Seller balance	卖家余额
+Saldo rekening bank usaha.	Business bank account balance.	企业银行账户余额。
+Saldo Shopee	Shopee balance	Shopee 余额
+Salin otomatis diblokir. Blok teks di bawah lalu Ctrl+C.	Auto-copy was blocked. Select the text below, then Ctrl+C.	自动复制被阻止，请选中下方文字后按 Ctrl+C。
+Salin peran	Copy role	复制角色
+Salin seluruh isi di bawah ke berkas bernama	Copy everything below into a file named	将下方全部内容复制到名为以下的文件中
+Salinan data pribadi Anda dalam format JSON.	A copy of your personal data in JSON format.	以 JSON 格式提供的个人数据副本。
+Sama dengan SKU gudang di BigSeller	Same as the warehouse SKU in BigSeller	与 BigSeller 中的仓库 SKU 相同
+Samakan produk antar toko	Match products across stores	统一各店铺的商品
+samakan SKU antar toko	match SKUs across stores	统一各店铺的 SKU
+Sampai bulan	To month	截止月份
+Sampai dengan (Rp)	Up to (Rp)	至（Rp）
+Sampai jam ke-	Up to hour	至第几小时
+Sampai tanggal	To date	截止日期
+Sampaikan langsung ke orangnya, dan minta segera diganti.	Give it to the person directly and ask them to change it right away.	请直接告知本人，并要求其立即修改。
+Sandi baru	New password	新密码
+Sandi belum diatur	Password not set	尚未设置密码
+Sandi disimpan. Beri tahu orangnya username & sandi ini.	Password saved. Give the person this username & password.	密码已保存，请将此用户名和密码告知本人。
+Sandi minimal 8 karakter	Password must be at least 8 characters	密码至少 8 个字符
+Saring tanggal	Filter dates	筛选日期
+Satu akun untuk seluruh usaha Anda.	One account for your whole business.	一个账号管理您的全部业务。
+satu hari setelah tanggal statement	one day after the statement date	对账单日期后一天
+Satu per satu atau impor sekaligus dari Excel.	One by one or import all at once from Excel.	逐个添加或从 Excel 一次性导入。
+Satu stok fantom bisa menimbulkan beberapa pesanan sekaligus	One phantom stock can cause several orders at once	一个虚假库存可能同时产生多张订单
+Scan label ini dulu	Scan this label first	请先扫描此标签
+Scan ulang label dulu:	Rescan the label first:	请先重新扫描标签：
+Scan ulang label pack (HC-…)	Rescan the pack label (HC-…)	重新扫描包装标签（HC-…）
+Sebagian berhasil	Partly successful	部分成功
+Sebagian rusak	Partly damaged	部分损坏
+Sebagian toko gagal diambil.	Some stores couldn't be fetched.	部分店铺获取失败。
+sebelum mulai menghitung (supaya tidak ikut terhitung).	before you start counting (so they aren't counted).	开始清点前（以免被计入）。
+sebelum pajak	before tax	税前
+Sedang	In progress	进行中
+Sedang diambil	Being picked	正在取货
+Sedang dikerjakan admin	Being handled by admin	管理员处理中
+Sedang dikirim robot	Being sent by robot	机器人发送中
+Sedang disanggah	Under dispute	申诉中
+Sedang:	Now:	正在：
+sedini mungkin di	as early as possible in	尽早放在
+Sekitar 5 menit. Semua bisa diubah nanti di menu Pengaturan.	About 5 minutes. Everything can be changed later in Settings.	约 5 分钟，之后都可在“设置”中修改。
+Selalu hari ini, tidak bisa diubah.	Always today, can't be changed.	始终为今天，不可修改。
+Selamat datang di Raksa 1.0	Welcome to Raksa 1.0	欢迎使用 Raksa 1.0
+Selesai hitung → Review	Finish counting → Review	完成清点 → 审核
+Selesai sesuai	Completed as expected	已按预期完成
+Selesai, jumlah sesuai	Done, quantity matches	完成，数量一致
+Selesai: stok terkirim ke BigSeller dan batch ditandai	Done: stock sent to BigSeller and batch marked	完成：库存已发送到 BigSeller，批次已标记
+SELISIH	DIFFERENCE	差异
+Selisih (harus nol)	Difference (must be zero)	差异（必须为零）
+Selisih Harga Beli Antar Badan Usaha	Inter-entity purchase price difference	主体间采购价差
+Selisih Harga Perolehan	Purchase price variance	采购价差
+Selisih Harga Perolehan & Ongkos Masuk	Purchase price variance & inbound costs	采购价差与进货运费
+Selisih harga perolehan & ongkos masuk	Purchase price variance & inbound costs	采购价差与进货运费
+Selisih hitung	Count difference	清点差异
+Selisih hitung (pcs)	Count difference (pcs)	清点差异（件）
+Selisih hitung pack	Pack count difference	包装清点差异
+Selisih per SKU	Difference per SKU	每个 SKU 的差异
+selisih ≥ batas	difference ≥ limit	差异 ≥ 上限
+Seller Fintech · Input & impor data	Seller Fintech · Enter & import data	Seller Fintech · 录入与导入数据
+Seller Fintech · Lihat laporan keuangan	Seller Fintech · View financial reports	Seller Fintech · 查看财务报表
+Seller Fintech · Pengaturan pembukuan	Seller Fintech · Bookkeeping settings	Seller Fintech · 记账设置
+Seller Fintech: input data	Seller Fintech: data entry	Seller Fintech：数据录入
+Seller lengkap, hutang Invoice, laporan payroll	Full Seller, Invoice payables, payroll reports	完整 Seller、发票应付款、工资报表
+Seluruh data	All data	全部数据
+Seluruh utang usaha kepada pihak lain.	All business debts to other parties.	对外的全部经营债务。
+Semua beres	All done	全部完成
+Semua denda	All fines	全部罚款
+Semua departemen	All departments	全部部门
+Semua detail: rincian komponen, pengaturan lanjutan.	All details: component breakdown, advanced settings.	全部细节：组成项明细、高级设置。
+Semua foto termuat	All photos loaded	全部照片已加载
+Semua jual-beli antar badan usaha bulan	All inter-entity sales & purchases for the month	当月全部主体间买卖
+Semua karyawan	All employees	全部员工
+Semua kasbon	All cash advances	全部预支
+Semua kasus sudah diputuskan.	All cases have been decided.	所有案件均已决定。
+semua kategori	all categories	全部分类
+Semua konfirmasi manual	All manual confirmations	全部手动确认
+Semua Pesanan	All orders	全部订单
+Semua produk	All products	全部商品
+Semua SKU sudah dihitung 🎉	All SKUs counted 🎉	所有 SKU 已清点 🎉
+Semua status	All statuses	全部状态
+Semua sudah beres	Everything is done	全部处理完毕
+Semua tanggal	All dates	全部日期
+Semua tarif	All rates	全部费率
+semua total stok	total stock	全部库存合计
+Semuanya sudah disamakan.	Everything is matched.	全部已统一。
+seragam karyawan	employee uniforms	员工制服
+Sertakan THR bulan ini	Include holiday bonus this month	本月发放节日奖金
+Server tidak bisa dihubungi.	Can't reach the server.	无法连接服务器。
+Sesi Anda berakhir. Masuk kembali.	Your session has ended. Sign in again.	您的会话已结束，请重新登录。
+Sesi berakhir, silakan masuk lagi.	Session ended, please sign in again.	会话已结束，请重新登录。
+Sesi dibatalkan	Session cancelled	盘点已取消
+Sesi ditutup tanpa mengubah BigSeller.	Session closed without changing BigSeller.	盘点已关闭，未修改 BigSeller。
+Sesi ini dibatalkan.	This session was cancelled.	此次盘点已取消。
+Sesi login Business Manager habis. Muat ulang halaman.	Business Manager session expired. Reload the page.	Business Manager 登录已过期，请重新加载页面。
+Sesi sedang dibatalkan.	Session is being cancelled.	盘点正在取消。
+Sesi SO baru	New stock count	新建盘点
+Sesi tidak ditemukan.	Session not found.	未找到盘点。
+Setelah dikirim, hasil	Once submitted, the results	提交后，结果
+Setelah impor di BigSeller	After importing in BigSeller	在 BigSeller 导入后
+setelah pajak	after tax	税后
+setelah pesanannya rampung.	once the order is complete.	订单完成后。
+Setoran dari pemilik	Deposit from owner	业主存入
+Setoran modal pemilik	Owner's capital contribution	业主注资
+Setoran pajak	Tax payment	缴税
+Setoran tunai dari kas	Cash deposit from cash on hand	从库存现金存入
+Setujui & catat semua	Approve & record all	批准并全部登记
+Setujui & kunci	Approve & lock	批准并锁定
+Setujui dan atur cicilan.	Approve and set instalments.	批准并设置分期。
+Setujui invoice	Approve invoice	批准发票
+Setujui kasus di halaman Approval untuk menambah pergerakan.	Approve cases on the Approval page to add movements.	在审批页批准案件以添加变动。
+Setujui kasus terpilih?	Approve selected cases?	批准所选案件？
+Setujui payroll	Approve payroll	批准工资单
+Setujui perubahan stok	Approve stock changes	批准库存变动
+Setujui · kembalikan · batalkan	Approve · return · cancel	批准 · 退回 · 取消
+Setujui/tolak kasus	Approve/reject cases	批准／驳回案件
+Sewa gudang kuartalan	Quarterly warehouse rent	季度仓库租金
+Shift default	Default shift	默认班次
+Siap impor	Ready to import	可导入
+Siapa bisa melihat apa.	Who can see what.	谁能查看什么。
+Silakan masuk Business Manager dulu.	Please sign in to Business Manager first.	请先登录 Business Manager。
+Siluet cincin di atas light pad yang menyala dari bawah.	Ring silhouettes on a light pad lit from below.	放在底部发光灯板上的戒指剪影。
+Simpan & lanjut	Save & continue	保存并继续
+Simpan & lanjut isi gaji	Save & continue to salary	保存并继续填写工资
+Simpan & setujui	Save & approve	保存并批准
+Simpan formulir	Save form	保存表单
+Simpan gaji	Save salary	保存工资
+Simpan grup usaha	Save business group	保存企业集团
+Simpan kelompok	Save group	保存分组
+Simpan keputusan	Save decision	保存决定
+Simpan keputusan denda	Save fine decisions	保存罚款决定
+Simpan komponen	Save component	保存组成项
+Simpan kontrak	Save contract	保存合同
+Simpan pasangan nama	Save name links	保存姓名关联
+Simpan pengaturan	Save settings	保存设置
+Simpan peran	Save role	保存角色
+Simpan perubahan	Save changes	保存修改
+Simpan resep	Save recipe	保存配方
+Simpan sandi	Save password	保存密码
+Simpan sebagai PDF	Save as PDF	保存为 PDF
+Simpan status	Save status	保存状态
+Simpan versi baru	Save new version	保存新版本
+Simpanan di Invoice tetap berhasil.	Saving in Invoice still succeeded.	在发票中的保存仍已成功。
+Simpanan di Seller tetap berhasil.	Saving in Seller still succeeded.	在 Seller 中的保存仍已成功。
+Sinkron dari Invoice gagal	Sync from Invoice failed	从发票同步失败
+Sinkron dari Raksa gagal	Sync from Raksa failed	从 Raksa 同步失败
+Sinkron dari Seller gagal	Sync from Seller failed	从 Seller 同步失败
+Sinkron ulang / impor	Resync / import	重新同步／导入
+Sisa	Remaining	剩余
+Sisa hari	Days left	剩余天数
+Sisa PPh Final Disetor	Final income tax remaining to pay	待缴最终所得税
+Sisa yang belum disetor	Remaining unpaid	剩余未缴
+Skema Gaji	Pay scheme	工资方案
+Skema gaji	Pay scheme	工资方案
+Skema Gaji (bulanan/bulanan-potong-absen/harian/borongan)	Pay scheme (monthly/monthly-less-absence/daily/piecework)	工资方案（月薪／月薪扣缺勤／日薪／计件）
+SKU & nama	SKU & name	SKU 与名称
+SKU / ID Produk	SKU / Product ID	SKU／商品编号
+SKU awal tidak ada di pesanan	Original SKU not in the order	原 SKU 不在订单中
+SKU baru langsung muncul juga di Raksa.	New SKUs also appear in Raksa immediately.	新 SKU 会同时出现在 Raksa 中。
+SKU baru masuk katalog.	New SKU added to the catalogue.	新 SKU 已加入目录。
+SKU baru ·	New SKU ·	新 SKU ·
+SKU berbeda tidak boleh sama dengan SKU pack	The different SKU can't be the same as the pack SKU	不同 SKU 不能与包装 SKU 相同
+SKU berubah stok	SKUs with stock changes	库存变动的 SKU
+SKU di pesanan ini (	SKUs in this order (	此订单中的 SKU（
+SKU diperbarui harga modalnya.	SKU cost prices updated.	SKU 成本价已更新。
+SKU Gudang Besar	Main warehouse SKU	大仓库 SKU
+SKU Gudang tidak terpakai	Unused warehouse SKUs	未使用的仓库 SKU
+SKU kembali	SKU returned	退回的 SKU
+SKU paling sering rusak (pcs)	Most often damaged SKUs (pcs)	最常损坏的 SKU（件）
+SKU pengganti (untuk semua)	Replacement SKU (for all)	替换 SKU（全部适用）
+SKU siap impor	SKUs ready to import	可导入的 SKU
+SKU yang benar-benar kembali	SKUs actually returned	实际退回的 SKU
+SKU yang berbeda	Different SKU	不同的 SKU
+SKU yang kosong	Out-of-stock SKU	缺货的 SKU
+SKU yang kosong berulang di hari yang sama	SKU out of stock repeatedly on the same day	同一天多次缺货的 SKU
+SKU yang raknya kosong	SKUs with empty shelves	货架为空的 SKU
+Slip belum dibuat. Kunci payroll atau buat ulang slip.	Payslip not created. Lock the payroll or regenerate payslips.	工资单尚未生成，请锁定工资或重新生成。
+Slip belum tersedia.	Payslip not available yet.	工资单暂不可用。
+SLIP GAJI	PAYSLIP	工资单
+Slip Gaji	Payslip	工资单
+Slip gaji	Payslip	工资单
+SLIP GAJI - DRAF	PAYSLIP - DRAFT	工资单 - 草稿
+Slip gaji dibuat otomatis setelah payroll	Payslips are created automatically after payroll is	工资单在工资单完成后自动生成：
+Slip gaji sudah jadi: klik tombol	Payslips are ready: click the button	工资单已生成：点击按钮
+Slip, PPh 21, BPJS & file bank memakai data badan usaha ini	Payslips, income tax, BPJS & bank files use this entity's data	工资单、个税、BPJS 与银行文件使用此主体的资料
+Staf: ketik nama pengguna beserta kode toko, mis.	Staff: type username with the store code, e.g.	员工：输入用户名及店铺代码，例如
+Status banding ke marketplace	Marketplace appeal status	向平台申诉的状态
+Status banding retur	Return appeal status	退货申诉状态
+Status berubah	Status changed	状态已变更
+status berubah.	status changed.	状态已变更。
+Status diperbarui	Status updated	状态已更新
+Status karyawan diubah.	Employee status changed.	员工状态已修改。
+Status kawin (PTKP)	Marital status (PTKP)	婚姻状况（PTKP）
+Status Kerja (Tetap/Tidak Tetap)	Employment status (permanent/non-permanent)	用工状态（长期／非长期）
+Status Marketplace	Marketplace status	平台状态
+Status payroll tidak sesuai untuk tindakan ini.	Payroll status doesn't allow this action.	当前工资单状态不允许此操作。
+Status Pembayaran	Payment status	付款状态
+Status penyelesaian komplain	Complaint resolution status	投诉处理状态
+status pesanan	order status	订单状态
+Status pesanan (data upload Raksa):	Order status (Raksa upload data):	订单状态（Raksa 上传数据）：
+Status pesanan di daftar Stock-In/Retur BigSeller	Order status in BigSeller Stock-In/Returns	BigSeller 入库／退货列表中的订单状态
+Status PKP	VAT registration status	增值税登记状态
+Status Sebelum Dibatakan	Status before cancellation	取消前状态
+Status Stock-In BigSeller belum dicatat	BigSeller Stock-In status not recorded	BigSeller 入库状态未登记
+Stock-In belum dicatat	Stock-In not recorded	入库未登记
+Stock-In di BigSeller	Stock-In in BigSeller	在 BigSeller 入库
+Stok	Stock	库存
+Stok Akhir	Closing stock	期末库存
+Stok Awal	Opening stock	期初库存
+stok awal	opening stock	期初库存
+Stok berkurang tanpa denda.	Stock reduced without a fine.	库存减少，无罚款。
+Stok BigSeller sudah sama dengan hasil hitung.	BigSeller stock now matches the count.	BigSeller 库存已与清点结果一致。
+Stok di atas 0	Stock above 0	库存大于 0
+Stok Gudang Besar untuk	Main warehouse stock for	大仓库库存：
+Stok impor	Imported stock	导入库存
+Stok kosong di BigSeller, diganti via menu Kekurangan Stok	Out of stock in BigSeller, replaced via the Out of stock menu	BigSeller 缺货，已通过缺货菜单替换
+Stok sistem ada, fisik kosong	System shows stock, shelf is empty	系统有库存，实物为空
+Stok sistem masih ada, fisik kosong	System still shows stock, shelf is empty	系统仍有库存，实物为空
+Stok sudah ikut hitungan rak,	Stock is already in the shelf count,	库存已计入货架清点，
+Stok terkirim.	Stock sent.	库存已发送。
+Stok untuk seleksi	Stock for selection	用于筛选的库存
+Stok yang tadi dinolkan akan	The stock that was zeroed will	刚才清零的库存将
+Struktur biaya per bulan	Monthly cost structure	每月费用结构
+Sub-akun & karyawan: masuk dengan username dari Pemilik.	Sub-accounts & employees: sign in with the username from the owner.	子账号与员工：使用所有者提供的用户名登录。
+Sub-akun & peran	Sub-accounts & roles	子账号与角色
+Sub-akun dihapus.	Sub-account deleted.	子账号已删除。
+Sub-akun dinyalakan di aplikasi	Sub-accounts enabled in apps	子账号已在应用中启用
+Sub-akun sudah menyala.	Sub-accounts are on.	子账号已启用。
+subtotal pengembalian dana setelah diskon penjual	refund subtotal after seller discount	卖家折扣后退款小计
+Subtotal Produk	Product subtotal	商品小计
+subtotal sebelum diskon	subtotal before discount	折前小计
+SUDAH	DONE	已完成
+Sudah	Done	已完成
+Sudah ada resep dengan SKU Kombinasi	A recipe with this bundle SKU already exists	已存在使用该组合 SKU 的配方
+sudah di sesi	already in session	已在盘点中
+Sudah diambilkan dari gudang, jumlah tidak bisa diubah lagi	Already picked from the warehouse, quantity can't be changed	已从仓库取货，数量无法再修改
+Sudah dibatalkan.	Already cancelled.	已取消。
+Sudah dibayar	Paid	已付款
+Sudah diberikan, belum dihitung picker	Handed over, not counted by picker yet	已交付，拣货员尚未清点
+Sudah dicatat terpisah	Already recorded separately	已单独登记
+Sudah diimpor	Imported	已导入
+Sudah diimpor dari rek koran sebelumnya	Already imported from a previous bank statement	已从之前的银行对账单导入
+sudah dijurnal otomatis	already journalised automatically	已自动生成凭证
+Sudah Dikirim	Shipped	已发货
+Sudah dipakai	Already used	已使用
+SUDAH DIPERIKSA & BENAR	CHECKED & CORRECT	已检查且正确
+sudah dipotong	already deducted	已扣除
+Sudah disetor sendiri lewat kode billing	Already paid yourself via billing code	已通过缴费代码自行缴纳
+Sudah ditambahkan di BigSeller	Already added in BigSeller	已在 BigSeller 中增加
+Sudah impor	Imported	已导入
+sudah jadi pengurang	already deducted	已作为扣减项
+Sudah masuk payroll — lunas saat payroll dikunci.	Already in payroll — settled when payroll is locked.	已计入工资 — 工资锁定时结清。
+Sudah Melakukan Penambahan Stok	Stock increase done	已完成库存增加
+Sudah Melakukan Pengurangan Stok	Stock decrease done	已完成库存减少
+sudah sama	already matched	已一致
+Sudah Stock-In	Stocked in	已入库
+Sudah tercatat	Recorded	已登记
+sudah tercatat	recorded	已登记
+Sudah tidak berjalan.	No longer running.	已不再运行。
+Sudah, semua paket diambil	Yes, all orders picked	是的，所有订单已拣货
+Sumber harga	Price source	价格来源
+Supplier	Supplier	供应商
+Susunan awal — bisa Anda ubah di blok	Initial layout — you can change it in the block	初始布局 — 可在区块中修改
+Tabel tidak dikenal	Unknown table	未知表格
+Tahun	Year	年份
+Tahun Pajak	Tax year	纳税年度
+Tahun:	Year:	年份：
+TAMBAH	ADD	添加
+Tambah / ubah di PayrollKu	Add / edit in PayrollKu	在 PayrollKu 中添加／修改
+Tambah baris	Add row	添加行
+Tambah bon	Add receipt	添加票据
+Tambah dari daftar	Add from list	从列表添加
+Tambah karyawan	Add employee	添加员工
+Tambah ke daftar	Add to list	加入列表
+Tambah ke Layar Utama	Add to Home Screen	添加到主屏幕
+Tambah libur perusahaan	Add company holiday	添加公司假日
+Tambah pengguna	Add user	添加用户
+Tambah/ubah karyawan, kontrak, dokumen, akun portal	Add/edit employees, contracts, documents, portal accounts	添加／修改员工、合同、文件、员工门户账号
+Tambahan laba periode ini	Additional profit this period	本期新增利润
+Tambahkan ke data yang sudah ada	Add to existing data	追加到现有数据
+Tambahkan ke katalog	Add to catalogue	加入目录
+Tambahkan semua tanpa memeriksa	Add all without checking	不检查直接全部添加
+Tampilkan harga	Show prices	显示价格
+Tampilkan semua	Show all	显示全部
+Tampilkan semua karyawan (termasuk bulanan/harian)	Show all employees (incl. monthly/daily)	显示全部员工（含月薪／日薪）
+tampilkan stok	show stock	显示库存
+Tampilkan stok di kartu	Show stock on cards	在卡片上显示库存
+tanda pilih	selection mark	选择标记
+Tandai semua sudah dicek	Mark all as checked	全部标记为已检查
+Tandai sudah diimpor ke BigSeller?	Mark as imported to BigSeller?	标记为已导入 BigSeller？
+Tandai sudah ditransfer	Mark as transferred	标记为已转账
+Tandai sudah diverifikasi	Mark as verified	标记为已核实
+Tangan kanan: mengimpor, mengisi, dan membaca semua laporan.	Right hand: imports, enters data and reads all reports.	得力助手：导入、录入并查看所有报表。
+Tanggal & jam	Date & time	日期与时间
+Tanggal 1 (bulan kalender)	1st of the month (calendar month)	每月 1 日（自然月）
+Tanggal akhir di kotak atas kalender	End date in the top box of the calendar	日历上方框中的结束日期
+Tanggal barang diterima	Date goods received	收货日期
+TANGGAL BAYAR	PAYMENT DATE	付款日期
+Tanggal bayar	Payment date	付款日期
+Tanggal bayar tidak valid.	Invalid payment date.	付款日期无效。
+Tanggal berakhir sebelum tanggal mulai	End date is before start date	结束日期早于开始日期
+Tanggal bon	Receipt date	票据日期
+Tanggal buka retur	Return opened date	退货开启日期
+tanggal dana dilepas	funds released date	资金释放日期
+Tanggal Dana Dilepaskan	Funds released date	资金释放日期
+tanggal dana dilepaskan	funds released date	资金释放日期
+Tanggal formulir	Form date	表单日期
+Tanggal gajian	Payday	发薪日
+Tanggal hari raya	Holiday date	节日日期
+Tanggal Kedaluwarsa	Expiry date	到期日期
+tanggal kosong / tak terbaca	date empty / unreadable	日期为空／无法读取
+Tanggal Lahir	Date of birth	出生日期
+Tanggal lahir	Date of birth	出生日期
+Tanggal Masuk	Start date	入职日期
+Tanggal masuk	Start date	入职日期
+Tanggal masuk wajib diisi	Start date is required	入职日期为必填项
+Tanggal mulai	Start date	开始日期
+Tanggal mulai di kotak atas kalender	Start date in the top box of the calendar	日历上方框中的开始日期
+Tanggal mulai tidak boleh setelah tanggal akhir	Start date can't be after the end date	开始日期不能晚于结束日期
+Tanggal mulai wajib	Start date required	开始日期为必填项
+tanggal pelepasan dana	funds release date	资金释放日期
+tanggal penyesuaian	adjustment date	调整日期
+tanggal penyesuaian dibuat	adjustment created date	调整创建日期
+Tanggal Perolehan	Acquisition date	取得日期
+tanggal pesanan dibuat	order created date	下单日期
+Tanggal Produksi	Production date	生产日期
+Tanggal selesai	End date	结束日期
+Tanggal selesai sebelum mulai	End date before start	结束日期早于开始日期
+Tanggal Setor	Payment date	缴纳日期
+Tanggal tidak valid	Invalid date	日期无效
+Tanggal tidak valid (dd/mm/yyyy)	Invalid date (dd/mm/yyyy)	日期无效（dd/mm/yyyy）
+Tanggal Transaksi	Transaction date	交易日期
+tanggal transaksi	transaction date	交易日期
+Tanggal transfer	Transfer date	转账日期
+Tanggal wajib	Date required	日期为必填项
+Tanpa denda	No fine	无罚款
+tanpa denda	no fine	无罚款
+Tanpa denda & tanpa pergerakan.	No fine & no movement.	无罚款，无变动。
+tanpa harga	without prices	不含价格
+Tanpa jabatan	No position	无职位
+Tanpa nama	Unnamed	未命名
+Tanpa pengajuan retur	No return request	无退货申请
+Tanpa pengguna tambahan	No additional users	无额外用户
+Tanpa rak	No shelf	无货架
+Tarif & Regulasi	Rates & regulations	费率与法规
+Tarif & regulasi	Rates & regulations	费率与法规
+Tarif (%)	Rate (%)	费率（%）
+Tarif (Rp)	Rate (Rp)	费率（Rp）
+Tarif belum diverifikasi	Rates not verified	费率尚未核实
+Tarif borongan	Piece rates	计件费率
+Tarif harus angka	Rate must be a number	费率必须为数字
+Tarif maksimal 50%	Max. rate 50%	费率最高 50%
+Tarif PPh Final	Final income tax rate	最终所得税税率
+Tarif PPh Final (%)	Final income tax rate (%)	最终所得税税率（%）
+Tarif PPN	VAT rate	增值税税率
+Tarif PPN (%)	VAT rate (%)	增值税税率（%）
+Tarif tidak boleh negatif	Rate can't be negative	费率不能为负
+Tarif tidak ditemukan	Rate not found	未找到费率
+Tarik file ke sini atau klik untuk memilih	Drag a file here or click to choose	将文件拖到这里或点击选择
+Tarik saldo ke	Withdraw balance to	提现到
+Tarik tunai ke kas	Withdraw cash to cash on hand	提取现金至库存现金
+Tautan Anda sah. Tentukan kata sandi baru untuk akun ini.	Your link is valid. Set a new password for this account.	链接有效，请为此账号设置新密码。
+Tautan otorisasi gagal dibuat.	Failed to create the authorisation link.	授权链接创建失败。
+Tekan lagi untuk hapus	Tap again to delete	再次点击以删除
+Teks di kartu produk	Text on product cards	商品卡片上的文字
+Tempel daftar SKU sekaligus (dari Excel)	Paste a list of SKUs at once (from Excel)	一次性粘贴 SKU 列表（来自 Excel）
+Template bank tidak ada	No bank template	无银行模板
+Template harga modal	Cost price template	成本价模板
+Template ini mengatur susunannya sendiri	This template sets its own layout	此模板自带布局
+Teralokasi	Allocated	已分配
+Teralokasi per SKU	Allocated per SKU	每个 SKU 已分配
+Terapkan harga modal baru	Apply new cost prices	应用新成本价
+tercatat sebagai Piutang Lain-lain	recorded as other receivables	记为其他应收款
+Tercatat: sudah dicek di BigSeller	Recorded: checked in BigSeller	已登记：已在 BigSeller 核查
+Terdeteksi otomatis dari isi filenya	Detected automatically from the file contents	根据文件内容自动识别
+Terima sanggahan, batalkan denda	Accept dispute, cancel fine	接受申诉，取消罚款
+Terjadi kesalahan. Coba lagi.	Something went wrong. Try again.	出现错误，请重试。
+Terlalu banyak percobaan. Tunggu sebentar lalu coba lagi.	Too many attempts. Wait a moment and try again.	尝试次数过多，请稍后再试。
+TERLARIS, BARU, DISKON	BESTSELLER, NEW, SALE	热销、新品、折扣
+Termasuk data historis hasil migrasi	Includes historical data from migration	含迁移的历史数据
+Tersambung ke BM	Connected to BM	已连接 BM
+Tersedia	Available	可用
+Tersimpan	Saved	已保存
+Tersimpan di BM ·	Saved in BM ·	已保存在 BM ·
+Tersimpan. Raksa ikut diperbarui.	Saved. Raksa updated too.	已保存，Raksa 已同步更新。
+Tersinkron dengan server	Synced with server	已与服务器同步
+Tetap per bulan	Fixed per month	每月固定
+TIDAK	NO	否
+Tidak ada	None	无
+tidak ada (uji coba)	none (trial)	无（试运行）
+Tidak ada baris bertipe Penarikan Dana di tabel mutasi.	No Withdrawal-type rows in the movements table.	变动表中没有提现类型的行。
+Tidak ada baris yang cocok dengan saringan.	No rows match the filter.	没有符合筛选条件的行。
+Tidak ada data	No data	无数据
+Tidak ada data pergerakan.	No movement data.	无变动数据。
+Tidak ada data. Pastikan payroll periode ini sudah dikunci.	No data. Make sure this period's payroll is locked.	无数据，请确认本期工资已锁定。
+Tidak ada denda aktif	No active fines	无生效罚款
+tidak ada di BigSeller	not in BigSeller	BigSeller 中不存在

@@ -1,0 +1,400 @@
+Gagal mengganti kata sandi	Failed to change password	修改密码失败
+Gagal mengganti mode.	Failed to change mode.	切换模式失败。
+Gagal menghubungkan toko.	Failed to connect store.	连接店铺失败。
+Gagal mengunduh. Pakai Salin JSON.	Download failed. Use Copy JSON.	下载失败，请使用“复制 JSON”。
+Gagal mengunggah foto:	Failed to upload photo:	上传照片失败：
+Gagal menyimpan di perangkat ini:	Failed to save on this device:	无法保存到此设备：
+Gagal menyimpan:	Failed to save:	保存失败：
+Gagal menyusun PDF:	Failed to build PDF:	生成 PDF 失败：
+Gagal:	Failed:	失败：
+GAGAL: file robot tidak ditemukan di server	FAILED: robot file not found on server	失败：服务器上找不到机器人文件
+Gaji & tunjangan	Salary & allowances	工资与津贴
+Gaji bersih	Net pay	实发工资
+GAJI BERSIH DITERIMA	NET PAY RECEIVED	实发工资
+Gaji bersih ditransfer	Net pay transferred	转账实发工资
+Gaji bersih negatif.	Net pay is negative.	实发工资为负数。
+Gaji bersih tidak mencukupi	Net pay is not enough	实发工资不足
+Gaji bersih yang akan ditransfer	Net pay to be transferred	待转账实发工资
+Gaji bruto	Gross pay	应发工资
+Gaji karyawan (payroll bulan ini belum dikunci di PayrollKu)	Employee salaries (this month's payroll not locked in PayrollKu)	员工工资（本月工资尚未在 PayrollKu 锁定）
+Gaji kotor	Gross pay	应发工资
+Gaji Pokok	Base salary	基本工资
+Gaji pokok	Base salary	基本工资
+Gaji pokok (opsional)	Base salary (optional)	基本工资（可选）
+Gaji pokok + tunjangan tetap di bawah UMK.	Base salary + fixed allowances below the regional minimum wage.	基本工资 + 固定津贴低于地区最低工资。
+Gaji pokok / bulan	Base salary / month	基本工资／月
+Gaji pokok, tunjangan (gaji rahasia tetap perlu izin khusus)	Base salary, allowances (confidential pay still needs special permission)	基本工资、津贴（保密工资仍需特别权限）
+Gaji rahasia	Confidential salary	保密工资
+Gaji tersimpan.	Salary saved.	工资已保存。
+Gaji, absensi & karyawan	Payroll, attendance & staff	工资、考勤与员工
+Gaji, upah, tunjangan, lembur, THR	Salaries, wages, allowances, overtime, holiday bonus	薪资、工资、津贴、加班、节日奖金
+Gambar Produk	Product image	商品图片
+Ganti data periode ini	Replace this period's data	替换本期数据
+Ganti data tanggal ini	Replace this date's data	替换此日期的数据
+Ganti dengan data contoh	Replace with sample data	替换为示例数据
+Ganti kata sandi	Change password	修改密码
+ganti rugi	compensation	赔偿
+Ganti Rugi dari Marketplace	Marketplace compensation	平台赔偿
+Ganti rugi dari marketplace	Marketplace compensation	平台赔偿
+Ganti rugi diterima dari marketplace	Compensation received from marketplace	已收到平台赔偿
+Ganti sandi	Change password	修改密码
+Ganti seluruh isi katalog dengan berkas ini	Replace the whole catalogue with this file	用此文件替换整个目录
+Ganti seluruh isi tabel	Replace the whole table	替换整张表
+Ganti semua	Replace all	全部替换
+gratis ongkir dari shopee	free shipping from shopee	Shopee 免运费
+Gross (ditanggung karyawan)	Gross (borne by employee)	税前（员工承担）
+Gross-up (tunjangan pajak)	Gross-up (tax allowance)	税额补贴（Gross-up）
+Grup > Nama	Group > Name	分组 > 名称
+Grup > Nama Kolom	Group > Column name	分组 > 列名
+Grup usaha	Business group	企业集团
+Grup usaha, badan usaha (CV/PT) dan aturan kerja umum.	Business group, legal entities (CV/PT) and general work rules.	企业集团、法人主体（CV/PT）和通用工作规则。
+GUDANG BESAR	MAIN WAREHOUSE	大仓库
+gudang tidak ada	no warehouse SKU	无仓库 SKU
+Gudang: sistem → hitung	Warehouse: system → count	仓库：系统 → 清点
+Hak akses tiap akun	Access rights per account	各账号权限
+Hak akses tidak dikenal	Unknown permission	未知权限
+Hak Anda sebagai subjek data pribadi (UU No. 27/2022).	Your rights as a personal data subject (Law No. 27/2022).	您作为个人数据主体的权利（2022 年第 27 号法律）。
+Hal yang perlu Anda cek atau selesaikan.	Things you need to check or finish.	需要您核查或完成的事项。
+Halaman ini belum bisa diunduh sebagai PDF.	This page can't be downloaded as PDF yet.	此页面暂不支持下载为 PDF。
+Halaman ini masih rancangan.	This page is still a draft.	此页面仍为草稿。
+Halaman Karyawan & PayrollKu	Employees & PayrollKu pages	员工与 PayrollKu 页面
+Halaman Penambahan Stok	Stock increase page	库存增加页面
+Halaman Penambahan Stok BigSeller	BigSeller stock increase page	BigSeller 库存增加页面
+Halaman Pengurangan Stok	Stock decrease page	库存减少页面
+Halaman Pengurangan Stok BigSeller	BigSeller stock decrease page	BigSeller 库存减少页面
+Halaman Pesanan BigSeller	BigSeller orders page	BigSeller 订单页面
+Handmade, kue & makanan, toko kecil yang hangat	Handmade, cakes & food, cosy small shops	手工、糕点与食品、温馨小店
+Hanya menu dan kolom penting. Cocok untuk pemilik usaha.	Only the key menus and columns. Ideal for business owners.	仅显示重要菜单和栏目，适合企业主。
+Hanya payroll yang sudah disetujui yang bisa dikunci.	Only approved payrolls can be locked.	只有已批准的工资单才能锁定。
+Hanya Pemilik atau Keuangan yang dapat mengubah tarif.	Only the owner or finance can change rates.	只有所有者或财务可修改费率。
+Hanya Pemilik yang dapat melakukan tindakan ini.	Only the owner can do this.	只有所有者可执行此操作。
+Hanya Pemilik yang dapat mengubah akses.	Only the owner can change access.	只有所有者可修改权限。
+Hanya Pemilik yang dapat mengubah peran.	Only the owner can change roles.	只有所有者可修改角色。
+Hanya Pemilik yang dapat mengundang Pemilik lain.	Only an owner can invite another owner.	只有所有者可邀请其他所有者。
+Hanya Pemilik, Keuangan, dan yang diberi izin	Only the owner, finance and those with permission	仅限所有者、财务及获授权人员
+Hanya pengelola platform yang dapat mengubah tarif nasional.	Only platform admins can change national rates.	只有平台管理员可修改全国费率。
+Hanya sampai sini bila kedua impor berhasil	Only up to here if both imports succeed	两项导入均成功才会执行到此
+Hanya yang bertanda x	Only those marked x	仅限标记 x 的项
+Hanya yang perlu dicek	Only those needing a check	仅显示需核查的
+Hapus / kosongkan tabel	Delete / empty table	删除／清空表格
+Hapus akun & data	Delete account & data	删除账号与数据
+Hapus baris ini?	Delete this row?	删除此行？
+Hapus catatan	Delete record	删除记录
+Hapus dari daftar	Remove from list	从列表移除
+Hapus dari sesi	Remove from session	从盘点中移除
+Hapus data ini?	Delete this data?	删除此数据？
+Hapus data massal	Bulk delete data	批量删除数据
+Hapus dokumen?	Delete document?	删除文件？
+Hapus draft payroll ini?	Delete this payroll draft?	删除此工资草稿？
+Hapus faktur	Delete invoice	删除发票
+Hapus foto	Delete photo	删除照片
+Hapus hari libur ini?	Delete this holiday?	删除此节假日？
+Hapus invoice	Delete invoice	删除发票
+Hapus jurnal	Delete journal entry	删除凭证
+Hapus jurnal cut-off	Delete cut-off journal	删除截止凭证
+Hapus jurnal cut-off lama	Delete old cut-off journal	删除旧截止凭证
+Hapus kasus	Delete case	删除案件
+Hapus kelompok	Delete group	删除分组
+Hapus label	Delete label	删除标签
+Hapus logo	Remove logo	删除标志
+Hapus resep	Delete recipe	删除配方
+Hapus saringan	Clear filters	清除筛选
+Hapus semua	Delete all	全部删除
+Hapus SKU	Delete SKU	删除 SKU
+Hapus SKU dari katalog	Delete SKU from catalogue	从目录删除 SKU
+Hapus SKU ini	Delete this SKU	删除此 SKU
+Harga (murah ke mahal)	Price (low to high)	价格（从低到高）
+Harga antar	Inter-entity price	主体间价格
+Harga Asli Produk	Original product price	商品原价
+harga asli produk	original product price	商品原价
+harga awal	original price	原价
+harga beli	purchase price	进价
+HARGA GROSIR	WHOLESALE PRICE	批发价
+harga grosir	wholesale price	批发价
+Harga impor	Imported price	导入价格
+Harga jual	Selling price	售价
+harga jual	selling price	售价
+Harga Jual / unit	Selling price / unit	售价／件
+Harga jual di Seller Fintech	Selling price in Seller Fintech	Seller Fintech 中的售价
+Harga Jual Normal	Normal selling price	正常售价
+Harga Jual Rata-rata	Average selling price	平均售价
+Harga Jual Rata²	Avg. selling price	平均售价
+Harga Katalog	Catalogue price	目录价
+harga katalog	catalogue price	目录价
+Harga master	Master price	主数据价格
+harga modal	cost price	成本价
+Harga modal (Seller Fintech · laporan keuangan & HPP)	Cost price (Seller Fintech · financial reports & COGS)	成本价（Seller Fintech · 财务报表与销售成本）
+Harga Modal / unit	Cost price / unit	成本价／件
+Harga modal 1 kombinasi	Cost price of 1 bundle	1 个组合的成本价
+Harga Modal per SKU	Cost price per SKU	每个 SKU 的成本价
+Harga modal tetap per SKU	Fixed cost price per SKU	每个 SKU 的固定成本价
+harga normal	normal price	正常价格
+Harga pembelian terakhir	Last purchase price	最近进价
+Harga Perolehan	Acquisition cost	取得成本
+Harga perolehan bangunan usaha.	Acquisition cost of business buildings.	经营用建筑的取得成本。
+Harga perolehan kendaraan usaha.	Acquisition cost of business vehicles.	经营用车辆的取得成本。
+harga pokok	cost of goods	商品成本
+Harga pokok barang terjual	Cost of goods sold	销售成本
+Harga pokok penjualan	Cost of goods sold	销售成本
+Harga Pokok Penjualan (HPP)	Cost of goods sold (COGS)	销售成本（COGS）
+Harga pokok rata-rata tertimbang	Weighted average cost	加权平均成本
+Harga pokok, kartu stok & margin per SKU	Cost, stock card & margin per SKU	每个 SKU 的成本、库存卡与毛利
+Harga pokoknya	Its cost	其成本
+harga produk	product price	商品价格
+Harga produk menurut marketplace	Product price per marketplace	平台显示的商品价格
+Harga satuan	Unit price	单价
+harga satuan	unit price	单价
+Harga satuan di file penambahan	Unit price in the increase file	增加文件中的单价
+harga setelah diskon	price after discount	折后价
+Harga yang dicetak	Printed price	打印的价格
+Harga, pembayaran hutang, pengaturan	Prices, payables payments, settings	价格、应付款支付、设置
+Hari	Day	天
+Hari dipotong	Days deducted	扣除天数
+Hari istirahat	Rest day	休息日
+Hari kerja	Working days	工作日
+Hari kerja per minggu	Working days per week	每周工作日
+Hari kerja terakhir	Last working day	最后一个工作日
+Hari kerja terakhir setiap bulan	Last working day of each month	每月最后一个工作日
+Hari kerja terpendek (pola 6 hari)	Shortest working day (6-day pattern)	最短工作日（6 天制）
+Hari Libur	Holidays	节假日
+Hari libur	Holiday	节假日
+Hari libur (5 hari kerja)	Holiday (5-day week)	节假日（5 天工作制）
+Hari libur (6 hari kerja)	Holiday (6-day week)	节假日（6 天工作制）
+Hari libur ditambahkan.	Holiday added.	节假日已添加。
+Hari libur jatuh di hari kerja terpendek (6 hari kerja)	Holiday falls on the shortest working day (6-day week)	节假日落在最短工作日（6 天工作制）
+Harus berisi huruf dan angka	Must contain letters and numbers	必须包含字母和数字
+Hasil cek CCTV retur: packing tidak sesuai.	Return CCTV check: packing was incorrect.	退货监控核查结果：打包不正确。
+Hasil sudah disetujui dan sedang dikirim ke BigSeller.	Results approved and being sent to BigSeller.	结果已批准，正在发送到 BigSeller。
+Hasil terkirim, menunggu dicek pemilik	Results sent, waiting for the owner's check	结果已提交，等待所有者核查
+Hentikan pengambilan data yang sedang berjalan?	Stop the data fetch in progress?	停止正在进行的数据获取？
+Hitung	Count	清点
+Hitung otomatis	Count automatically	自动计数
+Hitung ulang	Recalculate	重新计算
+hitung ulang	recount	重新清点
+Hitung ulang modal	Recalculate cost	重新计算成本
+HPP masih terkunci di Harga Modal lama.	COGS is still locked to the old cost price.	销售成本仍锁定为旧成本价。
+HPP Masih Tertahan	COGS still on hold	销售成本仍被保留
+HPP pesanan	Order COGS	订单销售成本
+Hubungkan ulang	Reconnect	重新连接
+ID Kasus	Case ID	案件编号
+id pesanan penyesuaian	adjustment order id	调整订单编号
+id pesanan terkait	related order id	关联订单编号
+ID Produk	Product ID	商品编号
+id produk	product id	商品编号
+ID Produk (Item ID)	Product ID (Item ID)	商品编号（Item ID）
+ID Produk / SKU Platform	Product ID / platform SKU	商品编号／平台 SKU
+ID Produk disamakan kode barangnya.	Product ID matched to the item code.	商品编号已与货品编码对齐。
+Iklan Pencarian Produk	Product search ads	商品搜索广告
+Ikut gaji	With payroll	随工资
+Ikuti periode buku	Follow book period	沿用账期
+Impor absensi	Import attendance	导入考勤
+Impor absensi dari mesin	Import attendance from machine	从打卡机导入考勤
+Impor absensi, koreksi, lembur, cuti, borongan	Import attendance, corrections, overtime, leave, piecework	导入考勤、更正、加班、休假、计件
+Impor data	Import data	导入数据
+Impor data katalog	Import catalogue data	导入目录数据
+Impor data —	Import data —	导入数据 —
+Impor Excel	Import Excel	导入 Excel
+Impor file platform	Import platform file	导入平台文件
+Impor harga modal	Import cost prices	导入成本价
+Impor karyawan	Import employees	导入员工
+Impor karyawan dari Excel	Import employees from Excel	从 Excel 导入员工
+Impor kedua makro ke UI.Vision	Import both macros into UI.Vision	将两个宏导入 UI.Vision
+Impor massal dari Excel	Bulk import from Excel	从 Excel 批量导入
+Impor mesin	Machine import	打卡机导入
+Impor sekarang	Import now	立即导入
+Impor Shopee, TikTok Shop & Lazada	Import Shopee, TikTok Shop & Lazada	导入 Shopee、TikTok Shop 与 Lazada
+Impor SKU dari Excel	Import SKUs from Excel	从 Excel 导入 SKU
+Input & impor data	Enter & import data	录入与导入数据
+Input harian (banyak karyawan)	Daily input (many employees)	每日录入（多名员工）
+Input hasil kerja borongan (atau impor Excel).	Enter piecework output (or import Excel).	录入计件成果（或导入 Excel）。
+Input kasus & upload pesanan (setara Admin di Raksa)	Enter cases & upload orders (same as Admin in Raksa)	录入案件与上传订单（等同 Raksa 管理员）
+Input kedua (duplikat? pesanan qty 2)	Second entry (duplicate? order qty 2)	第二次录入（重复？订单数量 2）
+Input konfirmasi	Enter confirmation	录入确认
+Input manual periode ini	Manual entries this period	本期手动录入
+Input retur	Enter return	录入退货
+Invoice ini dibuat otomatis dari catatan penjualan	This invoice was generated from sales records	此发票根据销售记录自动生成
+Invoice Manager · Lihat	Invoice Manager · View	发票管理 · 查看
+Invoice tidak ditemukan.	Invoice not found.	未找到发票。
+Isi alasan	Enter reason	填写原因
+Isi aturan	Fill in rules	填写规则
+Isi dulu SKU Kombinasinya.	Fill in the bundle SKU first.	请先填写组合 SKU。
+Isi email akun Anda.	Enter your account email.	请输入您的账号邮箱。
+Isi email atau nama pengguna, beserta kata sandinya.	Enter your email or username, and password.	请输入邮箱或用户名以及密码。
+Isi email karyawan terlebih dahulu.	Enter the employee's email first.	请先填写员工邮箱。
+Isi harga modal dari master SKU	Fill cost price from the SKU master	从 SKU 主数据填入成本价
+Isi jumlah minimal 1	Enter at least 1	数量至少为 1
+Isi jumlah yang dikeluarkan dari gudang	Enter the quantity released from the warehouse	填写从仓库出库的数量
+Isi keterangan	Enter description	填写说明
+Isi keterangan bon	Enter receipt description	填写票据说明
+Isi Master Produk terlebih dahulu.	Fill in the Product Master first.	请先填写产品主数据。
+Isi minimal 1 bon	Add at least 1 receipt	至少填写 1 张票据
+Isi minimal satu SKU yang diperlukan.	Enter at least one required SKU.	请至少填写一个所需 SKU。
+Isi nama penerima	Enter recipient name	填写收款人姓名
+Isi nama petugas dulu supaya tercetak di label.	Enter the staff name first so it's printed on the label.	请先填写工作人员姓名，以便打印在标签上。
+Isi nama SKU dulu di layar Hitung.	Enter the SKU name on the Count screen first.	请先在计数页面填写 SKU 名称。
+Isi nama yang menghitung di rak	Enter who counted at the shelf	填写在货架清点的人员
+Isi otomatis yang kosong	Auto-fill empty fields	自动填充空白项
+isi saldo otomatis	auto top-up	自动充值
+isi saldo otomatis dari penghasilan	auto top-up from earnings	从收入自动充值
+Isi sesuai tulisan di label pack.	Enter as written on the pack label.	请按包装标签上的内容填写。
+Isi SKU uji dulu	Enter a test SKU first	请先填写测试 SKU
+Isi tanggal hari raya untuk THR.	Enter the holiday date for the holiday bonus.	请填写节日日期以计算节日奖金。
+Iuran BPJS bagian perusahaan	Employer BPJS contribution	公司缴纳的 BPJS
+Iuran karyawan pengurang pajak	Tax-deductible employee contributions	可抵税的员工缴费
+Iuran perusahaan yang jadi objek pajak	Taxable employer contributions	应税的公司缴费
+Izin	Permission	请假
+Izin (dipotong)	Permission (deducted)	请假（扣薪）
+Izin / tidak masuk	Permission / absent	请假／缺勤
+Izin notifikasi belum diberikan.	Notification permission not granted.	尚未授予通知权限。
+Jabatan	Position	职位
+Jabatan relasi	Contact's position	联系人职位
+Jadikan sub-akun	Make sub-account	设为子账号
+Jadikan sub-akun? Setelah itu pilih aksesnya per aplikasi.	Make this a sub-account? Then choose access per app.	设为子账号？之后按应用选择权限。
+Jadwal Penyusutan per Tahun	Annual depreciation schedule	年度折旧表
+Jadwal per tahun	Schedule per year	年度计划
+Jadwal tinjau gaji	Salary review schedule	薪资复核计划
+Jalankan	Run	运行
+Jalankan Robot 1	Run Robot 1	运行机器人 1
+Jalankan Robot 1 sekarang	Run Robot 1 now	立即运行机器人 1
+Jalankan sekarang	Run now	立即运行
+Jam masuk	Clock-in time	上班时间
+Jam pulang hari terpendek (mis. Sabtu)	Clock-out time on the shortest day (e.g. Saturday)	最短工作日下班时间（如周六）
+Jangan hitung	Don't count	不计入
+Jatah cuti (hari)	Leave allowance (days)	休假额度（天）
+Jatah cuti tahunan	Annual leave allowance	年假额度
+Jatah cuti tahunan (12 hari)	Annual leave allowance (12 days)	年假额度（12 天）
+Jatah cuti tahunan dimatikan — izin & tidak masuk dipotong.	Annual leave is off — permission & absence are deducted.	年假已关闭 — 请假与缺勤将扣薪。
+Jatah cuti tahunan dinyalakan.	Annual leave turned on.	年假已开启。
+Jelas semua	All clear	全部清楚
+Jenis biaya yang belum dikenali	Unrecognised fee types	未识别的费用类型
+Jenis hari	Day type	日期类型
+Jenis konfirmasi	Confirmation type	确认类型
+Jenis Kontrak (PKWT/PKWTT)	Contract type (fixed-term/permanent)	合同类型（定期／长期）
+Jenis Pajak	Tax type	税种
+Jenis retur belum dipilih	Return type not chosen	尚未选择退货类型
+Jenis usaha	Business type	企业类型
+Jenis usaha relasi	Contact's business type	联系人企业类型
+Jenis wajib pajak	Taxpayer type	纳税人类型
+JHT (Jaminan Hari Tua)	JHT (old-age savings)	JHT（养老储蓄）
+Jual antar badan usaha ·	Inter-entity sale ·	主体间销售 ·
+Judul / area (mis. Rak 06 cincin gold)	Title / area (e.g. Shelf 06 gold rings)	标题／区域（如 06 号货架金色戒指）
+Judul besar di sampul	Large cover title	封面大标题
+Jumlah (+ diterima / − dipotong)	Amount (+ received / − deducted)	金额（+ 收到／− 扣除）
+Jumlah (+ masuk / − keluar)	Quantity (+ in / − out)	数量（+ 入／− 出）
+Jumlah (Rp)	Amount (Rp)	金额（Rp）
+Jumlah cicilan	Number of instalments	分期期数
+Jumlah di label pack beda dengan yang diterima rak.	Pack label quantity differs from what the shelf received.	包装标签数量与货架实收不同。
+Jumlah dibutuhkan	Quantity needed	所需数量
+Jumlah dibutuhkan (pcs)	Quantity needed (pcs)	所需数量（件）
+jumlah dikembalikan	amount refunded	退还金额
+Jumlah Disetor	Amount paid in	缴纳金额
+jumlah ditarik	amount withdrawn	提取金额
+jumlah diterima	amount received	收到金额
+Jumlah diubah:	Quantity changed:	数量已修改：
+Jumlah hari kerja bulan itu	Working days that month	当月工作日数
+Jumlah kasus	Number of cases	案件数量
+Jumlah koreksi negatif	Total negative corrections	负数更正合计
+Jumlah koreksi positif	Total positive corrections	正数更正合计
+jumlah penarikan	withdrawal amount	提现金额
+jumlah pengembalian dana	refund amount	退款金额
+jumlah pengembalian dana ke pembeli	refund amount to buyer	退给买家的金额
+jumlah penyelesaian pembayaran	settlement amount	结算金额
+jumlah penyesuaian	adjustment amount	调整金额
+jumlah per paket	quantity per parcel	每包数量
+Jumlah pesanan	Number of orders	订单数量
+Jumlah Produk di Pesan	Quantity ordered	订购数量
+Jumlah rusak + SKU berbeda melebihi jumlah yang diterima	Damaged + different-SKU quantity exceeds quantity received	损坏数量 + 不同 SKU 数量超过实收数量
+Jumlah saldo debit − kredit (harus nol)	Debit − credit balance total (must be zero)	借方 − 贷方余额合计（必须为零）
+Jumlah scan	Scan count	扫描次数
+Jumlah sesuai label	Quantity matches label	数量与标签一致
+Jumlah SKU 1	SKU 1 quantity	SKU 1 数量
+Jumlah SKU per halaman	SKUs per page	每页 SKU 数
+jumlah stok	stock quantity	库存数量
+Jumlah tanggungan	Number of dependants	受抚养人数
+Jumlah tanggungan (PTKP)	Number of dependants (PTKP)	受抚养人数（PTKP）
+Jumlah tidak sah	Invalid quantity	数量无效
+Jumlah tidak sesuai label	Quantity doesn't match label	数量与标签不符
+JUMLAH TOTAL	GRAND TOTAL	总计
+Jumlah total	Grand total	总计
+Jumlah yang dikeluarkan (sesuai kertas/label pack)	Quantity released (per paper/pack label)	出库数量（按纸条／包装标签）
+Jumlah yang ditambahkan di BigSeller (pcs)	Quantity added in BigSeller (pcs)	在 BigSeller 中增加的数量（件）
+Jumlah yang harus dibayar	Amount due	应付金额
+jurnal cut-off terpasang	cut-off journal in place	截止凭证已生效
+Jurnal ke Seller saat disetujui	Journal to Seller on approval	批准后生成凭证至 Seller
+Jurnal Manual	Manual journal	手工凭证
+Jurnal manual	Manual journal	手工凭证
+Jurnal yang akan dibuat	Journal entries to be created	将生成的凭证
+Kalau kosong di sumber utama	If empty in the main source	若主来源为空
+Kalau mati: hanya jumlah/qty (menyusul di Seller)	If off: quantity only (follows in Seller)	关闭时：仅数量（稍后在 Seller 中补充）
+Kalau nama produk kosong, SKU yang dipakai	If the product name is empty, the SKU is used	若商品名称为空，则使用 SKU
+Kalau tidak ada pola yang cocok	If no pattern matches	若无匹配规则
+Kamera dijeda. Ketuk Mulai kamera untuk melanjutkan.	Camera paused. Tap Start camera to continue.	相机已暂停，点击“启动相机”继续。
+Kamera tidak bisa dibuka (	Camera can't be opened (	无法打开相机（
+Kamera tidak ditemukan di perangkat ini. Pakai Unggah foto.	No camera found on this device. Use Upload photo.	此设备未找到相机，请使用“上传照片”。
+Kami akan mengirim link untuk membuat kata sandi baru.	We'll send a link to create a new password.	我们会发送链接供您设置新密码。
+KARYAWAN	EMPLOYEE	员工
+Karyawan & admin bisa melihat dendanya sendiri	Employees & admins can see their own fines	员工和管理员可查看自己的罚款
+Karyawan (database utama)	Employees (main database)	员工（主数据库）
+Karyawan (PayrollKu)	Employees (PayrollKu)	员工（PayrollKu）
+Karyawan aktif	Active employees	在职员工
+Karyawan berhenti	Employee resigned	员工离职
+Karyawan diaktifkan kembali.	Employee reactivated.	员工已重新启用。
+Karyawan ditambahkan.	Employee added.	员工已添加。
+Karyawan keluar	Employee left	员工离职
+Karyawan per badan usaha	Employees per legal entity	各法人主体员工
+Karyawan tanpa data agama ikut mendapat THR.	Employees without religion data still get the holiday bonus.	无宗教资料的员工同样发放节日奖金。
+Karyawan terdenda	Employees fined	被罚款员工
+Karyawan, pemilik, penerima tersimpan, atau penerima baru	Employee, owner, saved recipient or new recipient	员工、所有者、已保存收款人或新收款人
+Kas	Cash	现金
+Kas & bank awal periode	Cash & bank at period start	期初现金与银行
+Kas + Bank	Cash + bank	现金 + 银行
+Kas bersih dari aktivitas investasi	Net cash from investing activities	投资活动净现金
+Kas bersih dari aktivitas operasi	Net cash from operating activities	经营活动净现金
+Kas bersih dari aktivitas pendanaan	Net cash from financing activities	筹资活动净现金
+Kasbon disetujui dan akan dipotong otomatis dari gaji.	Cash advance approved and will be deducted from salary automatically.	预支已批准，将自动从工资中扣除。
+Kasbon tidak aktif.	Cash advance not active.	预支未生效。
+Kasbon tidak ditemukan / sudah diproses.	Cash advance not found / already processed.	未找到预支／已处理。
+Kasus	Cases	案件
+Kasus dibatalkan	Case cancelled	案件已取消
+Kasus dibatalkan, pergerakan koreksi dibuat	Case cancelled, correcting movement created	案件已取消，已生成更正变动
+Kasus hari ini	Today's cases	今日案件
+Kasus lain disetujui otomatis	Other cases approved automatically	其他案件自动批准
+Kasus/barang tidak jelas	Unclear case/item	案件／商品不明确
+Kata sandi (min. 6 karakter)	Password (min. 6 characters)	密码（至少 6 个字符）
+Kata sandi awal	Initial password	初始密码
+Kata sandi awal minimal 8 karakter.	Initial password must be at least 8 characters.	初始密码至少 8 个字符。
+Kata sandi baru untuk	New password for	新密码，账号：
+Kata sandi diganti	Password changed	密码已修改
+Kata sandi minimal 10 karakter, berisi huruf dan angka.	Password must be at least 10 characters with letters and numbers.	密码至少 10 个字符，需包含字母和数字。
+Kata sandi minimal 6 karakter	Password must be at least 6 characters	密码至少 6 个字符
+Kata sandi minimal 8 karakter.	Password must be at least 8 characters.	密码至少 8 个字符。
+Kata sandi terlalu pendek — minimal 8 karakter.	Password too short — at least 8 characters.	密码太短 — 至少 8 个字符。
+Katalog kosong	Catalogue is empty	目录为空
+KATALOG PRODUK	PRODUCT CATALOGUE	产品目录
+Katalog Produk	Product catalogue	产品目录
+Kategori & daftar nominatif terisi otomatis dari keterangan	Category & entertainment list are filled from the description	分类和招待明细根据说明自动填写
+Kategori yang disertakan	Included categories	包含的分类
+Ke	To	至
+Ke admin	To admin	转给管理员
+ke peran Anda.	to your role.	到您的角色。
+Keamanan akun	Account security	账号安全
+Kedua kata sandi tidak sama	The passwords don't match	两次密码不一致
+Kedua kata sandi tidak sama.	The passwords don't match.	两次密码不一致。
+Kedua password tidak sama.	The passwords don't match.	两次密码不一致。
+Kedua peran punya hak yang sama.	Both roles have the same permissions.	两个角色权限相同。
+Kehadiran 45 hari	Attendance, 45 days	45 天出勤
+Kekurangan Stok	Out of stock	缺货
+Kekurangan stok	Out of stock	缺货
+Kekurangan stok BigSeller	BigSeller out of stock	BigSeller 缺货
+Kekurangan stok BigSeller (cocok)	BigSeller out of stock (matched)	BigSeller 缺货（已匹配）
+Kekurangan stok BigSeller: buat pergerakan	BigSeller out of stock: create movement	BigSeller 缺货：生成变动
+Kekurangan stok: SKU diganti langsung di BigSeller	Out of stock: SKU replaced directly in BigSeller	缺货：已直接在 BigSeller 中替换 SKU
+Kelola pengguna	Manage users	管理用户
+Kelompok belum tersimpan ke server:	Group not saved to server yet:	分组尚未保存到服务器：
+Kelompok Neraca	Balance sheet group	资产负债表分组
+Keluar dari akun ini	Sign out of this account	退出此账号
+keluar dari persediaan	out of inventory	出库
+Kemarin	Yesterday	昨天
+Kembali ke Beranda	Back to home	返回首页
+Kembali ke draft	Back to draft	退回草稿
+Kembali ke nilai otomatis	Back to automatic value	恢复自动值

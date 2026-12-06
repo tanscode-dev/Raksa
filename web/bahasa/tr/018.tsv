@@ -1,0 +1,12 @@
+* Stok dari pembelian yang disetujui. Setiap harga lama tetap tercatat; klik SKU untuk grafik & detail.	* Stock from approved purchases. Every past price stays on record; click a SKU for the chart & details.	* 库存来自已批准的采购。所有历史价格都会保留；点击 SKU 查看图表和明细。
+per pcs	per piece	每件
+per pak	per pack	每包
+{0} · {1} · bon {2} · jatuh tempo {3}	{0} · {1} · receipt {2} · due {3}	{0} · {1} · 单据 {2} · 到期 {3}
+dari {0} · dibayar {1}	of {0} · paid {1}	共 {0} · 已付 {1}
+Rusak, kurang & lebih · {0}	Damaged, short & over · {0}	损坏、短缺与多出 · {0}
+Bon {0} · terima {1} · oleh {2}	Receipt {0} · received {1} · by {2}	单据 {0} · 收货 {1} · 经手 {2}
+{0} WIB · oleh {1}	{0} WIB · by {1}	{0} WIB · 经手 {1}
+Matikan jika Anda mengerjakan semuanya sendiri.	Turn off if you do everything yourself.	如果所有工作都由您自己完成，请关闭。
+Simpan penomoran	Save numbering	保存编号设置
+Selisih barang: rusak {0} · kurang {1} · lebih {2}	Item differences: damaged {0} · short {1} · over {2}	货品差异：损坏 {0} · 短缺 {1} · 多出 {2}
+Simpan harga	Save price	保存价格

@@ -1,0 +1,18 @@
+Buka Business Manager	Open Business Manager	打开 Business Manager
+Denda karyawan	Employee fines	员工罚款
+Impor kedua file di BigSeller, lalu tandai di sini. {0} pergerakan akan menjadi Sudah impor dan tercatat sebagai batch baru.	Import both files in BigSeller, then mark them here. {0} movements will become Imported and be recorded as a new batch.	在 BigSeller 导入两个文件后在此标记。{0} 项变动将变为“已导入”，并记为新批次。
+Order-SubGoods-all-….xlsx · ±17.000 baris diproses di browser	Order-SubGoods-all-….xlsx · ±17,000 rows processed in the browser	Order-SubGoods-all-….xlsx · 约 17,000 行在浏览器中处理
+Privasi: nama, telepon, alamat, kode pos tidak disimpan.	Privacy: names, phone numbers, addresses and postcodes aren't stored.	隐私：不保存姓名、电话、地址和邮编。
+Raksa Penambahan Stok (tanggal jam).xlsx	Raksa Stock increase (date time).xlsx	Raksa 库存增加（日期 时间）.xlsx
+Raksa Pengurangan Stok (tanggal jam).xlsx	Raksa Stock decrease (date time).xlsx	Raksa 库存减少（日期 时间）.xlsx
+Raksa sekarang dibuka dari aplikasi Business Manager.	Raksa now opens from the Business Manager app.	Raksa 现在从 Business Manager 应用中打开。
+SKU ≠ SKU Gudang: komponen kombinasi, atau penggantian di BigSeller → masuk crosscheck.	SKU ≠ warehouse SKU: bundle components, or replacements in BigSeller → go to cross-check.	SKU ≠ 仓库 SKU：组合组成项，或 BigSeller 中的替换 → 进入交叉核对。
+Template berisi: SKU, Harga Modal, Nomor Rak, PIC Rak, SKU Gudang (nama produk tidak perlu). SKU Gudang = GUDANG- + SKU; bisa diisi manual atau dibuat otomatis dengan tombol “Buat SKU Gudang”. Harga jual diambil otomatis dari file pesanan per marketplace. Kolom Keterangan menandai SKU paket (dipecah ke isinya saat ekspor) dan SKU stok Gudang Besar.	The template contains: SKU, Cost price, Shelf number, Shelf PIC, Warehouse SKU (product name not needed). Warehouse SKU = GUDANG- + SKU; fill it manually or create it automatically with the “Create warehouse SKU” button. Selling prices are taken automatically from the order files per marketplace. The Notes column marks bundle SKUs (split into contents on export) and main warehouse stock SKUs.	模板包含：SKU、成本价、货架编号、货架负责人、仓库 SKU（无需商品名称）。仓库 SKU = GUDANG- + SKU；可手动填写或用“创建仓库 SKU”按钮自动生成。售价按平台自动取自订单文件。“说明”列标记组合 SKU（导出时拆分为内容）和大仓库库存 SKU。
+Upload file yang sama 2× → {0} pesanan baru.	Upload the same file twice → {0} new orders.	同一文件上传两次 → {0} 个新订单。
+barang rusak	damaged goods	损坏商品
+retur	returns	退货
+Barang Rusak	Damaged goods	损坏商品
+Pembukuan ini sudah {0} baris (kira-kira {1} MB). {2}	These books already have {0} rows (about {1} MB). {2}	账簿已有 {0} 行（约 {1} MB）。{2}
+Approval	Approval	审批
+Owner	Owner	所有者
+OWNER	OWNER	所有者

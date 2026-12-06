@@ -19,6 +19,8 @@ npx esbuild src/boot.js --bundle --minify --target=es2020 --format=iife --outfil
 # 3. file statis
 cp src/raksa.css dist/raksa.css
 cp -r public/. dist/
+# penerjemah layar (EN / 中文) untuk semua aplikasi BM — dimuat dari /raksa/bahasa/
+mkdir -p dist/bahasa && cp bahasa/bm-terjemah.js bahasa/bm-kamus.json dist/bahasa/
 sed "s/__VERSI__/$VERSI/g" src/index.html > dist/index.html
 sed "s/__VERSI__/$VERSI/g" src/sw.js > dist/sw.js
 cp vercel.json dist/vercel.json

@@ -1,0 +1,216 @@
+Otomatisasi	Automation	自动化
+Full akses	Full access	完全权限
+Konfirmasi bulan ini	Confirmations this month	本月确认
+Komplain bulan ini	Complaints this month	本月投诉
+Retur bulan ini	Returns this month	本月退货
+Barang rusak bulan ini	Damaged goods this month	本月损坏商品
+Pending bulan ini	Pending this month	本月待处理
+(tidak ada di Katalog)	(not in Catalogue)	（不在目录中）
+, kecuali dikembalikan untuk dihitung ulang.	, unless returned for a recount.	，除非被退回重新清点。
+, lalu pilih SKU yang mau dihitung.	, then choose the SKUs to count.	，然后选择要清点的 SKU。
+, {0} sedang di sesi SO lain ({1}…)	, {0} in another stock count ({1}…)	，{0} 个正在其他盘点中（{1}…）
+Dicatat	Recorded	已登记
+Gagal memuat: {0}	Failed to load: {0}	加载失败：{0}
+Hasil sudah disetujui; pengiriman ke BigSeller sedang dicek pemilik.	Results approved; the owner is checking the send to BigSeller.	结果已批准；所有者正在核查发送到 BigSeller 的情况。
+Isi jumlah di rak (boleh 0)	Enter shelf quantity (0 allowed)	填写货架数量（可为 0）
+Isi jumlah rak dan gudang (boleh 0)	Enter shelf and warehouse quantities (0 allowed)	填写货架与仓库数量（可为 0）
+Kembali ke sesi	Back to the count	返回盘点
+Kode diterima.	Code received.	验证码已收到。
+Kode diterima. Robot sedang login ke BigSeller…	Code received. The robot is signing in to BigSeller…	验证码已收到，机器人正在登录 BigSeller…
+Memuat Stock Opname…	Loading Stock Count…	正在加载盘点…
+Mengirim…	Sending…	正在发送…
+Menunggu GitHub…	Waiting for GitHub…	等待 GitHub…
+Perkiraan {0} untuk {1} SKU (sisa ±{2}).	About {0} for {1} SKUs (±{2} left).	预计 {1} 个 SKU 需 {0}（剩余约 {2}）。
+Robot memasukkan stok hasil hitung ke BigSeller (Penambahan/Pengurangan Stok, harga satuan = modal BigSeller), lalu mengecek ulang. Stok Tersedia kembali normal dan produk bisa dijual lagi.	The robot enters the counted stock into BigSeller (stock increase/decrease, unit price = BigSeller cost), then rechecks. Available stock returns to normal and products can be sold again.	机器人将清点结果录入 BigSeller（库存增加／减少，单价 = BigSeller 成本），然后复核。可用库存恢复正常，商品可再次销售。
+Robot sudah jalan, membuka BigSeller…	The robot is running, opening BigSeller…	机器人已运行，正在打开 BigSeller…
+Saat dikunci ada	At locking there were	锁定时有
+Semua SKU sudah dihitung. Setelah dikirim, hasil tidak bisa diubah lagi kecuali dikembalikan untuk dihitung ulang.	All SKUs are counted. Once submitted, results can't be changed unless returned for a recount.	所有 SKU 已清点。提交后结果无法再修改，除非被退回重新清点。
+Semua sesi	All counts	全部盘点
+Sesi ini tidak sedang dihitung.	This count isn't being counted now.	此盘点当前不在清点中。
+Stok BigSeller{0}	BigSeller stock{0}	BigSeller 库存{0}
+Tambah {2} SKU ke sesi	Add {2} SKUs to the count	添加 {2} 个 SKU 到盘点
+Tidak ada SKU yang cocok dengan “{0}”.	No SKUs match “{0}”.	没有与“{0}”匹配的 SKU。
+di {0}	in {0}	于 {0}
+{0} Halaman ini diperbarui sendiri.	{0} This page updates itself.	{0} 此页面会自动更新。
+{0} SKU akan dikirim ke pemilik untuk dicek.	{0} SKUs will be sent to the owner for checking.	{0} 个 SKU 将提交所有者核查。
+{0} SKU akan disamakan dengan hasil hitung ({1} SKU ada selisih).	{0} SKUs will be set to the count results ({1} SKUs have differences).	{0} 个 SKU 将按清点结果同步（{1} 个有差异）。
+{0} diminta hitung ulang	{0} requested for recount	{0} 被要求重新清点
+{0} tersimpan	{0} saved	{0} 已保存
+±{0} detik	±{0} seconds	约 {0} 秒
+±{0} menit	±{0} minutes	约 {0} 分钟
+· selesai {0}	· done {0}	· 完成 {0}
+— perjelas pencarian untuk melihat lainnya	— refine your search to see more	— 请细化搜索以查看更多
+Akun ini belum punya hak Stock Opname. Minta pemilik mencentang Stock Opname (Input hitungan / Atur sesi / Otorisasi) di Business Manager → Pengguna & Akses.	This account has no Stock Count access yet. Ask the owner to tick Stock Count (Enter counts / Manage counts / Authorise) in Business Manager → Users & access.	此账号尚无盘点权限。请所有者在 Business Manager → 用户与权限 中勾选“盘点”（录入清点／管理盘点／授权）。
+Kemungkinan data kembar. {0} baris kembar di {1}	Possible duplicate data. {0} duplicate rows in {1}	可能有重复数据。{1} 中有 {0} 行重复
+Kemungkinan data kembar	Possible duplicate data	可能有重复数据
+Pembukuan ini sudah {0} baris (kira-kira {1} MB). Pada ukuran ini halaman mulai terasa berat dan salinan luringnya tidak lagi muat di peramban — yang tersimpan tinggal di server. Waktunya menutup buku tahun berjalan: unduh cadangan JSON-nya dari Pengaturan sebagai arsip, lalu mulai periode baru. Kalau usaha Anda memang sebesar ini seterusnya, datanya perlu dipindah ke tabel database tersendiri — bukan lagi satu dokumen.	These books already have {0} rows (about {1} MB). At this size the page starts to feel heavy and the offline copy no longer fits in the browser — only the server copy remains. It's time to close the current year: download the JSON backup from Settings as an archive, then start a new period. If your business stays this big, the data needs to move into its own database tables — no longer a single document.	账簿已有 {0} 行（约 {1} MB）。在这个规模下页面开始变慢，离线副本也放不进浏览器了 — 只保存在服务器上。是时候结束本年度账簿了：在设置中下载 JSON 备份存档，然后开始新期间。如果业务一直保持这个规模，数据需要迁移到独立的数据库表，而不再是单个文档。
+Pembukuan ini sudah {0} baris (kira-kira {1} MB).	These books already have {0} rows (about {1} MB).	账簿已有 {0} 行（约 {1} MB）。
+Pada ukuran ini halaman mulai terasa berat dan salinan luringnya tidak lagi muat di peramban — yang tersimpan tinggal di server. Waktunya menutup buku tahun berjalan: unduh cadangan JSON-nya dari Pengaturan sebagai arsip, lalu mulai periode baru. Kalau usaha Anda memang sebesar ini seterusnya, datanya perlu dipindah ke tabel database tersendiri — bukan lagi satu dokumen.	At this size the page starts to feel heavy and the offline copy no longer fits in the browser — only the server copy remains. It's time to close the current year: download the JSON backup from Settings as an archive, then start a new period. If your business stays this big, the data needs to move into its own database tables — no longer a single document.	在这个规模下页面开始变慢，离线副本也放不进浏览器了 — 只保存在服务器上。是时候结束本年度账簿了：在设置中下载 JSON 备份存档，然后开始新期间。如果业务一直保持这个规模，数据需要迁移到独立的数据库表，而不再是单个文档。
+(Tidak Langsung)	(Indirect)	（间接法）
+(abaikan kolom Qty di atas)	(ignore the Qty column above)	（忽略上方数量列）
+(seluruh data)	(all data)	（全部数据）
+(sudah dikurangi harga pokok barang retur)	(net of the cost of returned goods)	（已扣除退货成本）
+(tanpa SKU)	(no SKU)	（无 SKU）
+(tanpa mutasi)	(no movements)	（无变动）
+(tanpa nama toko)	(no store name)	（无店铺名称）
+(tanpa nama)	(no name)	（无名称）
+(tanpa nomor)	(no number)	（无编号）
+(tanpa penanda toko)	(no store marker)	（无店铺标记）
+(tersaring dari {0})	(filtered from {0})	（从 {0} 中筛选）
+(yang didukung: yyyy-mm-dd, dd/mm/yyyy, dan nomor seri Excel).	(supported: yyyy-mm-dd, dd/mm/yyyy and Excel serial numbers).	（支持：yyyy-mm-dd、dd/mm/yyyy 及 Excel 序列号）。
++ Hubungkan toko lain	+ Connect another store	+ 连接其他店铺
++ tambah kolom	+ add column	+ 添加列
++{0} unit keluar lewat paket	+{0} units out via bundles	+{0} 件通过组合出库
+1,4 = harga modal + 40%	1.4 = cost price + 40%	1.4 = 成本价 + 40%
+10 = semua harga naik 10% khusus katalog ini	10 = all prices up 10% for this catalogue only	10 = 本目录所有价格上调 10%
+3 = foto lebih besar · 4 = standar · 5 = padat	3 = bigger photos · 4 = standard · 5 = dense	3 = 大图 · 4 = 标准 · 5 = 紧凑
+700 tajam untuk cetak · 300 ringan · 0 = link apa adanya	700 sharp for print · 300 light · 0 = link as-is	700 适合打印 · 300 轻量 · 0 = 原链接
+Ada perbaikan baru di Seller Fintech.	There are new fixes in Seller Fintech.	Seller Fintech 有新的修复。
+Muat ulang	Reload	重新加载
+Ada {0} catatan Beban Gaji (7-100) manual di bulan yang gajinya sudah masuk otomatis dari PayrollKu. Hapus catatan manual itu bila isinya gaji yang sama.	There are {0} manual Salary expense (7-100) entries in months whose payroll already came in automatically from PayrollKu. Delete those manual entries if they're the same salaries.	有 {0} 条手动“工资费用（7-100）”记录位于已由 PayrollKu 自动入账的月份。若内容为相同工资，请删除这些手动记录。
+Akun & Saldo Awal	Accounts & opening balances	科目与期初余额
+Akun dan kata sandi dikelola Supabase. Tautan atur ulang dikirim ke email Anda, dan pembukuan tiap akun berdiri sendiri — akun lain tidak bisa membukanya.	Accounts and passwords are managed by Supabase. Reset links go to your email, and each account's books are separate — other accounts can't open them.	账号与密码由 Supabase 管理。重置链接发送到您的邮箱，每个账号的账簿相互独立 — 其他账号无法打开。
+Angka di kolom Modal Usulan tidak dipakai menghitung apa pun sampai Anda menekan Terapkan. Selama belum, laporan Anda tidak bergeser sedikit pun.	Figures in the Suggested cost column aren't used for anything until you press Apply. Until then your reports don't move at all.	“建议成本”列中的数字在您点击“应用”前不会用于任何计算，报表也不会有任何变化。
+Angka pajak ini hanya untuk {0}.	These tax figures are only for {0}.	这些税额仅适用于 {0}。
+Ambang Rp {0} sudah terlampaui, jadi omzet setelahnya kena {1}%.	The Rp {0} threshold has been passed, so turnover after it is taxed at {1}%.	已超过 Rp {0} 门槛，之后的营业额按 {1}% 计税。
+Masih ada {0} lagi sebelum ambang Rp {1} terlampaui; selama itu PPh Final-nya nol.	{0} more before the Rp {1} threshold is reached; until then final income tax is zero.	距离 Rp {1} 门槛还差 {0}；在此之前最终所得税为零。
+Bagian yang bebas PPh Final (ambang Rp {0})	Portion exempt from final income tax (Rp {0} threshold)	免征最终所得税部分（Rp {0} 门槛）
+Baris judul	Header row	标题行
+Belum ada toko	No stores yet	暂无店铺
+Belum ada jurnal manual. Satu jurnal boleh berisi berapa pun baris debit dan kredit — misalnya satu pembelian aset yang dibayar sebagian tunai, sebagian utang.	No manual journals yet. One journal can have any number of debit and credit lines — e.g. an asset purchase paid partly in cash, partly on credit.	暂无手工凭证。一张凭证可包含任意数量的借贷行 — 例如部分现金、部分赊账购买的资产。
+Belum masuk juga? Periksa folder spam dan promosi. Demi keamanan, halaman ini tidak memberi tahu apakah sebuah alamat email terdaftar atau tidak.	Still nothing? Check your spam and promotions folders. For security, this page doesn't say whether an email address is registered.	仍未收到？请检查垃圾邮件和推广邮件文件夹。出于安全考虑，此页面不会告知邮箱是否已注册。
+Biasanya ada akun neraca baru yang belum masuk pengelompokan arus kas. Periksa Neraca Saldo.	Usually a new balance sheet account isn't in the cash flow grouping yet. Check the trial balance.	通常是有新的资产负债表科目尚未纳入现金流分组，请检查试算表。
+Cara menyimpan	How to save	保存方式
+Centang toko yang ingin ikut dihitung. Seluruh laporan, ringkasan, dan unduhan PDF mengikuti pilihan ini. Mencentang semuanya sama saja dengan tidak menyaring.	Tick the stores to include. All reports, summaries and PDF downloads follow this choice. Ticking all is the same as no filter.	勾选要计入的店铺。所有报表、摘要与 PDF 下载都遵循此选择。全部勾选等同于不筛选。
+Cocok dengan ringkasan bank — semua {0} transaksi terbaca	Matches the bank summary — all {0} transactions read	与银行汇总一致 — 已读取全部 {0} 笔交易
+Data marketplace selesai diambil	Marketplace data fetched	平台数据获取完成
+Diambil	Fetched	已获取
+Diterima	Received	已收到
+Diurutkan dari omzet terbesar. Omzet di sini dihitung dari harga jual per pesanan sebelum diskon dan voucher, jadi totalnya sama dengan Penjualan Bruto. Stok akhir = stok awal + pembelian − penjualan dalam periode.	Sorted by largest turnover. Turnover here uses the per-order selling price before discounts and vouchers, so the total equals Gross sales. Closing stock = opening stock + purchases − sales in the period.	按营业额从大到小排序。此处营业额按每单折扣与优惠券前的售价计算，合计等于销售总额。期末库存 = 期初库存 + 采购 − 本期销售。
+Email, 1×24 jam	Email, 1×24 hours	邮件，1×24 小时
+File cadangan tidak terbaca. Pastikan isinya lengkap dari { sampai }.	Can't read the backup file. Make sure it's complete from { to }.	无法读取备份文件，请确认内容从 { 到 } 完整。
+File {0} dari {1} · {2} MB seluruhnya. Biarkan jendela ini terbuka.	File {0} of {1} · {2} MB in total. Keep this window open.	文件 {0}／{1} · 共 {2} MB。请保持此窗口打开。
+Ganti SELURUH isi {0}? {1} baris lama dihapus, diganti {2} baris dari file ini.	Replace ALL of {0}? {1} old rows will be deleted and replaced with {2} rows from this file.	替换 {0} 的全部内容？将删除 {1} 行旧数据，替换为此文件的 {2} 行。
+Halaman tanpa judul kategori	Pages without category titles	无分类标题的页面
+Halaman yang ada judul kategorinya	Pages with category titles	有分类标题的页面
+Hanya untuk memudahkan Anda mencari; tidak dicetak di katalog.	Just to help you search; not printed in the catalogue.	仅方便搜索，不会印在目录中。
+Hapus {0} jurnal cut-off untuk periode berakhir {1}? Jurnal cut-off periode lain tidak ikut terhapus.	Delete {0} cut-off journals for the period ending {1}? Cut-off journals of other periods aren't deleted.	删除截至 {1} 期间的 {0} 张截止凭证？其他期间的截止凭证不受影响。
+Harga Modal di Master Produk akan ditimpa. HPP barang terjual berubah {0},	Cost price in the Product master will be overwritten. COGS changes by {0},	商品主数据中的成本价将被覆盖。销售成本变化 {0}，
+Harga dalam Rupiah	Prices in Rupiah	价格以印尼盾计
+Harga dapat berubah sewaktu-waktu.	Prices may change at any time.	价格可能随时变动。
+Harga, stok, foto, dan kategorinya diperbarui dari berkas ini; kolom yang kosong di berkas tidak menghapus isian lama.	Prices, stock, photos and categories are updated from this file; empty columns in the file don't erase old values.	价格、库存、照片和分类按此文件更新；文件中的空列不会清除原有内容。
+Impor {0} baris	Import {0} rows	导入 {0} 行
+Isi x untuk SKU yang ingin dicetak saat Mode Seleksi = 'Bertanda x'.	Put x for SKUs to print when Selection mode = 'Marked x'.	筛选模式为“标记 x”时，在需打印的 SKU 处填 x。
+Kaos Polos Hitam Ukuran L	Plain black T-shirt size L	黑色纯色 T 恤 L 码
+Keluar lewat SKU paket: {0} unit	Out via bundle SKUs: {0} units	通过组合 SKU 出库：{0} 件
+Kerugian persediaan tanpa berita acara	Inventory loss without an official report	无官方记录的存货损失
+Klik tautan di dalam email itu — satu klik, selesai. Tidak ada yang perlu diketik di sini.	Click the link in that email — one click and you're done. Nothing to type here.	点击邮件中的链接 — 一键完成，无需在此输入任何内容。
+Kolom wajib yang belum dicocokkan: {0}.	Required columns not yet mapped: {0}.	尚未匹配的必填列：{0}。
+Kosongkan = semua. Contoh: KAOS, KEMEJA	Blank = all. E.g. KAOS, KEMEJA	留空 = 全部。例如：KAOS, KEMEJA
+Lihat {0} file yang digabung	View the {0} merged files	查看已合并的 {0} 个文件
+Masukkan email akun Anda. Kami kirimkan tautan untuk menentukan kata sandi baru — buka tautan itu dari perangkat ini juga.	Enter your account email. We'll send a link to set a new password — open it on this device too.	输入账号邮箱，我们会发送设置新密码的链接 — 请在本设备上打开。
+Masukkan {1} transaksi ke pembukuan	Add {1} transactions to the books	将 {1} 笔交易计入账簿
+Memakai {0} unit komponen pada periode buku ini.	Uses {0} component units in this book period.	本账期使用 {0} 件组成项。
+Memuat foto {0}/{1}…	Loading photos {0}/{1}…	正在加载照片 {0}/{1}…
+Mengunggah foto {0}/{1}…	Uploading photos {0}/{1}…	正在上传照片 {0}/{1}…
+Menampilkan {0} baris teratas dari {1}. Totalnya sudah menghitung semuanya.	Showing the top {0} rows of {1}. Totals include everything.	显示 {1} 行中的前 {0} 行，合计已包含全部。
+Menampilkan {0} dari {1} SKU.	Showing {0} of {1} SKUs.	显示 {0}／{1} 个 SKU。
+Menampilkan {0} dampak terbesar dari {1}. Tombol Terapkan semua tetap mengenai semuanya.	Showing the {0} largest impacts of {1}. Apply all still affects everything.	显示 {1} 项中影响最大的 {0} 项，“全部应用”仍作用于全部。
+Menyimpan…	Saving…	正在保存…
+NAMA TOKO	STORE NAME	店铺名称
+Nama produk & ID	Product name & ID	商品名称与编号
+Nilai Buku Kom.	Comm. book value	商业账面价值
+Pembayaran belum tersambung, seluruh akun memakai aplikasi selengkapnya.	Payments aren't connected yet; all accounts use the full app.	尚未接入支付，所有账号均使用完整版应用。
+Pengambilan data marketplace berhenti	Marketplace data fetching stopped	平台数据获取已停止
+Penguncian fitur bila paket habis masa berlakunya	Feature locking when a plan expires	套餐到期后的功能锁定
+Per	Per	按
+Per transaksi	Per transaction	按交易
+Persediaan, Harga Pokok & Penyusutan	Inventory, COGS & depreciation	存货、成本与折旧
+Perubahan belum tersimpan. Menekan Batal mengembalikan resep ini seperti semula, dan tidak ada laporan yang bergeser sampai Anda menekan Simpan.	Changes not saved. Pressing Cancel restores this recipe, and no report changes until you press Save.	更改尚未保存。点击“取消”会恢复此配方，在您点击“保存”前报表不会变化。
+Produk & Pesanan	Products & orders	商品与订单
+Qty per 1	Qty per 1	每 1 个数量
+Rentangnya {0} bulan — tabel perbandingannya akan sangat lebar dan perlu waktu menghitung. Persempit rentangnya bila terasa berat.	The range is {0} months — the comparison table will be very wide and take time to compute. Narrow it if it feels slow.	范围为 {0} 个月 — 对比表会很宽且需要时间计算。若感觉卡顿请缩小范围。
+Resep untuk SKU kombinasi yang ada di file ini ditulis ulang seluruhnya, jadi tidak ada komponen kembar.	Recipes for bundle SKUs in this file are rewritten entirely, so there are no duplicate components.	此文件中组合 SKU 的配方将被完全重写，因此不会有重复组成项。
+Resep: {0}	Recipe: {0}	配方：{0}
+Retur, Barang Hilang & Ganti Rugi	Returns, lost items & compensation	退货、丢失商品与赔偿
+Ringkas	Condensed	精简
+SKU baru ditambahkan ke Master Produk — isi Harga Modal-nya agar HPP terhitung.	New SKUs added to the Product master — fill in their cost price so COGS is calculated.	新 SKU 已加入商品主数据 — 请填写成本价以计算销售成本。
+SKU yang sudah ada diperbarui dari berkas ini.	Existing SKUs are updated from this file.	已有 SKU 将按此文件更新。
+Saldo akhir kas di laporan ini seharusnya sama dengan Kas + Bank di Neraca.	The closing cash balance in this report should equal Cash + Bank on the balance sheet.	本报表的期末现金余额应等于资产负债表中的现金 + 银行。
+Sebagian toko gagal diambil	Some stores failed to fetch	部分店铺获取失败
+Sedang mengambil	Fetching	正在获取
+Selama kolom itu kosong, HPP dan margin SKU tersebut belum berarti.	While that column is empty, the SKU's COGS and margin aren't meaningful yet.	在该列为空时，该 SKU 的成本与毛利暂无意义。
+Selisih debit–kredit {0}. Periksa kolom Selisih di Penghasilan Marketplace dan pastikan setiap jurnal manual punya akun debit dan kredit.	Debit–credit difference {0}. Check the Difference column in Marketplace income and make sure every manual journal has debit and credit accounts.	借贷差额 {0}。请检查“平台收入”中的差异列，并确认每张手工凭证都有借方和贷方科目。
+Selisih terhadap neraca {0}.	Difference vs balance sheet {0}.	与资产负债表差额 {0}。
+Selisih {0}. Sisi yang kurang biasanya Modal Pemilik.	Difference {0}. The short side is usually Owner's equity.	差额 {0}。缺少的一方通常是业主权益。
+Semua toko ({1})	All stores ({1})	全部店铺（{1}）
+Setiap baris dihitung 1 unit{1}	Each row counts as 1 unit{1}	每行计为 1 件{1}
+Simpan & masuk	Save & sign in	保存并登录
+Stok {1}	Stock {1}	库存 {1}
+Sub-akun & peran	Sub-accounts & roles	子账号与角色
+Syarat & ketentuan dan kebijakan privasi	Terms & conditions and privacy policy	条款与隐私政策
+Tambahkan SKU yang belum ada ke Master Produk	Add missing SKUs to the Product master	将缺少的 SKU 加入商品主数据
+Tampilkan semua {2} SKU	Show all {2} SKUs	显示全部 {2} 个 SKU
+Tanyakan ketersediaan stok sebelum transfer.	Ask about stock availability before transferring.	转账前请先询问库存情况。
+Tautannya berlaku satu jam. Kalau tidak muncul dalam beberapa menit, periksa folder spam atau promosi.	The link is valid for one hour. If it doesn't arrive in a few minutes, check spam or promotions.	链接一小时内有效。若几分钟内未收到，请检查垃圾邮件或推广邮件文件夹。
+Terakhir diambil	Last fetched	最近获取
+Terapkan semua ({0} SKU)	Apply all ({0} SKUs)	全部应用（{0} 个 SKU）
+Terapkan usulan harga modal untuk {0} SKU?	Apply suggested cost prices for {0} SKUs?	为 {0} 个 SKU 应用建议成本价？
+Tidak ada file {0} baru.	No new {0} files.	没有新的 {0} 文件。
+Tidak ada pembelian yang cocok dengan “{0}”.	No purchases match “{0}”.	没有与“{0}”匹配的采购。
+Tidak ada resep yang cocok dengan pencarian	No recipes match the search	没有符合搜索的配方
+Tidak dihitung	Not counted	不计入
+Toko & marketplace	Stores & marketplaces	店铺与平台
+Total debit dan kredit dalam satu jurnal harus sama besar. Selama belum, seluruh buku ikut tidak seimbang.	Total debits and credits in a journal must be equal. Until they are, the whole book is unbalanced.	一张凭证的借贷合计必须相等，否则整个账簿都不平衡。
+Ukurannya {0} MB — file setahun bisa perlu setengah menit. Biarkan jendela ini terbuka.	It's {0} MB — a year's file can take half a minute. Keep this window open.	文件大小 {0} MB — 一年的文件可能需要半分钟，请保持此窗口打开。
+Umumnya usaha memakai PPh Final 0,5%	Most businesses use the 0.5% final income tax	大多数企业适用 0.5% 最终所得税
+Unduh daftar aset & penyusutan (PDF)	Download asset & depreciation list (PDF)	下载资产与折旧清单（PDF）
+Yang bisa menghubungkan: pemilik usaha atau pengguna dengan akses penuh Seller.	Who can connect: the business owner or users with full Seller access.	可连接者：企业所有者或拥有 Seller 完全权限的用户。
+baris dilewati karena sudah pernah masuk.	rows skipped because they were already imported.	行因已导入而被跳过。
+baris lama pada periode yang sama diganti.	old rows in the same period replaced.	行同期旧数据已替换。
+baris lama pada tanggal yang sama diganti.	old rows on the same date replaced.	行同日旧数据已替换。
+belum ada yang lolos	none passed yet	暂无通过的
+belum dibuat	not created yet	尚未创建
+berikan ke staf bersama nama penggunanya	give to the staff member with their username	连同用户名一起交给员工
+huruf kecil, angka, titik — tanpa spasi	lowercase letters, numbers, dots — no spaces	小写字母、数字、点 — 不含空格
+kategori disaring	categories filtered	已筛选分类
+modal belum diisi	cost not filled	成本未填写
+per pesanan	per order	按订单
+semua SKU	all SKUs	全部 SKU
+stok 0	stock 0	库存 0
+stok di atas 0	stock above 0	库存大于 0
+tanpa x	without x	不含 x
+tarif per badan usaha	rate per legal entity	按法人主体的税率
+tidak berubah	unchanged	未变化
+{0} SKU belum punya Harga Modal — isi di Master Produk dulu supaya nilainya benar.	{0} SKUs have no cost price — fill it in the Product master first so the value is correct.	{0} 个 SKU 尚无成本价 — 请先在商品主数据中填写以确保数值正确。
+{0} SKU dengan omzet terbesar	{0} SKUs with the highest turnover	营业额最高的 {0} 个 SKU
+{0} SKU sudah ada di katalog.	{0} SKUs are already in the catalogue.	{0} 个 SKU 已在目录中。
+{0} SKU terjual pada lebih dari tiga harga berbeda.	{0} SKUs sold at more than three different prices.	{0} 个 SKU 以三种以上不同价格售出。
+{0} baris dilewati karena kolom Harga Modal-nya kosong.	{0} rows skipped because their Cost price column is empty.	{0} 行因成本价列为空被跳过。
+{0} baris komponen akan diperbarui.	{0} component rows will be updated.	将更新 {0} 行组成项。
+{0} dari {1} SKU belum punya Harga Modal.	{0} of {1} SKUs have no cost price.	{1} 个 SKU 中有 {0} 个尚无成本价。
+{0} file tidak terbaca dan dilewati: {1}	{0} files unreadable and skipped: {1}	{0} 个文件无法读取已跳过：{1}
+{0} gagal diunggah:	{0} failed to upload:	{0} 个上传失败：
+{0} jurnal belum seimbang.	{0} journals not balanced.	{0} 张凭证不平衡。
+{0} kode SKU sendiri ikut disimpan.	{0} own SKU codes also saved.	同时保存了 {0} 个自定义 SKU 编码。
+{0} komponen tanpa harga modal	{0} components without cost price	{0} 个组成项无成本价
+{0} menjual ke badan usaha lain	{0} sells to another legal entity	{0} 销售给其他法人主体
+{0} pesanan belum dicairkan marketplace	{0} orders not yet paid out by the marketplace	{0} 个订单平台尚未放款
+{0} pesanan dari periode sebelumnya	{0} orders from the previous period	{0} 个订单来自上一期间
+{0} produk	{0} products	{0} 个商品
+{0} produk baru ditambahkan ke master produk.	{0} new products added to the product master.	已向商品主数据添加 {0} 个新商品。
+{0} produk pilihan	{0} featured products	{0} 个精选商品
+{0} produk stoknya nol atau minus menurut aplikasi.	{0} products have zero or negative stock according to the app.	应用显示 {0} 个商品库存为零或负数。
+{0} tanggal ({1} – {2})	{0} dates ({1} – {2})	{0} 个日期（{1} – {2}）
+{0} toko marketplace belum dipetakan.	{0} marketplace stores not mapped yet.	{0} 个平台店铺尚未映射。
+{0}–{1} dari {2}	{0}–{1} of {2}	第 {0}–{1} 条，共 {2} 条
+· semua toko digabung	· all stores combined	· 全部店铺合并
+· {0} baris dilewati karena nomor pesanannya sudah ada di Seller	· {0} rows skipped because their order numbers already exist in Seller	· {0} 行因订单号已存在于 Seller 而被跳过
+— pilih kolom —	— choose column —	— 选择列 —
+— tanpa kelompok —	— no group —	— 无分组 —
+— masih ada kolom biaya yang belum dicocokkan.	— some fee columns are still unmapped.	— 仍有费用列未匹配。
+Kemungkinan data kembar. {0}. Ini biasanya terjadi kalau file yang sama diimpor dua kali. Buka tabel yang disebut, lalu impor ulang filenya dengan pilihan Ganti data periode ini.	Possible duplicate data. {0}. This usually happens when the same file is imported twice. Open the table mentioned, then re-import the file with “Replace this period's data”.	可能有重复数据。{0}。这通常是同一文件被导入了两次。请打开所提到的表格，用“替换本期数据”选项重新导入文件。
+Pembukuan ini sudah {0} baris (kira-kira {1} MB). Masih nyaman, tapi sudah separuh jalan menuju batas. Saran: tetap centang Ringkas tiap kali mengimpor, dan rencanakan menutup buku tiap tahun supaya ukurannya tidak menumpuk terus.	These books already have {0} rows (about {1} MB). Still comfortable, but halfway to the limit. Tip: keep ticking Condensed whenever you import, and plan to close the books every year so the size doesn't keep piling up.	账簿已有 {0} 行（约 {1} MB）。目前尚可，但已接近上限的一半。建议：每次导入都勾选“精简”，并计划每年结账，避免数据不断累积。
+Ganti data periode ini	Replace this period's data	替换本期数据
+{0} bulan ini {1}	{0} this month {1}	{0}本月 {1}
+bulan ini	this month	本月

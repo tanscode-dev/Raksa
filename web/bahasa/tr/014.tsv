@@ -1,0 +1,722 @@
+Kontrol Kasus & Stok	Case & Stock Control	案件与库存管理
+Membuka Raksa…	Opening Raksa…	正在打开 Raksa…
+Membuka	Opening	正在打开
+Masuk Raksa	Sign in to Raksa	登录 Raksa
+Perlu Anda tangani	Needs your attention	需要您处理
+Tugas admin	Admin tasks	管理员任务
+Top SKU bermasalah	Top problem SKUs	问题最多的 SKU
+Ringkasan per {0}. Yang rutin diproses otomatis; di bawah hanya yang perlu ditindaklanjuti.	Summary as of {0}. Routine items are processed automatically; below is only what needs follow-up.	截至 {0} 的摘要。日常事项自动处理；下方仅列出需要跟进的事项。
+{0} kasus bulan ini	{0} cases this month	本月 {0} 个案件
+{0} kejadian · bulan lalu {1}	{0} incidents · last month {1}	{0} 次 · 上月 {1}
+{0} kejadian	{0} incidents	{0} 次
+{0} pergerakan	{0} movements	{0} 项变动
+{0} kasus	{0} cases	{0} 个案件
+{0} kasus perlu keputusan Anda	{0} cases need your decision	{0} 个案件需要您决定
+Kasus yang ada denda tidak pasti atau hasil cek sistem tidak cocok. Setujui atau tolak.	Cases with uncertain fines or mismatched system checks. Approve or reject.	罚款不确定或系统核查不一致的案件，请批准或驳回。
+Buka Persetujuan	Open approvals	打开审批
+{0} barang pending jumlahnya tidak sesuai label	{0} pending items don't match their label quantity	{0} 件待处理商品数量与标签不符
+{0} perlu tindakan Anda (tanda merah). Sisanya sudah beres — cukup dicek lalu klik “Tandai beres”.	{0} need your action (marked red). The rest are fine — just check, then click “Mark done”.	{0} 项需要您处理（红色标记）。其余已处理好 — 核对后点击“标记完成”即可。
+{0} barang pending perlu diambilkan dari gudang	{0} pending items need fetching from the warehouse	{0} 件待处理商品需要从仓库取货
+{0} barang pending kosong di gudang	{0} pending items are out of stock in the warehouse	{0} 件待处理商品仓库也没货
+{0} retur perlu diproses (ada pengajuan / paket kembali)	{0} returns need processing (request filed / parcel back)	{0} 个退货待处理（有申请／包裹已退回）
+Barang mungkin masih di perjalanan. Saat paket sampai, input di menu Retur (daftar lengkap ada di halaman Retur).	The item may still be in transit. When the parcel arrives, enter it in Returns (full list on the Returns page).	商品可能仍在途中。包裹到达后在“退货”菜单录入（完整列表见退货页面）。
+{0} retur lebih dari 7 hari belum diterima gudang	{0} returns not received by the warehouse after 7+ days	{0} 个退货超过 7 天仍未入仓
+{0} penggantian SKU di BigSeller belum dicatat	{0} SKU replacements in BigSeller not yet recorded	BigSeller 中有 {0} 个 SKU 替换尚未登记
+{0} SKU siap diimpor ke BigSeller	{0} SKUs ready to import to BigSeller	{0} 个 SKU 可导入 BigSeller
+{0} karyawan menyanggah denda	{0} employees disputed fines	{0} 名员工对罚款提出异议
+{0} nomor pesanan tidak ditemukan	{0} order numbers not found	{0} 个订单号未找到
+{0} pergerakan ditahan	{0} movements on hold	{0} 项变动被暂扣
+Buka & tangani ›	Open & handle ›	打开处理 ›
+Kasus hari ini	Today's cases	今日案件
+Denda bulan berjalan	Fines this month	本月罚款
+Perlu keputusan	Needs a decision	需要决定
+SKU siap impor	SKUs ready to import	可导入的 SKU
+Kasus lain disetujui otomatis	Other cases approved automatically	其他案件自动批准
+Alasan komplain terbanyak	Top complaint reasons	最常见投诉原因
+Alasan penolakan	Rejection reason	驳回原因
+Alasan retur	Return reason	退货原因
+Ambilkan dari gudang	Fetch from warehouse	从仓库取货
+Approve {0} kasus	Approve {0} cases	批准 {0} 个案件
+Setujui {0} kasus	Approve {0} cases	批准 {0} 个案件
+Tolak {0} kasus	Reject {0} cases	驳回 {0} 个案件
+Tolak {0} kasus: {1}	Reject {0} cases: {1}	驳回 {0} 个案件：{1}
+Arahkan kamera ke QR di label	Point the camera at the label QR	将相机对准标签上的二维码
+Asal pergerakan ({0})	Movement source ({0})	变动来源（{0}）
+Atau ketik / tempel nomor pesanan atau resi	Or type / paste the order or waybill number	或输入／粘贴订单号或运单号
+BANDING DITERIMA	APPEAL ACCEPTED	申诉成功
+Baca alasannya, lalu tolak, batalkan, pindahkan, atau koreksi jumlah.	Read the reason, then reject, cancel, move or correct the quantity.	阅读原因后，可驳回、取消、转移或更正数量。
+Banding berhasil	Appeal successful	申诉成功
+Banding diterima, dana kembali ke toko	Appeal accepted, funds back to the store	申诉成功，款项退回店铺
+Banding ditolak, dana ke pembeli	Appeal rejected, funds to the buyer	申诉被驳回，款项归买家
+Banding sedang diproses	Appeal in progress	申诉处理中
+Tidak diajukan banding	No appeal filed	未申诉
+Barang beda karena memang sudah diganti resmi (konfirmasi / BigSeller). Bukan salah kirim.	Item differs because it was officially replaced (confirmation / BigSeller). Not a wrong shipment.	商品不同是因为已正式替换（确认／BigSeller），并非错发。
+Barang bukan dari toko	Item not from our store	非本店商品
+Barang diterima	Items received	已收货
+Barang kembali	Item returned	商品已退回
+barang kembali	item returned	商品已退回
+Barang layak jual tidak ditambahkan di BigSeller: stok BigSeller kurang {0} pcs.	Sellable items not added in BigSeller: BigSeller stock is short by {0} pcs.	可售商品未在 BigSeller 增加：BigSeller 库存少了 {0} 件。
+Barang rusak (stok berkurang)	Damaged item (stock reduced)	损坏商品（库存减少）
+Barang rusak ({0})	Damaged items ({0})	损坏商品（{0}）
+Barang rusak dari	Damaged items from	损坏商品来自
+Barang rusak karena kelalaian ({0})	Damaged by negligence ({0})	因疏忽损坏（{0}）
+Barang rusak saat packing (kelalaian packer)	Damaged while packing (packer negligence)	打包时损坏（打包员疏忽）
+Barang yang dikembalikan bukan dari toko	Returned item isn't from our store	退回的商品不是本店的
+Barang yang dikembalikan bukan dari toko. Tidak mengubah stok; masuk laporan kerugian.	Returned item isn't from our store. Doesn't change stock; goes into the loss report.	退回的商品不是本店的。不改变库存；计入损失报告。
+Barang yang diterima pembeli berbeda dari pesanan dan tidak ada konfirmasi. Dihitung salah kirim (denda packer).	The buyer received a different item with no confirmation. Counted as a wrong shipment (packer fine).	买家收到的商品与订单不符且无确认，计为错发（打包员罚款）。
+Barang yang diterima pembeli sesuai pesanan.	The buyer received what was ordered.	买家收到的商品与订单一致。
+Baris gagal · {0}	Failed rows · {0}	失败行 · {0}
+Baris pending	Pending rows	待处理行
+Baris pending dibatalkan	Pending row cancelled	待处理行已取消
+Baris {0}: jumlah untuk {1} di {2} tidak valid	Row {0}: quantity for {1} in {2} is invalid	第 {0} 行：{2} 中 {1} 的数量无效
+Baris {0}: {1} tidak punya SKU tunggal	Row {0}: {1} has no single SKU	第 {0} 行：{1} 没有单品 SKU
+Baru	New	新
+Baru:	New:	新：
+Batalkan baris	Cancel row	取消此行
+Batalkan kasus {0}{1}	Cancel case {0}{1}	取消案件 {0}{1}
+Batalkan semua	Cancel all	全部取消
+Batalkan {0}	Cancel {0}	取消 {0}
+Batalkan {0}?	Cancel {0}?	取消 {0}？
+Batalkan {0} pergerakan yang ditolak BigSeller	Cancel {0} movements rejected by BigSeller	取消 {0} 项被 BigSeller 拒绝的变动
+Batas maksimal denda / orang / bulan (Rp)	Max fine / person / month (Rp)	每人每月罚款上限（Rp）
+0 = tanpa batas	0 = no limit	0 = 不限
+Batas ubah 5 menit sudah lewat	The 5-minute edit window has passed	5 分钟修改时限已过
+Batch ditandai sudah diimpor ke BigSeller	Batch marked as imported to BigSeller	批次已标记为已导入 BigSeller
+Batu lepas, ditemukan saat cek rak	Stone came loose, found during shelf check	石头脱落，货架检查时发现
+Beda dengan yang diajukan di komplain {0}: diajukan {1}, kembali {2}.	Differs from complaint {0}: requested {1}, returned {2}.	与投诉 {0} 不一致：申请 {1}，退回 {2}。
+Belum Stock-In di BigSeller ({0} pcs layak jual).	Not stocked in to BigSeller yet ({0} sellable pcs).	尚未在 BigSeller 入库（{0} 件可售）。
+Belum ada data {0}	No {0} data yet	暂无 {0} 数据
+Belum ada di data upload. Boleh tetap diinput — status crosscheck “Menunggu data” sampai upload berikutnya.	Not in the uploaded data yet. You can still enter it — cross-check stays “Waiting for data” until the next upload.	上传数据中尚无此项。仍可录入 — 交叉核对状态将保持“等待数据”直到下次上传。
+Belum ada kasus untuk pesanan ini.	No cases for this order yet.	此订单暂无案件。
+Belum ada pesanan dipilih.	No order selected yet.	尚未选择订单。
+Belum ada riwayat Robot 2 server.	No Robot 2 server history yet.	暂无机器人 2 服务器记录。
+Belum ada riwayat pending untuk SKU ini.	No pending history for this SKU yet.	此 SKU 暂无待处理记录。
+Belum ada riwayat robot.	No robot history yet.	暂无机器人记录。
+Belum ada riwayat. Robot pertama kali berjalan pada jadwal berikutnya, atau tekan “Jalankan sekarang di GitHub” lalu Run workflow.	No history yet. The robot first runs at the next schedule, or press “Run now on GitHub” then Run workflow.	暂无记录。机器人将在下次计划时间首次运行，或点击“立即在 GitHub 运行”后选择 Run workflow。
+Belum diambil dari gudang	Not fetched from warehouse yet	尚未从仓库取货
+Belum dipotong	Not deducted yet	尚未扣除
+Belum perlu tindakan. Data pesanan diimpor sebelum kasus ini diinput, jadi mungkin belum memuat perubahan terbaru di BigSeller. Sistem cek ulang otomatis setelah upload berikutnya.	No action needed yet. Order data was imported before this case was entered, so it may not include the latest BigSeller changes. The system rechecks automatically after the next upload.	暂无需处理。订单数据在录入此案件前导入，可能未包含 BigSeller 的最新变化。下次上传后系统会自动复查。
+Berstatus “Menunggu approval” sampai disetujui owner.	Stays “Awaiting approval” until the owner approves.	在所有者批准前状态为“等待审批”。
+Berwenang di gudang (akses penuh Pending)	Warehouse authority (full Pending access)	仓库负责人（待处理完全权限）
+Biaya kirim yang dibebankan ke toko karena komplain ini (mis. ongkir pengembalian). Isi 0 bila ditanggung pembeli/marketplace.	Shipping charged to the store for this complaint (e.g. return shipping). Enter 0 if paid by the buyer/marketplace.	因此投诉由店铺承担的运费（如退货运费）。由买家／平台承担时填 0。
+BigSeller mengganti SKU tapi admin belum mencatatnya. Sistem sudah membuatkan isiannya; cek lalu tekan Verifikasi.	BigSeller replaced the SKU but the admin hasn't recorded it. The system has filled it in; check, then press Verify.	BigSeller 已替换 SKU，但管理员尚未登记。系统已自动填写，核对后点击“验证”。
+BigSeller mengganti ke {0}	BigSeller replaced with {0}	BigSeller 已替换为 {0}
+Bila BigSeller tidak menampilkan pesan berhasil, robot berhenti sebelum menandai. Cek BigSeller dulu sebelum menjalankan ulang: kalau sebagian sudah masuk, tandai manual di halaman Ekspor BigSeller.	If BigSeller doesn't show a success message, the robot stops before marking. Check BigSeller before rerunning: if some went in, mark them manually on the BigSeller export page.	若 BigSeller 未显示成功提示，机器人会在标记前停止。重跑前请先检查 BigSeller：若部分已导入，请在 BigSeller 导出页面手动标记。
+Bila ada SKU yang memang tidak disimpan di gudang (mis. ukuran 19), cukup hapus tautannya setelah ini lewat ikon pensil.	If some SKUs genuinely aren't kept in the warehouse (e.g. size 19), just remove the link afterwards via the pencil icon.	若某些 SKU 确实不存放在仓库（如 19 号），之后通过铅笔图标删除关联即可。
+Bila rak menerima kurang dari label pack. Nama diambil dari label pack.	When the shelf receives less than the pack label. The name comes from the pack label.	货架收到的数量少于包装标签时。姓名取自包装标签。
+Bisa melihat semua daftar pending dan mengerjakan semua langkah: ambilkan dari gudang, hitung, ketemu di rak / konfirmasi. Info stok tetap hanya untuk owner.	Can see all pending lists and do every step: fetch from warehouse, count, found on shelf / confirm. Stock info stays owner-only.	可查看全部待处理列表并执行所有步骤：从仓库取货、清点、货架找到／确认。库存信息仍仅限所有者。
+Bisa semua yang owner bisa: menyetujui, edit kasus, ekspor BigSeller, lihat denda semua orang, laporan, pengaturan. Semua tindakannya tercatat atas namanya di audit log.	Can do everything the owner can: approve, edit cases, BigSeller export, view everyone's fines, reports, settings. All actions are logged under their name in the audit log.	可执行所有者的全部操作：审批、编辑案件、BigSeller 导出、查看所有人罚款、报表、设置。所有操作均以其名义记入审计日志。
+Buang draft kombinasi	Discard bundle drafts	丢弃组合草稿
+Buang draft yang ternyata SKU kombinasi?	Discard drafts that turned out to be bundle SKUs?	丢弃实为组合 SKU 的草稿？
+Buat SKU Gudang	Create warehouse SKU	创建仓库 SKU
+Buat SKU Gudang otomatis untuk {0} SKU	Auto-create warehouse SKUs for {0} SKUs	为 {0} 个 SKU 自动创建仓库 SKU
+Buat SKU Gudang otomatis?	Auto-create warehouse SKUs?	自动创建仓库 SKU？
+Buat {0} SKU Gudang	Create {0} warehouse SKUs	创建 {0} 个仓库 SKU
+{0} SKU Gudang dibuat	{0} warehouse SKUs created	已创建 {0} 个仓库 SKU
+{0} SKU Gudang dibuat. Pastikan SKU ini juga ada di BigSeller.	{0} warehouse SKUs created. Make sure they also exist in BigSeller.	已创建 {0} 个仓库 SKU，请确认 BigSeller 中也有这些 SKU。
+{0} dibuat. Pastikan SKU ini juga ada di BigSeller.	{0} created. Make sure this SKU also exists in BigSeller.	已创建 {0}，请确认 BigSeller 中也有此 SKU。
+Buka Denda	Open fines	打开罚款
+Buka Ekspor	Open export	打开导出
+Buka barang di halaman Pending	Open the item on the Pending page	在待处理页面打开商品
+Buka di GitHub	Open in GitHub	在 GitHub 中打开
+Buka link	Open link	打开链接
+Buka peluncur robot	Open robot launcher	打开机器人启动器
+Buka retur	Open return	打开退货
+Bukan barang toko, tapi BigSeller ditambah {0} pcs.	Not a store item, but BigSeller was increased by {0} pcs.	非本店商品，但 BigSeller 增加了 {0} 件。
+Bukan salah kirim.	Not a wrong shipment.	并非错发。
+bukan barang dari toko kita	not an item from our store	不是本店商品
+bukan barang toko	not a store item	非本店商品
+Cacat dari supplier (tidak kelihatan saat hitung awal)	Supplier defect (not visible at first count)	供应商瑕疵（首次清点时看不出）
+Cadangan bila pesanan tidak ada: median harga jual SKU di toko yang sama 30 hari terakhir, lalu harga master.	Fallback if no order: the SKU's median selling price in the same store over the last 30 days, then the master price.	若无订单：取同店该 SKU 近 30 天售价中位数，其次为主数据价格。
+Cari SKU…	Search SKU…	搜索 SKU…
+Cari nomor pesanan / SKU	Search order number / SKU	搜索订单号／SKU
+Cari riwayat SKU (semua tanggal)	Search SKU history (all dates)	搜索 SKU 记录（全部日期）
+Catatan di BigSeller:	Note in BigSeller:	BigSeller 备注：
+Catatan owner (terlihat oleh karyawan)	Owner note (visible to employees)	所有者备注（员工可见）
+Centang dulu pernyataan bahwa data stok sudah data asli	First tick the statement that the stock data is real	请先勾选“库存数据为真实数据”的声明
+Contoh: pack {0} isi 100, ternyata 1 pcs SKU lain. Jumlahnya tetap dihitung di "jumlah diterima".	E.g. pack {0} of 100 turned out to contain 1 pc of another SKU. It's still counted in "quantity received".	例如：{0} 包装内 100 件，其中 1 件是其他 SKU，仍计入“收到数量”。
+Contoh: saat saya cek pagi stok masih ada 1 pcs di rak	E.g. when I checked this morning there was still 1 pc on the shelf	例如：早上检查时货架上还有 1 件
+Dana kembali ke pembeli	Funds returned to buyer	款项退回买家
+Dari Gudang Besar (pending)	From main warehouse (pending)	来自大仓库（待处理）
+Dari data BigSeller:	From BigSeller data:	来自 BigSeller 数据：
+Dari jumlah itu, yang rusak	Of that amount, damaged	其中损坏的
+Dari pending {0} {1}: kosong di rak & gudang	From pending {0} {1}: empty on shelf & in warehouse	来自待处理 {0} {1}：货架与仓库均无货
+Dasar denda	Fine basis	罚款依据
+Dasar denda = harga jual aktual pesanan (sesuai platform & toko) × qty. Harga modal tidak dipakai.	Fine basis = actual order selling price (per platform & store) × qty. Cost price isn't used.	罚款依据 = 订单实际售价（按平台与店铺）× 数量，不使用成本价。
+Data karyawan disimpan	Employee data saved	员工资料已保存
+Data pesanan di Raksa: {0}{1}	Order data in Raksa: {0}{1}	Raksa 中的订单数据：{0}{1}
+Data pesanan terakhir diimpor {0}, sebelum kasus ini diinput. Hasil sementara: "{1}".	Order data was last imported {0}, before this case was entered. Interim result: "{1}".	订单数据最后导入于 {0}，早于此案件录入。暂定结果：“{1}”。
+Data yang dicatat admin sama dengan data BigSeller. Tidak perlu tindakan.	The admin's record matches BigSeller. No action needed.	管理员登记的数据与 BigSeller 一致，无需处理。
+Denda barang rusak karena kelalaian	Fine for damage by negligence	疏忽损坏罚款
+Denda baru: {0} × {1} = {2}. Bila stok di BigSeller juga salah, perbaiki lewat kasusnya.	New fine: {0} × {1} = {2}. If BigSeller stock is also wrong, fix it via the case.	新罚款：{0} × {1} = {2}。若 BigSeller 库存也有误，请通过案件修正。
+Denda dibagi rata {0} orang	Fine split equally among {0} people	罚款由 {0} 人平均分摊
+Denda dihitung	Fine calculated	已计算罚款
+Denda dihitung ke PIC yang memegang rak pada tanggal kejadian.	The fine goes to the PIC holding the shelf on the incident date.	罚款计入事发当日负责该货架的人员。
+Denda konfirmasi tidak bisa diarahkan otomatis ke PIC	Confirmation fine can't be assigned to a PIC automatically	确认罚款无法自动分配给负责人
+Denda packer (salah kirim & packing salah dari cek CCTV retur)	Packer fines (wrong shipments & wrong packing from return CCTV checks)	打包员罚款（错发及退货监控核查发现的打包错误）
+Denda saya ·	My fines ·	我的罚款 ·
+Denda selisih hitung pack ke penghitung awal	Pack count difference fine to the original counter	包装清点差异罚款归首次清点人
+Denda terbesar: {0} sebesar {1} ({2}% dari total denda).	Largest fine: {0} at {1} ({2}% of total fines).	最大罚款：{0}，金额 {1}（占罚款总额 {2}%）。
+Denda {0}: {1}	Fine {0}: {1}	罚款 {0}：{1}
+Di BigSeller tambahkan: {0} (total {1} pcs). Selebihnya pilih tidak ditambahkan.	In BigSeller add: {0} (total {1} pcs). Choose “not added” for the rest.	在 BigSeller 中增加：{0}（共 {1} 件），其余选择不增加。
+Diambil dari gudang	Fetched from warehouse	已从仓库取货
+Dibandingkan dengan SKU Gudang (yang dialokasikan BigSeller)	Compared with the warehouse SKU (allocated by BigSeller)	与仓库 SKU（BigSeller 分配的）比较
+Dibatalkan owner{0}	Cancelled by owner{0}	所有者已取消{0}
+Dibuat Oleh	Created by	创建人
+Dibuat Pada	Created on	创建时间
+Dicatat oleh	Recorded by	登记人
+Dicek oleh	Checked by	核查人
+Dicatat sebagai Kekurangan Stok, tapi di BigSeller SKU-nya tidak diganti. Kemungkinan seharusnya Konfirmasi Manual.	Recorded as Stock shortage, but the SKU wasn't replaced in BigSeller. It should probably be a Manual confirmation.	登记为“库存不足”，但 BigSeller 中 SKU 未被替换，可能应为“手动确认”。
+Dicatat sebagai Konfirmasi Manual, padahal SKU sudah diganti di BigSeller. Kemungkinan seharusnya Kekurangan Stok (tanpa denda, tanpa ubah stok).	Recorded as Manual confirmation, but the SKU was already replaced in BigSeller. It should probably be Stock shortage (no fine, no stock change).	登记为“手动确认”，但 BigSeller 中 SKU 已被替换，可能应为“库存不足”（无罚款、不改库存）。
+Dicatat tidak ada di daftar Stock-In/Retur BigSeller, padahal data pesanan menunjukkan {0}. Cek lagi di BigSeller supaya tidak dobel.	Recorded as not in BigSeller Stock-In/Returns, but order data shows {0}. Check BigSeller again to avoid duplicates.	登记为不在 BigSeller 入库／退货列表中，但订单数据显示 {0}。请再次核查 BigSeller 以免重复。
+Dicatat: ketemu di rak	Recorded: found on shelf	已登记：货架上找到
+Dikeluarkan gudang	Released by warehouse	仓库已出货
+Dikeluarkan gudang (sesuai label):	Released by warehouse (per label):	仓库已出货（按标签）：
+Dikeluarkan gudang {0} dari {1} yang dibutuhkan	Warehouse released {0} of {1} needed	仓库已出 {0}／需要 {1}
+Dikirim dari Gudang Besar ke rak ({0})	Sent from main warehouse to shelf ({0})	从大仓库送至货架（{0}）
+Dikirim gudang	Sent by warehouse	仓库已发出
+Dipilih dari Karyawan Business Manager (PayrollKu → Karyawan).	Chosen from Business Manager employees (PayrollKu → Employees).	从 Business Manager 员工中选择（PayrollKu → 员工）。
+Dipindahkan dari {0} ke {1}{2}	Moved from {0} to {1}{2}	已从 {0} 移至 {1}{2}
+Ditambah dari Raksa:	Added from Raksa:	由 Raksa 增加：
+Ditemukan di	Found in	发现于
+Ditemukan saat {0} menghitung barang dari gudang (label {1}, penghitung {2})	Found when {0} counted items from the warehouse (label {1}, counter {2})	{0} 清点仓库来货时发现（标签 {1}，清点人 {2}）
+Diterima pelanggan	Received by customer	客户已收货
+Diterima pembeli	Received by buyer	买家已收货
+Diterima picker	Received by picker	拣货员已收货
+Ditunda dari gaji {0}	Deferred from {0} salary	从 {0} 工资中顺延
+Ditunda dari gaji {0} ke gaji berikutnya.	Deferred from {0} salary to the next payroll.	从 {0} 工资顺延到下一期工资。
+Ditunda ke gaji berikutnya	Deferred to next payroll	顺延至下期工资
+Diubah jadi Kekurangan Stok (tanpa denda)	Changed to Stock shortage (no fine)	已改为“库存不足”（无罚款）
+Draft konfirmasi sudah dibuat otomatis, tinggal diverifikasi.	A confirmation draft was created automatically; just verify it.	确认草稿已自动生成，只需核实。
+Draft otomatis di bawah ini adalah SKU paket (isi satu jenis), bukan kekurangan stok. Semuanya dibuang dan tercatat di riwayat audit. Draft penggantian sungguhan tidak ikut.	The auto drafts below are pack SKUs (one kind inside), not stock shortages. All are discarded and logged in the audit history. Real replacement drafts aren't affected.	以下自动草稿是包装 SKU（内含单一品种），并非库存不足。全部丢弃并记入审计记录，真正的替换草稿不受影响。
+Draft otomatis ini dibuang permanen dari daftar kasus. Pakai ini untuk draft yang salah deteksi.	This auto draft is permanently removed from the case list. Use this for wrongly detected drafts.	此自动草稿将从案件列表永久删除，用于误判的草稿。
+Edit kasus {0} oleh owner: {1}	Case {0} edited by owner: {1}	所有者编辑了案件 {0}：{1}
+File belum diunduh di sesi ini.	File not downloaded in this session yet.	本次会话尚未下载文件。
+File kosong	Empty file	文件为空
+File tidak bisa dibaca:	Can't read the file:	无法读取文件：
+File tidak bisa diproses.	Can't process the file.	无法处理文件。
+Folder Download Chrome (laptop ini)	Chrome Downloads folder (this laptop)	Chrome 下载文件夹（本电脑）
+Foto bukti	Evidence photo	凭证照片
+Gagal diproses	Failed to process	处理失败
+Gudang Besar	Main warehouse	大仓库
+Gudang keluarkan {0} pcs{1}	Warehouse released {0} pcs{1}	仓库出货 {0} 件{1}
+Gudang kosong saat dicek	Warehouse empty when checked	检查时仓库无货
+HP/browser ini belum bisa scan QR lewat kamera di Raksa. Ketik kode yang tercetak di label (HC-…), atau pakai scanner.	This phone/browser can't scan QR with the camera in Raksa yet. Type the code printed on the label (HC-…), or use a scanner.	此手机／浏览器暂不支持在 Raksa 中用相机扫码。请输入标签上印的编码（HC-…），或使用扫码枪。
+Hanya bila penyebab = Kelalaian penanganan. Cacat supplier & tidak diketahui tidak didenda.	Only when cause = Handling negligence. Supplier defects & unknown causes aren't fined.	仅在原因为“处理疏忽”时罚款。供应商瑕疵与原因不明不罚。
+Hanya kasus penting yang perlu persetujuan (ada denda, crosscheck bermasalah, atau sesuai Pengaturan). Kasus lain langsung disetujui otomatis.	Only important cases need approval (with fines, problem cross-checks, or per Settings). Other cases are approved automatically.	仅重要案件需要审批（有罚款、交叉核对有问题或按设置）。其他案件自动批准。
+Hanya owner yang bisa mengedit. Nilai lama tetap tercatat di riwayat.	Only the owner can edit. Old values stay in the history.	仅所有者可编辑，旧值仍保留在记录中。
+Hanya terlihat oleh Owner & Full akses	Visible only to Owner & Full access	仅所有者与完全权限可见
+Hapus kasus {0} ({1}{2}{3})	Delete case {0} ({1}{2}{3})	删除案件 {0}（{1}{2}{3}）
+Hapus semua ({0})	Delete all ({0})	全部删除（{0}）
+Hapus semua SKU pesanan {0}?	Delete all SKUs of order {0}?	删除订单 {0} 的全部 SKU？
+Hapus tautan	Remove link	删除关联
+Hapus {0} kasus	Delete {0} cases	删除 {0} 个案件
+Harga jual (dari pesanan)	Selling price (from order)	售价（来自订单）
+Harga jual (denda)	Selling price (fine)	售价（罚款）
+Harga jual aktual pesanan	Actual order selling price	订单实际售价
+Harga jual diambil otomatis dari file pesanan	Selling price taken automatically from the order file	售价自动取自订单文件
+Harga modal	Cost price	成本价
+Harga modal hanya terlihat oleh owner.	Cost price is visible to the owner only.	成本价仅所有者可见。
+Harga modal master	Master cost price	主数据成本价
+Harga pesanan	Order price	订单价格
+Harga satuan file penambahan	Unit price in increase file	增加文件中的单价
+Harus persis sama dengan SKU stok gudang di BigSeller.	Must exactly match the warehouse stock SKU in BigSeller.	必须与 BigSeller 中的仓库库存 SKU 完全一致。
+Hasil cek otomatis vs BigSeller	Automatic check vs BigSeller	自动核查与 BigSeller 对比
+Hasil hitung pack {0}: label {1}, dihitung {2}{3}	Pack {0} count: label {1}, counted {2}{3}	包装 {0} 清点结果：标签 {1}，清点 {2}{3}
+ID Pergerakan	Movement ID	变动编号
+Impor kedua file di BigSeller, lalu tandai di sini.	Import both files in BigSeller, then mark them here.	在 BigSeller 导入两个文件后，在此标记。
+Impor resep SKU kombinasi	Import bundle SKU recipes	导入组合 SKU 配方
+Input {0} kasus {1}	Enter {0} case {1}	录入 {0} 案件 {1}
+Isi SKU yang benar-benar kembali.	Enter the SKU that actually came back.	请填写实际退回的 SKU。
+Isi alasan/keterangan komplain.	Enter the complaint reason/notes.	请填写投诉原因／说明。
+Isi hitungan Anda per pack:	Enter your count per pack:	按包装填写您的清点数：
+Isi jumlah barang yang diterima.	Enter the quantity received.	请填写收到的数量。
+Isi jumlah pcs yang ditambahkan di BigSeller	Enter the pcs added in BigSeller	填写在 BigSeller 增加的件数
+Isi jumlah pcs yang ditambahkan di BigSeller.	Enter the pcs added in BigSeller.	请填写在 BigSeller 增加的件数。
+Isi jumlah yang rusak di kolom Rusak.	Enter the damaged quantity in the Damaged column.	请在“损坏”列填写损坏数量。
+Isi kedua tanggal dulu	Fill in both dates first	请先填写两个日期
+Isi manual	Fill manually	手动填写
+Isi manual (pesanan belum ada di upload)	Fill manually (order not uploaded yet)	手动填写（订单尚未上传）
+Isi manual dari rincian penghasilan marketplace. Bila file BigSeller Anda punya kolom ongkir pengembalian, atur di Pengaturan → Pemetaan kolom, nanti terisi otomatis.	Fill manually from the marketplace income details. If your BigSeller file has a return shipping column, set it in Settings → Column mapping and it'll fill automatically.	请根据平台收入明细手动填写。若 BigSeller 文件有退货运费列，可在 设置 → 列映射 中设置，之后会自动填写。
+Isi nama penghitung label	Enter the label counter's name	填写标签清点人姓名
+Isi otomatis:	Auto fill:	自动填写：
+Isian “SKU diterima pelanggan” tetap diisi: barang yang dulu kita kirim.	Still fill in “SKU received by customer”: the item we originally sent.	“客户收到的 SKU”仍需填写：即我们当初发出的商品。
+Item pesanan	Order items	订单商品
+Izin kamera ditolak. Izinkan kamera, atau ketik kode label.	Camera permission denied. Allow the camera, or type the label code.	相机权限被拒绝。请允许相机，或输入标签编码。
+Jalankan Robot 2 (semua stok Siap impor)	Run Robot 2 (all ready-to-import stock)	运行机器人 2（全部待导入库存）
+Jumlah SKU {0}	SKU qty {0}	SKU 数量 {0}
+Jumlah barang yang diterima (label {0} pcs)	Quantity received (label {0} pcs)	收到数量（标签 {0} 件）
+Jumlah dari label QR	Quantity from QR label	二维码标签数量
+Jumlah dikoreksi {0} → {1} pcs{2}	Quantity corrected {0} → {1} pcs{2}	数量已更正 {0} → {1} 件{2}
+Jumlah yang benar (pcs)	Correct quantity (pcs)	正确数量（件）
+Jumlah yang dikonfirmasi lebih banyak dari jumlah di pesanan.	The confirmed quantity exceeds the order quantity.	确认数量多于订单数量。
+Kalung putus saat diterima	Necklace broken on arrival	收到时项链已断
+Kandidat stok fantom: cek fisik & rak	Phantom stock candidates: check physical & shelf	疑似虚假库存：请核查实物与货架
+Kapasitas rak mungkin terlalu kecil	Shelf capacity may be too small	货架容量可能过小
+Karena kelalaian	Due to negligence	因疏忽
+Kasus sudah diimpor ke BigSeller. Data lama tidak diubah; sistem membuat pergerakan koreksi (kebalikan) yang ikut ekspor berikutnya. Denda terkait dibatalkan.	The case was already imported to BigSeller. Old data isn't changed; the system creates reversing correction movements for the next export. Related fines are cancelled.	案件已导入 BigSeller。旧数据不变；系统会生成冲销更正变动，随下次导出。相关罚款已取消。
+Kasus terkait	Related cases	相关案件
+Kasus tetap bisa diinput. Crosscheck akan dijalankan ulang saat upload berikutnya.	You can still enter the case. Cross-check will rerun at the next upload.	仍可录入案件，下次上传时会重新交叉核对。
+Kecampur di pack {0}	Mixed into pack {0}	混入包装 {0}
+Kejadian	Incidents	事件
+Kekurangan Stok BigSeller	BigSeller stock shortage	BigSeller 库存不足
+Kelalaian penyimpanan di rak	Shelf storage negligence	货架存放疏忽
+Kembali ke daftar	Back to list	返回列表
+Keputusan:	Decision:	决定：
+Ketemu terselip di rak sebelah	Found tucked in the next shelf	在旁边货架找到
+Keterangan kasus:	Case notes:	案件说明：
+Keterangan sistem	System notes	系统说明
+Ketik SKU atau SKU gudang…	Type SKU or warehouse SKU…	输入 SKU 或仓库 SKU…
+Kirim sanggahan	Send objection	提交异议
+Kirim stok ke BigSeller sekarang?	Send stock to BigSeller now?	立即将库存发送到 BigSeller？
+Kirim ulang semua	Resend all	全部重新发送
+Kirim ulang {0}	Resend {0}	重新发送 {0}
+Kirim ulang {0} pergerakan yang ditahan Robot 2	Resend {0} movements held by Robot 2	重新发送机器人 2 暂扣的 {0} 项变动
+Klik salah satu baris untuk melihat rincian lengkap dendanya.	Click a row to see the full fine details.	点击任一行查看完整罚款明细。
+Kolom “Nomor SKU” / “SKU Kombinasi” tidak ditemukan. Pakai template dari tombol Unduh template.	“Nomor SKU” / “SKU Kombinasi” column not found. Use the template from Download template.	未找到“Nomor SKU”／“SKU Kombinasi”列，请使用“下载模板”中的模板。
+Kombinasi yang sudah ada dengan isi berbeda akan diganti sesuai file ini.	Existing bundles with different contents will be replaced per this file.	内容不同的现有组合将按此文件替换。
+Komplain terkait packer	Packer-related complaints	与打包员相关的投诉
+Komplain: {0}	Complaint: {0}	投诉：{0}
+komplain {0}	complaint {0}	投诉 {0}
+Kondisi barang kembali	Returned item condition	退回商品状况
+Konfirmasi manual per PIC rak	Manual confirmations per shelf PIC	按货架负责人的手动确认
+Konfirmasi stok kosong: Kekurangan Stok BigSeller (tanpa denda) dan Konfirmasi Manual (denda ke PIC rak).	Out-of-stock confirmations: BigSeller stock shortage (no fine) and Manual confirmation (fine to shelf PIC).	缺货确认：BigSeller 库存不足（无罚款）与手动确认（罚款归货架负责人）。
+Koreksi denda ini	Correct this fine	更正此罚款
+Koreksi: pengganti tidak jadi keluar (pesanan batal, kebalikan {0})	Correction: replacement didn't go out (order cancelled, reversal {0})	更正：替换品未发出（订单取消，冲销 {0}）
+Kurang {0} pcs tapi nama penghitung label kosong, jadi dendanya tidak masuk ke siapa pun. Buka barangnya, klik “Ubah”, lalu isi nama penghitung label.	Short {0} pcs but the label counter's name is empty, so the fine goes to no one. Open the item, click “Edit”, then fill in the label counter.	短少 {0} 件，但标签清点人为空，罚款无人承担。请打开商品，点击“修改”，填写标签清点人。
+Label QR dari Hitung Barang	QR labels from Item Counter	来自货品计数的二维码标签
+Langkah 3: Jenis Ekspor = Ekspor Berdasarkan Sub SKU Gudang	Step 3: Export type = Export by warehouse sub-SKU	步骤 3：导出类型 = 按仓库子 SKU 导出
+Lanjutkan bila memang beberapa pcs yang diinput terpisah.	Continue if several pcs really were entered separately.	若确实分开录入了几件，请继续。
+Lebih {0} pcs — stok rak ikut hitungan,	Over {0} pcs — shelf stock follows the count,	多出 {0} 件 — 货架库存按清点数，
+Lengkapi SKU awal, SKU pengganti, dan qty (> 0) di setiap baris.	Complete the original SKU, replacement SKU and qty (> 0) on every row.	请在每行填写原 SKU、替换 SKU 和数量（> 0）。
+Lihat log & tangkapan layar	View log & screenshots	查看日志与截图
+Manual (ada denda)	Manual (with fine)	手动（有罚款）
+Manual vs kekurangan stok per bulan	Manual vs stock shortage per month	每月手动确认与库存不足对比
+Masih proses	Still processing	仍在处理
+Masuk file	In file	已入文件
+Mati (disarankan): yang hasil cek-nya Cocok langsung aktif; karyawan tetap bisa menyanggah.	Off (recommended): those whose check result is Match apply immediately; employees can still object.	关闭（推荐）：核查结果“一致”的立即生效；员工仍可提出异议。
+Mati: barang masuk sudah dicatat di sistem invoice supplier, jadi tidak diinput lagi di sini.	Off: incoming goods are already recorded in the supplier invoice system, so they aren't entered again here.	关闭：入库商品已在供应商发票系统中登记，此处不再录入。
+Memuat karyawan…	Loading employees…	正在加载员工…
+Menampilkan 15 dari	Showing 15 of	显示 15 / 共
+Mengecek label…	Checking label…	正在核对标签…
+Muat ulang data contoh?	Reload sample data?	重新载入示例数据？
+Muncul menu “Denda Saya” saat orang ini login (berlaku juga untuk admin).	Shows the “My fines” menu when this person signs in (also for admins).	此人登录时显示“我的罚款”菜单（管理员同样适用）。
+Nama SKU {0}	SKU name {0}	SKU 名称 {0}
+Nama diganti: pemetaan rak ikut diperbarui. Denda lama tetap tercatat atas nama lama.	Name changed: shelf mapping updated too. Old fines stay under the old name.	姓名已更改：货架映射同步更新，旧罚款仍记在旧姓名下。
+Nama panggilan toko (BigSeller)	Store nickname (BigSeller)	店铺简称（BigSeller）
+Nama penghitung yang tertulis di label	Counter's name written on the label	标签上写的清点人姓名
+Net (tambah − kurang per SKU)	Net (increase − decrease per SKU)	净额（每个 SKU 增 − 减）
+Nilai denda	Fine amount	罚款金额
+Nilai denda (harga jual aktual) setelah batas maksimal	Fine amount (actual selling price) after the cap	罚款金额（实际售价），已按上限计
+Nilai layak jual (harga master):	Sellable value (master price):	可售价值（主数据价格）：
+No. kasus	Case no.	案件号
+No. retur	Return no.	退货号
+Nomor pesanan / resi	Order / waybill number	订单号／运单号
+Nomor pesanan format ilmiah ({0})	Order number in scientific format ({0})	订单号为科学计数格式（{0}）
+Nomor pesanan kosong	Order number empty	订单号为空
+Nomor pesanan tersimpan sebagai angka ({0}) – presisi hilang	Order number saved as a number ({0}) – precision lost	订单号被存为数字（{0}）– 精度丢失
+Nomor pesanan tidak ada di data upload. Kemungkinan salah ketik nomor.	Order number isn't in the uploaded data. Possibly a typo.	上传数据中没有此订单号，可能输入有误。
+Nomor pesanan wajib diisi.	Order number is required.	订单号必填。
+Nomor rak	Shelf number	货架编号
+Notifikasi aktif di perangkat ini	Notifications on for this device	此设备已开启通知
+Notifikasi uji berhasil. Kalau Robot 2 gagal mengubah stok, pemberitahuannya muncul seperti ini.	Test notification succeeded. If Robot 2 fails to change stock, alerts look like this.	测试通知成功。若机器人 2 修改库存失败，提醒会这样显示。
+Offline · {0} perubahan menunggu	Offline · {0} changes pending	离线 · {0} 项更改待同步
+Ongkir ditanggung toko	Shipping paid by store	店铺承担运费
+Ongkir ditanggung toko (Rp)	Shipping paid by store (Rp)	店铺承担运费（Rp）
+Ongkir retur	Return shipping	退货运费
+Ongkir retur ditanggung toko (Rp)	Return shipping paid by store (Rp)	店铺承担退货运费（Rp）
+Otomatis dari rak	Automatic from shelf	按货架自动
+Otomatis dari rak SKU	Automatic from SKU shelf	按 SKU 货架自动
+Otomatis dari rak: {0}	Automatic from shelf: {0}	按货架自动：{0}
+PIC kasus {0} diisi {1} oleh {2}	Case {0} PIC set to {1} by {2}	案件 {0} 的负责人由 {2} 设为 {1}
+PIC rak	Shelf PIC	货架负责人
+PIC rak & packer	Shelf PIC & packer	货架负责人与打包员
+PIC rak (ganti bila salah)	Shelf PIC (change if wrong)	货架负责人（如有误请更改）
+PIC rak selalu didenda untuk Konfirmasi Manual yang disetujui.	The shelf PIC is always fined for approved Manual confirmations.	已批准的手动确认一律罚货架负责人。
+PIC sekarang	Current PIC	当前负责人
+Packing salah (cek CCTV) · retur {0}	Wrong packing (CCTV check) · return {0}	打包错误（监控核查）· 退货 {0}
+Packing salah (denda packer)	Wrong packing (packer fine)	打包错误（打包员罚款）
+Packing salah per packer	Wrong packing per packer	各打包员打包错误
+Pakai angka ini	Use this figure	使用此数字
+Pakai komposisi baru	Use new composition	使用新组成
+Paket (isi beberapa SKU)	Bundle (several SKUs)	组合（多个 SKU）
+Pemetaan Nomor Rak → PIC	Shelf number → PIC mapping	货架编号 → 负责人映射
+Pemetaan kolom export BigSeller	BigSeller export column mapping	BigSeller 导出列映射
+Penambahan stok	Stock increase	库存增加
+Pending saya	My pending	我的待处理
+Pending yang dicatat hari ini akan muncul di sini.	Pending items recorded today will appear here.	今日登记的待处理项将显示在这里。
+Pending {0}: hitung ulang {1}	Pending {0}: recount {1}	待处理 {0}：重新清点 {1}
+Pengaturan makro	Macro settings	宏设置
+Penghitung label	Label counter	标签清点人
+Penghitung label diambil otomatis dari label QR — tidak perlu dipilih.	The label counter is taken automatically from the QR label — no need to choose.	标签清点人自动取自二维码标签，无需选择。
+Penghitung label:	Label counter:	标签清点人：
+Penyesuaian stok di BigSeller (hanya owner)	Stock adjustment in BigSeller (owner only)	BigSeller 库存调整（仅所有者）
+Per SKU	Per SKU	按 SKU
+Per penanggung jawab (pcs)	Per person in charge (pcs)	按负责人（件）
+Per picker	Per picker	按拣货员
+Peran (boleh lebih dari satu)	Roles (more than one allowed)	角色（可多选）
+Pergerakan	Movements	变动
+Pergerakan stok	Stock movements	库存变动
+Pergerakan stok yang akan dibuat	Stock movements to be created	将生成的库存变动
+Periksa dan perbaiki di BigSeller atau edit kasusnya.	Check and fix in BigSeller or edit the case.	请在 BigSeller 核查修正或编辑案件。
+Periode gaji	Pay period	工资期间
+Perlu persetujuan karena	Needs approval because	需要审批的原因
+Perubahan PIC disimpan dengan tanggal berlaku, sehingga denda lama tetap atas nama PIC saat kejadian.	PIC changes are saved with an effective date, so old fines stay with the PIC at the time.	负责人变更带生效日期保存，旧罚款仍归事发时的负责人。
+Perubahan stok ditahan: selisih/SKU berbeda di atas batas (label {0}, dihitung {1}{2}).	Stock change on hold: difference/different SKU above the limit (label {0}, counted {1}{2}).	库存变更已暂扣：差异／不同 SKU 超出阈值（标签 {0}，清点 {1}{2}）。
+Perubahan stok {0} disetujui	Stock change {0} approved	库存变更 {0} 已批准
+Pesan 15, hanya 5 pcs yang kosong	Ordered 15, only 5 pcs out of stock	订购 15 件，仅 5 件缺货
+Pesanan / resi "{0}" tidak ditemukan	Order / waybill "{0}" not found	未找到订单／运单“{0}”
+Pesanan batal: BigSeller mengembalikan stok SKU awal, padahal fisik kosong	Order cancelled: BigSeller restored the original SKU stock, though it's physically empty	订单取消：BigSeller 恢复了原 SKU 库存，但实物为空
+Pesanan belum ada di data upload Raksa.	The order isn't in Raksa's uploaded data yet.	Raksa 上传数据中尚无此订单。
+Pesanan belum ada di data upload, jadi belum bisa dicek ada pengajuan atau tidak.	The order isn't in the uploaded data yet, so we can't check for a request.	上传数据中尚无此订单，暂无法核查是否有申请。
+Pesanan belum ada di data upload.	The order isn't in the uploaded data yet.	上传数据中尚无此订单。
+Pesanan belum ada di data upload. Dicek otomatis saat upload berikutnya.	The order isn't in the uploaded data yet. Checked automatically at the next upload.	上传数据中尚无此订单，下次上传时自动核查。
+Pesanan belum ada di file upload. Sistem mengecek otomatis setelah upload berikutnya.	The order isn't in the uploaded file yet. The system checks automatically after the next upload.	上传文件中尚无此订单，下次上传后系统自动核查。
+Pesanan masuk siang, belum ada di upload pagi	Order came in at midday, not in the morning upload	订单中午进来，早上的上传中没有
+Pesanan siang hari, diinput sebelum upload	Midday order, entered before upload	中午订单，上传前录入
+Pesanan {0} batal setelah konfirmasi manual: denda tetap, stok dikoreksi otomatis	Order {0} cancelled after manual confirmation: fine stays, stock corrected automatically	订单 {0} 在手动确认后取消：罚款保留，库存自动更正
+Picker / PIC rak	Picker / shelf PIC	拣货员／货架负责人
+Picker mencatat SKU yang raknya kosong. Gudang Besar mengecek & mengirim barang; SKU Gudang Besar dikurangi sesuai jumlah yang dikirim, lalu rak menghitung ulang saat menerima.	The picker records SKUs with empty shelves. The main warehouse checks & sends items; the warehouse SKU is reduced by the amount sent, then the shelf recounts on receipt.	拣货员登记货架为空的 SKU。大仓库核查并发货；按发出数量扣减大仓库 SKU，货架收货时重新清点。
+Pilih SKU yang kosong dan SKU pengganti	Choose the out-of-stock SKU and replacement SKU	选择缺货 SKU 和替换 SKU
+Pilih SKU yang kosong dulu.	Choose the out-of-stock SKU first.	请先选择缺货 SKU。
+Pilih nama picker dulu	Choose the picker's name first	请先选择拣货员
+Pilih nama…	Choose name…	选择姓名…
+Pilih packer…	Choose packer…	选择打包员…
+Pilih status Stock-In di BigSeller.	Choose the Stock-In status in BigSeller.	请选择 BigSeller 入库状态。
+Pilih status pesanan di daftar Stock-In/Retur BigSeller.	Choose the order status in the BigSeller Stock-In/Returns list.	请选择 BigSeller 入库／退货列表中的订单状态。
+Proporsional dari {0}	Proportional from {0}	按 {0} 比例
+Proses {0} file sekarang	Process {0} files now	立即处理 {0} 个文件
+Qty kembali	Qty returned	退回数量
+Qty masuk	Qty in	入库数量
+Qty pengganti {0}, di BigSeller hanya {1} pcs {2}.	Replacement qty {0}, BigSeller only has {1} pcs {2}.	替换数量 {0}，BigSeller 仅有 {1} 件 {2}。
+Qty stok	Stock qty	库存数量
+Rak → PIC	Shelf → PIC	货架 → 负责人
+Raksa Penambahan Stok	Raksa stock increase	Raksa 库存增加
+Raksa Pengurangan Stok	Raksa stock decrease	Raksa 库存减少
+Raksa menambah: {0} (menunggu persetujuan owner).	Raksa adds: {0} (awaiting owner approval).	Raksa 增加：{0}（等待所有者批准）。
+Raksa sudah mengenali kombinasi otomatis dari pesanan. Resep yang diimpor di sini dipakai lebih dulu dan tidak ditimpa hasil otomatis.	Raksa already detects bundles from orders automatically. Recipes imported here take priority and aren't overwritten by automatic results.	Raksa 已从订单自动识别组合。此处导入的配方优先使用，不会被自动结果覆盖。
+Raksa · Penambahan Stok ·	Raksa · Stock increase ·	Raksa · 库存增加 ·
+Raksa · Pengurangan Stok ·	Raksa · Stock decrease ·	Raksa · 库存减少 ·
+Raksa: notifikasi aktif	Raksa: notifications on	Raksa：通知已开启
+Rata-rata per orang	Average per person	人均
+Resep SKU kombinasi	Bundle SKU recipes	组合 SKU 配方
+Retur menunggu data pesanan	Return awaiting order data	退货等待订单数据
+Retur per SKU	Returns per SKU	各 SKU 退货
+Retur: {0}	Return: {0}	退货：{0}
+Rincian batch {0}	Batch {0} details	批次 {0} 明细
+Rincian denda {0} · {1}	Fine details {0} · {1}	罚款明细 {0} · {1}
+Rincian lengkap	Full details	完整明细
+Riwayat batch impor	Import batch history	导入批次记录
+Riwayat impor ke BigSeller	BigSeller import history	BigSeller 导入记录
+Riwayat semua robot	All robot history	全部机器人记录
+Robot 1 (ambil pesanan)	Robot 1 (fetch orders)	机器人 1（获取订单）
+Robot 1 otomatis: impor pesanan	Robot 1 automatic: import orders	机器人 1 自动：导入订单
+Robot 1: impor pesanan	Robot 1: import orders	机器人 1：导入订单
+Robot 2 (kirim stok)	Robot 2 (send stock)	机器人 2（发送库存）
+Robot 2 berjalan di tab baru	Robot 2 runs in a new tab	机器人 2 在新标签页运行
+Robot 2 sedang dijalankan oleh	Robot 2 is being run by	机器人 2 正由以下人员运行
+Robot membuka BigSeller di tab baru lalu kembali ke sini. Biarkan tab Raksa tetap terbuka.	The robot opens BigSeller in a new tab, then comes back here. Keep the Raksa tab open.	机器人会在新标签页打开 BigSeller，然后返回这里。请保持 Raksa 标签页打开。
+Robot mengirim hanya pergerakan berstatus Siap impor. Setelah ditandai, statusnya menjadi Sudah impor sehingga tidak ikut lagi di putaran berikutnya.	The robot only sends movements with status Ready to import. Once marked, they become Imported and aren't sent again next round.	机器人只发送“待导入”状态的变动。标记后状态变为“已导入”，下一轮不会再发送。
+Rusak dari	Damaged from	损坏来自
+Rusak karena kelalaian (ada denda)	Damaged by negligence (fined)	因疏忽损坏（有罚款）
+Rusak oleh packer saat packing	Damaged by packer while packing	打包员打包时损坏
+SKU Gudang (dialokasikan)	Warehouse SKU (allocated)	仓库 SKU（已分配）
+SKU Gudang disimpan	Warehouse SKU saved	仓库 SKU 已保存
+SKU Gudang untuk {0}	Warehouse SKU for {0}	{0} 的仓库 SKU
+SKU Gudang {0} → {1}	Warehouse SKU {0} → {1}	仓库 SKU {0} → {1}
+SKU awal (kosong)	Original SKU (out of stock)	原 SKU（缺货）
+SKU awal tidak ada di pesanan ini. Cek kembali SKU-nya.	The original SKU isn't in this order. Check the SKU again.	原 SKU 不在此订单中，请再次核对。
+SKU baru ditambahkan ke master.	New SKU added to master.	新 SKU 已加入主数据。
+SKU beda model (jika ada)	Different-model SKU (if any)	不同款 SKU（如有）
+SKU belum punya rak ({0})	SKUs without a shelf ({0})	尚无货架的 SKU（{0}）
+SKU berikut akan diberi SKU Gudang dengan awalan	The following SKUs will get a warehouse SKU with prefix	以下 SKU 将获得带前缀的仓库 SKU
+SKU di luar pesanan	SKU outside the order	订单外的 SKU
+SKU dicatat pending	SKU recorded as pending	SKU 已登记为待处理
+SKU dipesan vs diterima pelanggan	SKU ordered vs received by customer	订购 SKU 与客户收到的对比
+SKU diterima pelanggan	SKU received by customer	客户收到的 SKU
+SKU diterima pelanggan (yang kita kirim)	SKU received by customer (what we sent)	客户收到的 SKU（我们发出的）
+SKU gudang {0} → {1} (ikut master)	Warehouse SKU {0} → {1} (follows master)	仓库 SKU {0} → {1}（随主数据）
+SKU kombinasi	Bundle SKU	组合 SKU
+SKU kombinasi: pilih komponen yang kosong	Bundle SKU: choose the out-of-stock component	组合 SKU：选择缺货的组成项
+SKU kosong di rak	SKU empty on shelf	货架缺货 SKU
+SKU masuk	SKU in	入库 SKU
+SKU paling sering dikonfirmasi: {0} ({1} kali, {2}% dari konfirmasi). Cek stok fisik & rak SKU ini.	Most confirmed SKU: {0} ({1} times, {2}% of confirmations). Check its physical stock & shelf.	确认最多的 SKU：{0}（{1} 次，占确认的 {2}%）。请核查其实物库存与货架。
+SKU pengganti yang dicatat admin berbeda dengan yang dikirim menurut BigSeller.	The replacement SKU recorded by the admin differs from what BigSeller says was sent.	管理员登记的替换 SKU 与 BigSeller 显示发出的不同。
+SKU tidak ada di master. Tambahkan dulu di Master Data.	SKU isn't in master. Add it in Master data first.	主数据中没有此 SKU，请先在主数据中添加。
+SKU yang dikonfirmasi	Confirmed SKUs	已确认的 SKU
+SKU yang kosong di rak	SKUs empty on shelf	货架缺货的 SKU
+SKU ≠ SKU Gudang	SKU ≠ warehouse SKU	SKU ≠ 仓库 SKU
+Salah jenis, qty melebihi pesanan, nomor tidak ditemukan, dll. Hanya masuk ke owner bila data pesanan sudah diimpor SESUDAH kasus diinput; sebelum itu sistem menunggu upload berikutnya.	Wrong type, qty exceeds order, number not found, etc. Only goes to the owner if order data was imported AFTER the case was entered; before that the system waits for the next upload.	类型错误、数量超出订单、编号未找到等。仅当订单数据在录入案件之后导入时才提交所有者；此前系统等待下次上传。
+Salah ketik qty (pesanan 3)	Qty typo (order 3)	数量输错（订单 3）
+Salah kirim ({0})	Wrong item ({0})	错发（{0}）
+Salah kirim per packer	Wrong items per packer	各打包员错发
+Sanggahan Anda	Your objection	您的异议
+Sanggahan denda {0}	Fine objection {0}	罚款异议 {0}
+Sanggahan menunggu keputusan ({0})	Objections awaiting decision ({0})	待决定的异议（{0}）
+Sanggahan terkirim ke owner	Objection sent to owner	异议已发送给所有者
+Satu pesanan boleh berisi beberapa SKU	One order may contain several SKUs	一个订单可包含多个 SKU
+Saya sudah memeriksa daftar stok Siap impor dan paham Robot 2 akan mengubah stok di BigSeller.	I've checked the Ready to import stock list and understand Robot 2 will change stock in BigSeller.	我已核对待导入库存列表，并了解机器人 2 将修改 BigSeller 库存。
+Scan / ketik kode label (HC-…)	Scan / type label code (HC-…)	扫描／输入标签编码（HC-…）
+Scan kamera tidak didukung di browser ini. Ketik kode label.	Camera scan isn't supported in this browser. Type the label code.	此浏览器不支持相机扫描，请输入标签编码。
+Scan resi / nomor pesanan	Scan waybill / order number	扫描运单／订单号
+Sebagian: {0} dari {1} pcs dikonfirmasi.	Partial: {0} of {1} pcs confirmed.	部分：已确认 {0}／{1} 件。
+Sekarang {0} pergerakan Siap impor. Baris yang ditolak BigSeller (mis. stok kurang) ditahan di bawah sampai Owner memutuskan, dan Owner/Admin mendapat notifikasi di HP.	{0} movements are now Ready to import. Rows rejected by BigSeller (e.g. insufficient stock) are held below until the owner decides, and owner/admins get phone notifications.	现在有 {0} 项变动待导入。被 BigSeller 拒绝的行（如库存不足）会暂扣在下方，等待所有者决定，所有者／管理员会收到手机通知。
+Selisih LEBIH pack (label {0}, dihitung rak {1}{2}) · tercatat, tanpa denda	Pack OVER difference (label {0}, shelf counted {1}{2}) · recorded, no fine	包装多出（标签 {0}，货架清点 {1}{2}）· 已登记，无罚款
+Selisih LEBIH pack {0} (label {1}, dihitung rak {2}) · tercatat, tanpa denda	Pack {0} OVER difference (label {1}, shelf counted {2}) · recorded, no fine	包装 {0} 多出（标签 {1}，货架清点 {2}）· 已登记，无罚款
+Selisih Raksa vs BigSeller	Raksa vs BigSeller difference	Raksa 与 BigSeller 差异
+Selisih hitung pack (label {0}, dihitung rak {1})	Pack count difference (label {0}, shelf counted {1})	包装清点差异（标签 {0}，货架清点 {1}）
+Selisih hitung pack {0} (label {1}, dihitung rak {2}{3})	Pack {0} count difference (label {1}, shelf counted {2}{3})	包装 {0} 清点差异（标签 {1}，货架清点 {2}{3}）
+Selisih pending {0}: {1}	Pending difference {0}: {1}	待处理差异 {0}：{1}
+Selisih per penghitung label (pcs)	Difference per label counter (pcs)	各标签清点人差异（件）
+Selisih {0} pcs dicatat	{0} pcs difference recorded	已登记 {0} 件差异
+Selisih {0}{1} pcs ini belum mengubah stok di BigSeller (tercatat sebelum koreksi otomatis ada). Perlu dibuatkan koreksi stok.	This {0}{1} pcs difference hasn't changed BigSeller stock yet (recorded before automatic corrections existed). A stock correction is needed.	这 {0}{1} 件差异尚未修改 BigSeller 库存（在自动更正功能之前登记），需要创建库存更正。
+Selisihnya besar, jadi perubahan stok ditahan dan belum masuk BigSeller. Buka barangnya, cek fisik, lalu klik “Setujui perubahan stok” atau tolak.	The difference is large, so the stock change is on hold and not in BigSeller yet. Open the item, check physically, then click “Approve stock change” or reject.	差异较大，库存变更已暂扣，尚未进入 BigSeller。请打开商品核查实物，然后点击“批准库存变更”或驳回。
+Sembunyikan ringkasan	Hide summary	隐藏摘要
+Semua PIC	All PICs	全部负责人
+Semua SKU dipilih dari master agar file impor BigSeller tidak gagal.	All SKUs are chosen from master so BigSeller import files don't fail.	所有 SKU 均从主数据选择，以免 BigSeller 导入文件失败。
+Semua SKU sudah punya rak.	All SKUs have shelves.	所有 SKU 都已有货架。
+Semua bulan	All months	全部月份
+semua bulan	all months	全部月份
+Semua crosscheck	All cross-checks	全部交叉核对
+Semua jenis	All types	全部类型
+Semua marketplace	All marketplaces	全部平台
+Semua periode	All periods	全部期间
+semua periode	all periods	全部期间
+Semua upload, kasus, approval, dan ekspor di sesi ini akan hilang.	All uploads, cases, approvals and exports in this session will be lost.	本次会话中的所有上传、案件、审批与导出都将丢失。
+Setujui / tolak perubahan stok	Approve / reject stock change	批准／驳回库存变更
+Setujui {0}?	Approve {0}?	批准 {0}？
+Simpan PIC	Save PIC	保存负责人
+Simpan {0} resep	Save {0} recipes	保存 {0} 个配方
+Sisa stok fantom SKU awal (opsional)	Phantom stock left on original SKU (optional)	原 SKU 剩余虚假库存（可选）
+Status Sudah dipotong / Dianulir / Ditunda diatur otomatis dari Payroll saat payroll dikunci.	Deducted / Waived / Deferred statuses are set automatically from Payroll when payroll is locked.	“已扣除／已免除／已顺延”状态在工资锁定时由工资模块自动设置。
+Stock-In BigSeller {0} pcs, seharusnya {1} pcs (barang layak jual yang sesuai pesanan).	BigSeller Stock-In {0} pcs, should be {1} pcs (sellable items matching the order).	BigSeller 入库 {0} 件，应为 {1} 件（与订单一致的可售商品）。
+Stok Gudang Besar · tidak dijual	Main warehouse stock · not for sale	大仓库库存 · 不出售
+Stok akhir SKU uji tetap.	The test SKU's final stock is unchanged.	测试 SKU 的最终库存不变。
+Stok belum dikoreksi	Stock not corrected yet	库存尚未更正
+Stok fantom SKU awal	Phantom stock of original SKU	原 SKU 虚假库存
+Stok fantom diisi: {0} dikurangi {1} pcs	Phantom stock filled: {0} reduced by {1} pcs	已填虚假库存：{0} 减少 {1} 件
+Stok retur ditambah dari Raksa ({0})	Return stock added from Raksa ({0})	退货库存由 Raksa 增加（{0}）
+Stok sistem − stok fisik saat dicek. Bila diisi, SKU awal dikurangi sebanyak ini agar tidak muncul pesanan fantom lagi.	System stock − physical stock when checked. If filled, the original SKU is reduced by this much so phantom orders don't appear again.	系统库存 − 检查时实物库存。若填写，原 SKU 将扣减此数，避免再次出现虚假订单。
+Sudah di-scan	Scanned	已扫描
+Sudah diambilkan dari gudang	Already fetched from warehouse	已从仓库取货
+Sudah dicatat di Barang Rusak; ubah di sana.	Already recorded in Damaged goods; edit it there.	已在“损坏商品”中登记，请在那里修改。
+Sudah dicek di {0} upload sesudah input ({1}). Cek kemungkinan salah ketik nomor pesanan.	Checked in {0} uploads after entry ({1}). Check for a possible order number typo.	录入后已在 {0} 次上传中核查（{1}），请检查订单号是否输错。
+Sudah dipotong	Deducted	已扣除
+Sudah dipotong gaji	Deducted from salary	已从工资扣除
+Sudah pernah diinput	Already entered	已录入过
+Sudah pernah diinput pada	Already entered on	已录入于
+Sumber pergerakan	Movement source	变动来源
+Tambah karyawan {0}	Add employee {0}	添加员工 {0}
+Tambah nomor pesanan manual (pesanan siang yang belum diupload)	Add order numbers manually (midday orders not yet uploaded)	手动添加订单号（中午尚未上传的订单）
+Tambah toko {0}	Add store {0}	添加店铺 {0}
+Tampilkan menu Barang Masuk	Show the Incoming goods menu	显示“入库商品”菜单
+Tandai batch {0} sudah diimpor ({1} SKU)	Mark batch {0} as imported ({1} SKUs)	标记批次 {0} 为已导入（{1} 个 SKU）
+Tandai sudah diimpor	Mark as imported	标记为已导入
+Tanpa SKU GB	No main warehouse SKU	无大仓库 SKU
+Tanpa pergerakan	No movement	无变动
+Tautan SKU Gudang dihapus	Warehouse SKU link removed	仓库 SKU 关联已删除
+Terakhir	Latest	最近
+Terisi otomatis dari upload (Dialokasikan/Kurangi ÷ Jumlah). Pergerakan SKU kombinasi dipecah ke komponen sebelum ekspor.	Filled automatically from uploads (Allocated/Deducted ÷ Quantity). Bundle SKU movements are split into components before export.	根据上传自动填写（已分配／扣减 ÷ 数量）。组合 SKU 的变动在导出前拆分为组成项。
+Tetap Konfirmasi Manual, disetujui	Keep Manual confirmation, approved	保持手动确认，已批准
+Tidak ada batch tanggal {0}.	No batch on {0}.	{0} 没有批次。
+Tidak ada denda di periode ini	No fines in this period	本期没有罚款
+Tidak ada denda di {0}	No fines in {0}	{0} 没有罚款
+Tidak ada packing salah	No wrong packing	没有打包错误
+Tidak ada pending pada {0}	No pending on {0}	{0} 没有待处理
+Tidak ada pengajuan retur, tapi sudah ditambahkan di BigSeller ({0} pcs). Raksa tidak menambah lagi supaya tidak dobel. Pastikan jumlahnya sesuai barang layak jual ({1} pcs).	No return request, but already added in BigSeller ({0} pcs). Raksa won't add again to avoid duplicates. Make sure the quantity matches the sellable items ({1} pcs).	没有退货申请，但已在 BigSeller 增加（{0} 件）。Raksa 不再重复增加。请确认数量与可售商品一致（{1} 件）。
+Tidak ada pergerakan stok (hanya pencatatan).	No stock movement (record only).	无库存变动（仅登记）。
+Tidak ada pesanan di data upload. Tambahkan nomor pesanan secara manual di bawah.	No orders in the uploaded data. Add the order number manually below.	上传数据中没有订单，请在下方手动添加订单号。
+Tidak ada salah kirim	No wrong shipments	没有错发
+Tidak ada yang cocok.	No matches.	没有匹配项。
+Tidak ada.	None.	无。
+Tidak masuk stok (rusak): {0}.	Not into stock (damaged): {0}.	不计入库存（损坏）：{0}。
+Tidak wajib dicari. Pesanan yang belum diupload (mis. masuk siang hari) tetap bisa disimpan; sistem mencocokkan otomatis saat upload berikutnya.	Searching is optional. Orders not yet uploaded (e.g. midday) can still be saved; the system matches them at the next upload.	无需搜索。尚未上传的订单（如中午进来的）仍可保存，下次上传时系统会自动匹配。
+Toko ditambahkan	Store added	店铺已添加
+Tolak sanggahan	Reject objection	驳回异议
+Tolak {0}?	Reject {0}?	驳回 {0}？
+Total dikonfirmasi {0} pcs{1}, padahal pesanan hanya {2} pcs {3}.	Total confirmed {0} pcs{1}, but the order only has {2} pcs {3}.	共确认 {0} 件{1}，但订单只有 {2} 件 {3}。
+Total kasus	Total cases	案件总数
+Total selisih	Total difference	差异合计
+Tren denda per bulan	Monthly fine trend	每月罚款趋势
+Tulis barang apa yang dikembalikan pembeli.	Write what the buyer returned.	填写买家退回的商品。
+Tutup kamera	Close camera	关闭相机
+Ubah SKU Gudang	Edit warehouse SKU	修改仓库 SKU
+Ubah bila BigSeller mengganti nama kolom.	Change if BigSeller renames columns.	若 BigSeller 更改列名请修改。
+Ubah denda {0}	Edit fine {0}	修改罚款 {0}
+Ubah filter, atau tambah data baru dengan tombol Input.	Change the filter, or add new data with the Input button.	请更改筛选，或用“录入”按钮添加新数据。
+Ubah hitungan (sisa {0}:{1})	Edit count ({0}:{1} left)	修改清点（剩余 {0}:{1}）
+Ubah jadi Kekurangan Stok	Change to Stock shortage	改为库存不足
+Ubah jadi Konfirmasi Manual	Change to Manual confirmation	改为手动确认
+Ubah kasus {0}	Edit case {0}	修改案件 {0}
+Ubah pengaturan	Change settings	修改设置
+Ubah pengaturan dulu, baru unduh atau salin makro.	Change settings first, then download or copy the macro.	请先修改设置，再下载或复制宏。
+Ubah {0} pergerakan	Edit {0} movements	修改 {0} 项变动
+Uji coba +1 lalu −1	Test +1 then −1	测试 +1 后 −1
+Uji coba menambah 1 pcs lalu mengurangi 1 pcs SKU di atas, jadi stok akhirnya tetap. Data Raksa tidak ditandai.	Test by adding 1 pc then removing 1 pc of the SKU above, so final stock is unchanged. Raksa data isn't marked.	测试为上述 SKU 先加 1 件再减 1 件，最终库存不变，不标记 Raksa 数据。
+Uji coba, data Raksa tidak ditandai.	Test run, Raksa data isn't marked.	测试运行，不标记 Raksa 数据。
+Unduh 2 file impor, impor di BigSeller, lalu tandai sudah diimpor.	Download 2 import files, import them in BigSeller, then mark as imported.	下载 2 个导入文件，在 BigSeller 导入后标记为已导入。
+Unduh contoh file	Download sample file	下载示例文件
+Unduh resep (format template)	Download recipes (template format)	下载配方（模板格式）
+Unduh semua ({0} SKU)	Download all ({0} SKUs)	全部下载（{0} 个 SKU）
+Upload file export “Semua Pesanan” BigSeller mode per Sub SKU Gudang. Boleh berkali-kali dan tumpang tindih tanggal: pesanan yang sama tidak dobel.	Upload the BigSeller “All orders” export in warehouse sub-SKU mode. Repeats and overlapping dates are fine: the same order won't be doubled.	上传 BigSeller“全部订单”按仓库子 SKU 导出的文件。可多次上传、日期可重叠：同一订单不会重复。
+Upload master SKU: {0} baru, {1} diperbarui, {2} PIC rak	SKU master upload: {0} new, {1} updated, {2} shelf PICs	上传 SKU 主数据：新增 {0}，更新 {1}，货架负责人 {2}
+Upload selesai: {0} pesanan baru, {1} status berubah	Upload done: {0} new orders, {1} status changes	上传完成：新订单 {0}，状态变更 {1}
+Upload terakhir	Latest upload	最近上传
+Upload {0}: {1} baru, {2} status berubah	Upload {0}: {1} new, {2} status changes	上传 {0}：新增 {1}，状态变更 {2}
+Variasi listing yang selalu terhubung ke SKU ukuran lain. Sumber salah kirim & stok fantom.	Listing variants always linked to another size SKU. A source of wrong shipments & phantom stock.	总是关联到其他尺寸 SKU 的商品规格，是错发与虚假库存的来源。
+Verifikasi label QR	Verify QR label	验证二维码标签
+Wajib diisi karena jumlah beda.	Required because the quantity differs.	因数量不同，必填。
+Yakin, tambah	Yes, add	确定，添加
+Yang dikembalikan (bukan barang toko)	Returned (not a store item)	退回的（非本店商品）
+Yang dikembalikan pembeli (bukan barang toko):	Returned by buyer (not a store item):	买家退回的（非本店商品）：
+Yang dikembalikan: {0}	Returned: {0}	退回：{0}
+ada di halaman	on page	位于页面
+baris. Semua baris ada di file Excel.	rows. All rows are in the Excel file.	行。全部行都在 Excel 文件中。
+batal {0} hari lalu	cancelled {0} days ago	{0} 天前取消
+dikirim {0} hari lalu	sent {0} days ago	{0} 天前发出
+belum ada	none yet	暂无
+belum ada pesanan	no orders yet	暂无订单
+belum ada rak	no shelf yet	暂无货架
+belum diatur	not set	未设置
+dari komplain & retur	from complaints & returns	来自投诉与退货
+denda {0} ditunda	fine {0} deferred	罚款 {0} 已顺延
+denda {0} masuk gaji berikutnya	fine {0} goes to the next payroll	罚款 {0} 计入下期工资
+denda {0} sudah dipotong gaji	fine {0} deducted from salary	罚款 {0} 已从工资扣除
+di pesanan	in order	在订单中
+diambilkan dari gudang	fetched from warehouse	已从仓库取货
+diganti di BigSeller	replaced in BigSeller	已在 BigSeller 替换
+ditandai beres	marked done	已标记完成
+diterima picker {0} pcs{1}{2}	received by picker {0} pcs{1}{2}	拣货员收到 {0} 件{1}{2}
+draft otomatis	auto draft	自动草稿
+draft ternyata SKU kombinasi	draft turned out to be a bundle SKU	草稿实为组合 SKU
+harga jual barang × jumlah	item selling price × quantity	商品售价 × 数量
+jumlah sku	SKU qty	SKU 数量
+kasus dipilih	cases selected	已选案件
+kasus masih bertanda ⚠️ crosscheck. Menyetujui berarti owner sudah memutuskan.	cases are still marked ⚠️ cross-check. Approving means the owner has decided.	个案件仍带 ⚠️ 交叉核对标记。批准即表示所有者已决定。
+kolom data pribadi dibuang,	personal data columns removed,	已移除个人数据列，
+kolom terbaca.	columns read.	列已读取。
+kurang {0} dari yang dibutuhkan	{0} short of what's needed	比需要少 {0}
+lebih {0} dari yang dibutuhkan	{0} more than needed	比需要多 {0}
+label QR	QR label	二维码标签
+label dihitung {0}	label counted {0}	标签清点 {0}
+lainnya (lihat di Excel)	others (see Excel)	其他（见 Excel）
+mis. 260930DWQ35UKF atau SPXID0…	e.g. 260930DWQ35UKF or SPXID0…	例如 260930DWQ35UKF 或 SPXID0…
+mis. Rak RAM-1 pindah ke AGUNG sejak 15/09	e.g. Shelf RAM-1 moved to AGUNG from 15/09	例如：货架 RAM-1 自 15/09 起转给 AGUNG
+mis. cincin besi berkarat tanpa merek, 1 pcs	e.g. rusty unbranded iron ring, 1 pc	例如：生锈的无品牌铁戒指，1 件
+oleh {0}	by {0}	由 {0}
+penggantian di BigSeller belum diinput admin.	BigSeller replacement not entered by the admin yet.	管理员尚未录入 BigSeller 中的替换。
+penggantian di BigSeller belum diinput → draft konfirmasi otomatis dibuat.	BigSeller replacement not entered → auto confirmation draft created.	BigSeller 中的替换尚未录入 → 已自动生成确认草稿。
+per halaman	per page	每页
+pergerakan akan menjadi	movements will become	项变动将变为
+perlu dipetakan	needs mapping	需要映射
+pesanan beda ukuran ·	different-size order ·	不同尺寸订单 ·
+pesanan isinya berubah, item diganti dengan versi terbaru.	orders changed contents; items replaced with the latest version.	个订单内容有变，商品已替换为最新版本。
+rak belum diatur	shelf not set	货架未设置
+rak belum diatur, owner tentukan PIC	shelf not set, owner decides the PIC	货架未设置，由所有者指定负责人
+sesuai aturan	per rules	按规则
+stok di SKU jual	stock in selling SKU	销售 SKU 库存
+sudah ada di daftar	already in the list	已在列表中
+sudah ada di daftar.	already in the list.	已在列表中。
+sudah diinput pada	already entered on	已录入于
+tanpa QR	no QR	无二维码
+terakhir diubah {0}{1}	last changed {0}{1}	最后修改 {0}{1}
+tidak ada di gudang	not in warehouse	仓库没有
+tidak diketahui	unknown	未知
+{0} (tidak ada di data yang dimuat)	{0} (not in loaded data)	{0}（不在已加载数据中）
+{0} SKU gudang di pending diperbarui ikut master: {1}	{0} pending warehouse SKUs updated to follow master: {1}	待处理中的 {0} 个仓库 SKU 已按主数据更新：{1}
+{0} baris	{0} rows	{0} 行
+{0} baris dilewati	{0} rows skipped	跳过 {0} 行
+{0} baris diproses: {1} SKU baru, {2} diperbarui{3}	{0} rows processed: {1} new SKUs, {2} updated{3}	已处理 {0} 行：新 SKU {1}，更新 {2}{3}
+{0} dari {1} banding	{0} of {1} appeals	{1} 次申诉中的 {0} 次
+{0} dari {1} komplain adalah salah kirim ({2}%).	{0} of {1} complaints are wrong shipments ({2}%).	{1} 个投诉中有 {0} 个是错发（{2}%）。
+{0} dari {1} pcs dikonfirmasi.	{0} of {1} pcs confirmed.	已确认 {0}／{1} 件。
+{0} dihapus dari daftar pending	{0} removed from the pending list	{0} 已从待处理列表移除
+{0} diperbarui. Riwayat perubahan tersimpan.	{0} updated. Change history saved.	{0} 已更新，变更记录已保存。
+{0} disetujui · {1} belum bisa disetujui: retur belum dicek BigSeller / PIC belum diisi ({2})	{0} approved · {1} can't be approved yet: return not checked in BigSeller / PIC not filled ({2})	已批准 {0} · {1} 个暂无法批准：退货未在 BigSeller 核查／负责人未填写（{2}）
+{0} disetujui, pergerakan stok siap impor	{0} approved, stock movements ready to import	已批准 {0}，库存变动可导入
+{0} ditambahkan ke daftar {1}	{0} added to list {1}	{0} 已加入列表 {1}
+{0} ditandai beres	{0} marked done	{0} 已标记完成
+{0} ditandai kosong di gudang	{0} marked out of stock in warehouse	{0} 已标记为仓库无货
+{0} ditandai tidak perlu diinput	{0} marked as not needing entry	{0} 已标记为无需录入
+{0} ditolak	{0} rejected	{0} 已驳回
+{0} draft kombinasi dibuang	{0} bundle drafts discarded	已丢弃 {0} 个组合草稿
+{0} draft otomatis dibuang: ternyata isi SKU kombinasi	{0} auto drafts discarded: they were bundle SKU contents	已丢弃 {0} 个自动草稿：实为组合 SKU 内容
+{0} draft otomatis sistem diganti input ini	{0} system auto drafts replaced by this entry	{0} 个系统自动草稿已被此录入替换
+{0} kasus di pesanan ini dibuang permanen. Penghapusan tercatat di riwayat audit.	{0} cases on this order were permanently removed. The deletion is logged in the audit history.	此订单的 {0} 个案件已永久删除，删除操作已记入审计记录。
+{0} kasus disetujui · pergerakan siap impor	{0} cases approved · movements ready to import	已批准 {0} 个案件 · 变动可导入
+{0} kasus ditolak	{0} cases rejected	已驳回 {0} 个案件
+{0} kasus pesanan {1} dihapus	{0} cases of order {1} deleted	订单 {1} 的 {0} 个案件已删除
+{0} kembali ke stok	{0} back to stock	{0} 回到库存
+{0} kombinasi tersimpan, {1} dari resep.	{0} bundles saved, {1} from recipes.	已保存 {0} 个组合，其中 {1} 个来自配方。
+{0} konfirmasi tersimpan sekaligus	{0} confirmations saved at once	一次保存 {0} 个确认
+{0} pergerakan Siap impor akan dikirim ke BigSeller sekarang (tidak menunggu jadwal 19.00). Pastikan tidak ada draft Raksa lama di Pending BigSeller. Robot biasanya mulai dalam 1–2 menit dan selesai ±3 menit; hasilnya muncul di kartu ini.	{0} Ready to import movements will be sent to BigSeller now (not waiting for the 19:00 schedule). Make sure there are no old Raksa drafts in BigSeller Pending. The robot usually starts in 1–2 minutes and finishes in about 3; results appear on this card.	{0} 项待导入变动将立即发送到 BigSeller（不等 19:00 计划）。请确认 BigSeller 待处理中没有旧的 Raksa 草稿。机器人通常 1–2 分钟内启动，约 3 分钟完成，结果显示在此卡片中。
+{0} pergerakan dibatalkan	{0} movements cancelled	已取消 {0} 项变动
+{0} pergerakan kembali Siap impor	{0} movements back to Ready to import	{0} 项变动恢复为待导入
+{0} resep SKU kombinasi disimpan	{0} bundle SKU recipes saved	已保存 {0} 个组合 SKU 配方
+{0} salah kirim	{0} wrong shipments	{0} 次错发
+{0} sebenarnya tidak dikirim: diganti {1} (konfirmasi {2}).	{0} wasn't actually sent: replaced by {1} (confirmation {2}).	{0} 实际未发出：已替换为 {1}（确认 {2}）。
+{0} ternyata ada di rak	{0} was actually on the shelf	{0} 实际在货架上
+{0} tidak ada di pesanan (barang yang kembali bukan yang tercatat dikirim).	{0} isn't in the order (the returned item isn't what was recorded as sent).	{0} 不在订单中（退回的商品不是登记发出的那件）。
+{0} tidak ada di pesanan. Stock-In BigSeller akan menambah SKU pesanan, bukan SKU ini, jadi jangan tambahkan di BigSeller: stok {1} ditambah dari Raksa (persetujuan owner).	{0} isn't in the order. BigSeller Stock-In would add the order's SKU, not this one, so don't add in BigSeller: {1} stock is added from Raksa (owner approval).	{0} 不在订单中。BigSeller 入库会增加订单的 SKU 而非此 SKU，因此请勿在 BigSeller 增加：{1} 库存由 Raksa 增加（需所有者批准）。
+{0} {1} tersimpan · menunggu approval owner	{0} {1} saved · awaiting owner approval	{0} {1} 已保存 · 等待所有者审批
+{0} · {1} kejadian	{0} · {1} incidents	{0} · {1} 次
+{0} · {1} pesanan · {2} ms	{0} · {1} orders · {2} ms	{0} · {1} 个订单 · {2} 毫秒
+{0} ×{1} dihitung per komponen sesuai resep kombinasi ({2} pcs).	{0} ×{1} counted per component per the bundle recipe ({2} pcs).	{0} ×{1} 按组合配方逐个组成项计算（{2} 件）。
+{0} −{1} (dicatat sebagai Barang Rusak)	{0} −{1} (recorded as Damaged goods)	{0} −{1}（登记为损坏商品）
+{0}% barang retur masih layak jual dan kembali ke stok.	{0}% of returned items are still sellable and back in stock.	{0}% 的退货仍可售并已回到库存。
+{0}% dari semua konfirmasi	{0}% of all confirmations	占全部确认的 {0}%
+{0}% · tanpa denda	{0}% · no fine	{0}% · 无罚款
+{0}: jumlah diubah {1} → {2} pcs	{0}: quantity changed {1} → {2} pcs	{0}：数量已改为 {1} → {2} 件
+{0}: kembali {1}, padahal yang dikirim {2}.	{0}: {1} came back, but {2} was sent.	{0}：退回 {1}，但发出的是 {2}。
+{0}: tidak di-Stock-In, tercatat	{0}: not stocked in, recorded	{0}：未入库，已登记
+{0}: {1} pcs diberikan ke {2}	{0}: {1} pcs given to {2}	{0}：{1} 件交给 {2}
+· ada komplain {0}	· has complaint {0}	· 有投诉 {0}
+· batal {0}	· cancelled {0}	· 取消 {0}
+· dihitung ulang: {0}	· recounted: {0}	· 重新清点：{0}
+· diterima picker	· received by picker	· 拣货员已收货
+· penghitung label	· label counter	· 标签清点人
+· perubahan stok menunggu persetujuan owner	· stock change awaiting owner approval	· 库存变更等待所有者批准
+· rak {0}	· shelf {0}	· 货架 {0}
+· scan semua label pack yang diberikan. Stok lama tanpa label: lewati, isi jumlah manual.	· scan every pack label given. Old stock without labels: skip and enter the quantity manually.	· 扫描所有收到的包装标签。无标签的旧库存：跳过并手动填写数量。
+· scan tiap label, lalu isi hitungan Anda per pack.	· scan each label, then enter your count per pack.	· 逐个扫描标签，然后按包装填写清点数。
+· {0} pcs SKU berbeda dicatat	· {0} pcs of a different SKU recorded	· 已登记 {0} 件不同 SKU
+· {0} pcs rusak dicatat	· {0} pcs damaged recorded	· 已登记 {0} 件损坏
+· {0}x kosong di gudang	· {0}x out of stock in warehouse	· 仓库缺货 {0} 次
+• Denda baru muncul setelah disetujui owner.	• Fines only appear after owner approval.	• 罚款经所有者批准后才显示。
+• Denda yang sudah dipotong gaji ditandai “Sudah dipotong gaji”.	• Fines already deducted are marked “Deducted from salary”.	• 已从工资扣除的罚款标记为“已从工资扣除”。
+• Status belum dikenal:	• Unknown status:	• 未识别状态：
+• Bila tidak setuju, tekan	• If you disagree, press	• 如不同意，请点击
+• Denda =	• Fine =	• 罚款 =
+…dan	…and	…以及
+⏳ Menunggu data	⏳ Waiting for data	⏳ 等待数据
+⚠️ Perlu dicek	⚠️ Needs checking	⚠️ 需要核查
+✓ Sudah dicek di BigSeller oleh {0} · {1}	✓ Checked in BigSeller by {0} · {1}	✓ 已由 {0} 在 BigSeller 核查 · {1}
+✓ Tandai beres	✓ Mark done	✓ 标记完成
+🔒 Terkunci · batas ubah 5 menit lewat	🔒 Locked · 5-minute edit window passed	🔒 已锁定 · 5 分钟修改时限已过
+🔒 Terkunci · hari sudah lewat	🔒 Locked · the day has passed	🔒 已锁定 · 当天已过
+(Belum ada PIC)	(No PIC yet)	（尚无负责人）
+(dibatalkan: pesanan batal)	(cancelled: order cancelled)	（已取消：订单取消）
+(diganti karena kasus diedit)	(replaced because the case was edited)	（因案件被编辑而替换）
+(diupload {0}, bisa sudah berubah di BigSeller)	(uploaded {0}, may have changed in BigSeller)	（上传于 {0}，BigSeller 中可能已有变化）
+(informasi saja, denda PIC rak tetap berlaku).	(info only, the shelf PIC fine still applies).	（仅供参考，货架负责人罚款仍有效）。
+(jika fitur aktif) setelah disetujui.	(if the feature is on) after approval.	（若功能开启）批准后。
+(nama label kosong)	(label name empty)	（标签姓名为空）
+(paket isi satu jenis, mis. 1 lusin = 12 pcs), bukan kekurangan stok.	(pack of one kind, e.g. 1 dozen = 12 pcs), not a stock shortage.	（单一品种包装，如 1 打 = 12 件），并非库存不足。
+(petakan di Pengaturan).	(map in Settings).	（请在设置中映射）。
+(sebelum retur dicatat)	(before the return was recorded)	（退货登记前）
+(sesudah retur dicatat ✓)	(after the return was recorded ✓)	（退货登记后 ✓）
+(selisih {0}{1})	(difference {0}{1})	（差异 {0}{1}）
+(stok Gudang Besar)	(main warehouse stock)	（大仓库库存）
+({0} label QR)	({0} QR labels)	（{0} 个二维码标签）
++ Tambah PIC	+ Add PIC	+ 添加负责人
++ Tambah SKU	+ Add SKU	+ 添加 SKU
++ {0} pergerakan koreksi	+ {0} correction movements	+ {0} 项更正变动
+, {0} PIC rak diubah	, {0} shelf PICs changed	，{0} 个货架负责人已更改
+, {0} rusak	, {0} damaged	，{0} 件损坏
+0 pesanan baru	0 new orders	0 个新订单
+Akan disimpan ({0})	Will be saved ({0})	将保存（{0}）
+Akun @{0} dibuat	Account @{0} created	账号 @{0} 已创建
+Admin tidak pernah bisa melihat denda orang lain. Halaman Denda (semua orang) hanya untuk owner & orang dengan	Admins can never see other people's fines. The Fines page (everyone) is only for the owner & people with	管理员永远无法查看他人的罚款。“罚款（全员）”页面仅限所有者及拥有以下权限的人员：
+Ada draft otomatis sistem (	There's a system auto draft (	有系统自动草稿（
+Dari data BigSeller	From BigSeller data	来自 BigSeller 数据
+Isi hitungan Anda per pack	Enter your count per pack	按包装填写您的清点数

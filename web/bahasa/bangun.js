@@ -35,5 +35,5 @@ for (const f of fs.readdirSync(path.join(__dirname, "tr")).filter(x => x.endsWit
     out[id] = [en, zh, py];
   }
 }
-fs.writeFileSync(path.join(__dirname, "../dist/bahasa/bm-kamus.json"), JSON.stringify(out));
-console.log("entri", Object.keys(out).length, "dobel", dobel, "salah", salah, "ukuran", fs.statSync(path.join(__dirname, "../dist/bahasa/bm-kamus.json")).size);
+fs.writeFileSync(path.join(__dirname, "bm-kamus.json"), JSON.stringify(out));
+console.log("entri", Object.keys(out).length, "dobel", dobel, "salah", salah, "ukuran", fs.statSync(path.join(__dirname, "bm-kamus.json")).size);

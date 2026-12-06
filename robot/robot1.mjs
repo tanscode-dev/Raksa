@@ -238,19 +238,20 @@ async function ekspor(page) {
   await page.locator("xpath=//a[contains(@class,'ant-calendar-ok-btn')]").first().click();
   await page.waitForTimeout(3500);
 
+  // Des 2026: BigSeller menggabung tombol "Ekspor" menjadi "Impor & Ekspor"; terima keduanya.
   log("Membuka menu Ekspor");
-  const tombolEkspor = page.locator("xpath=(//button[normalize-space()='Ekspor'])[1]");
+  const tombolEkspor = page.locator("xpath=(//button[normalize-space()='Ekspor' or ((contains(normalize-space(),'Ekspor') or contains(normalize-space(),'Export')) and string-length(normalize-space())<30)])[1]");
   await tombolEkspor.hover();
   await page.waitForTimeout(1200);
   await page.evaluate(() => {
-    const b = document.evaluate("(//button[normalize-space()='Ekspor'])[1]", document, null, 9, null).singleNodeValue;
+    const b = document.evaluate("(//button[normalize-space()='Ekspor' or ((contains(normalize-space(),'Ekspor') or contains(normalize-space(),'Export')) and string-length(normalize-space())<30)])[1]", document, null, 9, null).singleNodeValue;
     if (!b) return;
     const t = b.closest(".ant-dropdown-trigger") || b;
     t.dispatchEvent(new MouseEvent("mouseenter"));
     let v = t.__vue__;
     for (let i = 0; v && i < 6; i++) { if (typeof v.setPopupVisible === "function") { v.setPopupVisible(true); return; } v = v.$parent; }
   });
-  const semua = page.locator("xpath=(//span[contains(@class,'dropdown_content')]//*[normalize-space(text())='Ekspor Semua Pesanan'])[last()]");
+  const semua = page.locator("xpath=(//span[contains(@class,'dropdown_content')]//*[normalize-space(text())='Ekspor Semua Pesanan' or normalize-space(text())='Export All Orders'])[last()]");
   await semua.waitFor({ state: "visible", timeout: 20000 });
   await semua.click();
   await page.waitForTimeout(2500);

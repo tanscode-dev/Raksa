@@ -1,0 +1,86 @@
+NPWP dan UMK belum diisi.	NPWP and regional minimum wage (UMK) aren't filled in yet.	NPWP 和地区最低工资（UMK）尚未填写。
+Periksa {0} hari libur & cuti bersama {1}	Check {0} public holidays & collective leave days for {1}	核对 {1} 年的 {0} 个公共假日和集体休假
+Ambil paket {0} dari Raksa	Get {0} parcels from Raksa	从 Raksa 获取 {0} 的包裹
+Paket yang dikirim per hari (data Raksa) diisi otomatis sebagai hasil borongan packer. Bisa diambil ulang kapan saja; tanggal yang sudah diisi manual tidak ditimpa.	Parcels shipped per day (Raksa data) are filled in automatically as packer piecework. You can re-fetch anytime; dates entered manually aren't overwritten.	每日发出的包裹（Raksa 数据）会自动填为打包员计件结果。可随时重新获取；手动填写的日期不会被覆盖。
+Pilih file	Choose file	选择文件
+Simpan baris	Save row	保存此行
+Belum ada catatan di {0} {1}.	No records in {0} {1} yet.	{1} 年 {0} 暂无记录。
+Belum ada catatan di Desember {0}.	No records in December {0} yet.	{0} 年 12 月暂无记录。
+Dihitung dari absensi yang sudah diproses. Hari dipotong = alpa + izin/tidak masuk (hanya skema bulanan potong absen & harian).	Calculated from processed attendance. Deducted days = unexcused absences + leave/absent (only for the monthly-with-absence-deduction and daily schemes).	根据已处理的考勤计算。扣减天数 = 旷工 + 请假/缺勤（仅适用于按月扣缺勤和按日方案）。
+Hanya lembur yang disetujui yang dibayar. Perhitungan sesuai PP 35/2021 (upah sejam = 1/173 upah sebulan).	Only approved overtime is paid. Calculated per PP 35/2021 (hourly wage = 1/173 of monthly wage).	仅支付已批准的加班。按 PP 35/2021 计算（时薪 = 月薪的 1/173）。
+Dicicil {0}× (per bulan)	In {0} instalments (monthly)	分 {0} 期（按月）
+Kasbon dipotong dari gaji bersih (take home pay); gaji kotor & pajak tetap dihitung penuh.	Cash advances are deducted from net pay (take-home pay); gross pay & tax are still calculated in full.	预支款从实发工资中扣除；应发工资和税款仍全额计算。
+6. Review → Setujui. Keuangan mengirim untuk review; Pemilik menyetujui.	6. Review → Approve. Finance submits for review; the owner approves.	6. 审核 → 批准。财务提交审核；所有者批准。
+8. Kunci. Klik ‘Kunci & buat slip’. Slip PDF tersedia di portal karyawan; bisa juga dikirim link-nya lewat WhatsApp.	8. Lock. Click ‘Lock & create payslips’. PDF payslips are available in the employee portal; you can also send the link via WhatsApp.	8. 锁定。点击“锁定并生成工资单”。PDF 工资单可在员工门户查看，也可通过 WhatsApp 发送链接。
+9. Lapor. Laporan → PPh 21 & Coretax: unduh XML BPMP untuk diimpor ke Coretax; Laporan → BPJS dan Jurnal untuk akuntansi.	9. Report. Reports → PPh 21 & Coretax: download the BPMP XML to import into Coretax; Reports → BPJS and Journal for accounting.	9. 申报。报表 → PPh 21 与 Coretax：下载 BPMP XML 导入 Coretax；报表 → BPJS 和凭证用于会计。
+Dibayar tetap tiap bulan tanpa melihat kehadiran; menjadi dasar THR, lembur, dan kompensasi PKWT.	Paid every month regardless of attendance; it's the basis for THR, overtime and PKWT compensation.	每月固定发放，不看出勤；是 THR、加班和 PKWT 补偿的计算基础。
+Jangan membagikan link slip {0} hari ke grup; kirim langsung ke nomor karyawan.	Don't share the {0}-day payslip link in groups; send it directly to the employee's number.	请勿在群里分享 {0} 天有效的工资单链接；请直接发到员工号码。
+Keuangan mengirim untuk review; Pemilik menyetujui.	Finance submits for review; the owner approves.	财务提交审核；所有者批准。
+Klik ‘Kunci & buat slip’. Slip PDF tersedia di portal karyawan; bisa juga dikirim link-nya lewat WhatsApp.	Click ‘Lock & create payslips’. PDF payslips are available in the employee portal; you can also send the link via WhatsApp.	点击“锁定并生成工资单”。PDF 工资单可在员工门户查看，也可通过 WhatsApp 发送链接。
+Laporan → PPh 21 & Coretax: unduh XML BPMP untuk diimpor ke Coretax; Laporan → BPJS dan Jurnal untuk akuntansi.	Reports → PPh 21 & Coretax: download the BPMP XML to import into Coretax; Reports → BPJS and Journal for accounting.	报表 → PPh 21 与 Coretax：下载 BPMP XML 导入 Coretax；报表 → BPJS 和凭证用于会计。
+NIK, NPWP, dan rekening disimpan terenkripsi; menampilkan nilai lengkap tercatat di Log Audit.	NIK, NPWP and bank accounts are stored encrypted; showing the full value is recorded in the Audit Log.	NIK、NPWP 和银行账户加密保存；查看完整值会记录在审计日志中。
+Saat membuat payroll, centang ‘Sertakan THR’, isi tanggal hari raya & agama. ≥12 bulan = 1× (gaji pokok + tunjangan tetap), 1–12 bulan = prorata.	When creating payroll, tick ‘Include THR’ and fill in the holiday date & religion. ≥12 months = 1× (base salary + fixed allowances), 1–12 months = pro rata.	创建工资时勾选“包含 THR”，填写节日日期和宗教。满 12 个月 = 1 倍（基本工资 + 固定津贴），1–12 个月按比例。
+THR. Saat membuat payroll, centang ‘Sertakan THR’, isi tanggal hari raya & agama. ≥12 bulan = 1× (gaji pokok + tunjangan tetap), 1–12 bulan = prorata.	THR. When creating payroll, tick ‘Include THR’ and fill in the holiday date & religion. ≥12 months = 1× (base salary + fixed allowances), 1–12 months = pro rata.	THR。创建工资时勾选“包含 THR”，填写节日日期和宗教。满 12 个月 = 1 倍（基本工资 + 固定津贴），1–12 个月按比例。
+{0} denda aktif · {1}	{0} active fines · {1}	{0} 笔有效罚款 · {1}
+{0} nama punya denda aktif tapi belum dipasangkan: {1}.	{0} names have active fines but aren't matched yet: {1}.	{0} 个名字有有效罚款但尚未匹配：{1}。
+Potongan per hari = (gaji pokok + tunjangan tetap) ÷ pembagi.	Deduction per day = (base salary + fixed allowances) ÷ divisor.	每日扣款 = （基本工资 + 固定津贴）÷ 除数。
+Tidak didenda (setengah hari bila kerja < ½ shift)	No fine (half day if working < ½ shift)	不罚款（工作不足半个班次按半天计）
+Untuk 'Per menit'. Kosong/0 = proporsional upah sejam (gaji ÷ 173 ÷ 60).	For 'Per minute'. Empty/0 = proportional to hourly wage (salary ÷ 173 ÷ 60).	用于“按分钟”。留空/0 = 按时薪比例（工资 ÷ 173 ÷ 60）。
+{0} toko · invoice {1} · {2} paket {3} {4} ({5})	{0} stores · invoice {1} · {2} parcels in {3} {4} ({5})	{0} 家店铺 · 发票 {1} · {4} 年 {3} {2} 个包裹（{5}）
+{0} toko · invoice {1} · {2} paket Desember {3} ({4})	{0} stores · invoice {1} · {2} parcels in December {3} ({4})	{0} 家店铺 · 发票 {1} · {3} 年 12 月 {2} 个包裹（{4}）
+Satu pengaturan untuk semua aplikasi: toko, pembelian, karyawan, pajak & nomor invoice per CV/PT · {0}	One setting for all apps: stores, purchases, employees, tax & invoice numbers per CV/PT · {0}	一处设置，所有应用通用：按 CV/PT 管理店铺、采购、员工、税务和发票编号 · {0}
+• Raksa — pesanan diberi tanda badan usaha dari tokonya; gudang tetap satu.	• Raksa — orders are tagged with the legal entity of their store; there's still one warehouse.	• Raksa — 订单按店铺标记所属法人主体；仓库仍只有一个。
+• Seller Fintech — laporan per badan usaha; toko & pembelian ikut badan usahanya; PPh Final, PPN & PTKP memakai pajak tiap badan usaha.	• Seller Fintech — reports per legal entity; stores & purchases follow their entity; final income tax, VAT & PTKP use each entity's tax settings.	• Seller Fintech — 按法人主体出报表；店铺和采购归属各自主体；最终所得税、增值税和 PTKP 按各主体税务设置。
+Belum ada hitungan tersimpan.	No saved counts yet.	暂无已保存的清点。
+Belum diatur. Riwayat dan foto hanya tersimpan di perangkat ini.	Not set up. History and photos are only saved on this device.	尚未设置。记录和照片仅保存在本设备上。
+Berat per pcs untuk cek berat (g)	Weight per piece for weight check (g)	每件重量，用于称重核对（克）
+Cetak langsung setiap selesai simpan	Print right after each save	每次保存后立即打印
+Cincin hari ini	Rings today	今日戒指
+Cocok untuk printer thermal: label keluar satu per satu tiap pack disimpan.	Good for thermal printers: one label prints each time a pack is saved.	适合热敏打印机：每保存一包就打印一张标签。
+Di laptop (Chrome/Edge): pilih folder di dalam Google Drive (aplikasi Google Drive untuk desktop). Setiap simpan, foto JPG dan baris di riwayat-hitung.csv ditulis ke folder itu dan ikut tersinkron ke Drive.	On a laptop (Chrome/Edge): choose a folder inside Google Drive (Google Drive for desktop). On each save, the JPG photo and a row in riwayat-hitung.csv are written to that folder and synced to Drive.	在电脑上（Chrome/Edge）：选择 Google Drive 中的文件夹（桌面版 Google Drive）。每次保存时，JPG 照片和 riwayat-hitung.csv 中的一行会写入该文件夹并同步到 Drive。
+Dipakai saat berat total pack diisi di layar cek. Kosongkan untuk mematikan cek berat.	Used when the pack's total weight is entered on the check screen. Leave empty to turn off the weight check.	在核对页填写整包总重时使用。留空即关闭称重核对。
+Hapus area	Clear area	清除区域
+Kamera belum aktif	Camera not active	相机未开启
+Ketik nama SKU, pilih warna cincin, isi nama petugas.	Type the SKU name, choose the ring colour, enter the staff name.	输入 SKU 名称，选择戒指颜色，填写操作员姓名。
+Ketuk penanda untuk membatalkan. Ketuk cincin yang terlewat untuk menambah.	Tap a marker to remove it. Tap a missed ring to add it.	点击标记可取消。点击漏掉的戒指可添加。
+Label belum cetak	Label not printed	标签未打印
+Label sudah tercetak dengan benar?	Did the label print correctly?	标签打印正确吗？
+Mulai dari kotak ke-	Start from box no.	从第几格开始
+Naikkan jika ada cincin yang terlewat. Turunkan jika benda lain ikut terhitung.	Raise it if rings are missed. Lower it if other objects get counted.	有戒指漏数时调高；有其他物品被计入时调低。
+Pack hari ini	Packs today	今日包数
+Pilih folder	Choose folder	选择文件夹
+Pilih label yang mau dicetak	Choose labels to print	选择要打印的标签
+Saat tombol hijau (hitungan stabil, tanpa tanda merah), tekan untuk foto, cek, lalu simpan. Label masuk antrian cetak.	When the button is green (count stable, no red marks), tap to take a photo, check, then save. The label goes to the print queue.	按钮变绿时（计数稳定、无红色标记），点击拍照、核对后保存。标签进入打印队列。
+Simpan & buat label	Save & create label	保存并生成标签
+Tebar cincin tanpa menumpuk di alas, foto dari dekat.	Spread the rings on the mat without stacking, photograph up close.	将戒指平铺在垫子上不要叠放，近距离拍照。
+Untuk lembar yang sudah terpakai sebagian, isi nomor kotak kosong pertama (urut dari kiri atas). Label menunggu di antrian sampai Anda cetak, jadi satu lembar bisa diisi dari banyak hitungan.	For a partly used sheet, enter the first empty box number (counting from the top left). Labels wait in the queue until you print, so one sheet can be filled from many counts.	对于已部分使用的标签纸，填写第一个空格编号（从左上角开始数）。标签会在队列中等待打印，因此一张纸可容纳多次清点的标签。
+Warna cincin yang dihitung	Colour of rings being counted	所清点戒指的颜色
+Yang dideteksi	Detected	已识别
+Hitung Barang	Item Counter	货品计数
+{0} · Admin Gudang · {1}	{0} · Warehouse admin · {1}	{0} · 仓库管理员 · {1}
+Harga {0} naik {1} (dari {2} menjadi {3} per satuan)	{0} price up {1} (from {2} to {3} per unit)	{0} 价格上涨 {1}（从 {2} 涨到每单位 {3}）
+Harga {0} turun {1} (dari {2} menjadi {3} per satuan)	{0} price down {1} (from {2} to {3} per unit)	{0} 价格下降 {1}（从 {2} 降到每单位 {3}）
+Peringatan harga & qty	Price & quantity alerts	价格与数量提醒
+Tandai semua sudah dibaca	Mark all as read	全部标为已读
+{0} denda · punya akun Raksa	{0} fines · has a Raksa account	{0} 笔罚款 · 有 Raksa 账号
+Database utama karyawan untuk semua aplikasi (sumber: PayrollKu) · {0}	Main employee database for all apps (source: PayrollKu) · {0}	所有应用通用的员工主数据库（来源：PayrollKu）· {0}
+denda	fines	罚款
+Harga jual Raksa · modal Seller	Raksa selling price · Seller cost	Raksa 售价 · Seller 成本
+RAK {0}	SHELF {0}	货架 {0}
+RAK {0} · jual {1}	SHELF {0} · sells at {1}	货架 {0} · 售价 {1}
+Satu daftar produk untuk Raksa, Invoice Manager & Seller Fintech · {0}	One product list for Raksa, Invoice Manager & Seller Fintech · {0}	Raksa、Invoice Manager 和 Seller Fintech 共用一份商品清单 · {0}
+baris	rows	行
+{0} menu · {1} tindakan · {2}	{0} menus · {1} actions · {2}	{0} 个菜单 · {1} 个操作 · {2}
+Data sensitif: {0}	Sensitive data: {0}	敏感数据：{0}
+{0} · Satu sub-akun bisa dipakai untuk semua aplikasi. Pilih aksesnya per aplikasi.	{0} · One sub-account works for all apps. Choose its access per app.	{0} · 一个子账号可用于所有应用，请按应用分别选择权限。
+Seller · Lihat laporan	Seller · View reports	Seller · 查看报表
+{0}% dari penjualan neto	{0}% of net sales	占净销售额的 {0}%
+{0} sudah jadi pengurang	{0} already deducted	{0} 已作为扣减项
+Semua toko ▾	All stores ▾	全部店铺 ▾
+Shopee, TikTok Shop, dan Lazada dibukukan bersama — piutang tiap platform berdiri sendiri supaya saldo penjualnya tetap bisa dicocokkan, sedangkan laba ruginya menyatu.	Shopee, TikTok Shop and Lazada are booked together — each platform's receivable stays separate so its seller balance can still be reconciled, while profit and loss is combined.	Shopee、TikTok Shop 和 Lazada 合并记账 — 各平台应收款单独核算，以便核对卖家余额，损益则合并计算。
+Lihat harga modal / HPP	View cost price / COGS	查看成本价／销货成本
+Lihat nominal uang di laporan keuangan	View amounts in financial reports	查看财务报表中的金额
+Lihat harga pembelian supplier	View supplier purchase prices	查看供应商采购价
+Lihat data pribadi karyawan lengkap	View full employee personal data	查看完整员工个人资料
+Lihat gaji	View salaries	查看工资
+Unduh / ekspor data ke Excel	Download / export data to Excel	下载／导出数据到 Excel

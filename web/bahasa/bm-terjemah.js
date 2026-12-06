@@ -59,7 +59,20 @@
     }
     return null;
   }
-  function isi(t, a) { return String(t).replace(/\{(\d)\}/g, function (_, i) { var x = a[+i]; if (x == null) return ""; var r = cari(x); return r ? (ZH ? r.v[1] : r.v[0]) : x; }); }
+  // argumen berupa daftar ("Lihat gaji, Unduh data" / "A · B" / "Raksa: Karyawan") diterjemahkan per bagian bila semua bagiannya dikenal
+  function tArg(x, d) {
+    var r = cari(x); if (r) return ZH ? isi(r.v[1], r.a) : isi(r.v[0], r.a);
+    if ((d || 0) > 3) return null;
+    var SEP = [" · ", ", ", ": "];
+    for (var s = 0; s < SEP.length; s++) {
+      var bag = x.split(SEP[s]); if (bag.length < 2) continue;
+      var hasil = [], ok = true;
+      for (var b = 0; b < bag.length && ok; b++) { var y = bag[b].trim(); if (!/[A-Za-z]{2}/.test(y) || !KATA_ID.test(y)) { var z = cari(y); hasil.push(z ? (ZH ? isi(z.v[1], z.a) : isi(z.v[0], z.a)) : y); continue; } var tr = tArg(y, (d || 0) + 1); if (tr == null) ok = false; else hasil.push(tr); }
+      if (ok) return hasil.join(ZH ? (SEP[s] === ", " ? "、" : SEP[s] === ": " ? "：" : SEP[s]) : SEP[s]);
+    }
+    return null;
+  }
+  function isi(t, a) { return String(t).replace(/\{(\d)\}/g, function (_, i) { var x = a[+i]; if (x == null) return ""; var r = tArg(x); return r != null ? r : x; }); }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
   function rubi(hanzi, py) {
     var suku = py ? String(py).trim().split(/\s+/) : [], i = 0, out = "", buf = "";

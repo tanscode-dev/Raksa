@@ -54,7 +54,7 @@
       if (p.awal && n.slice(0, p.awal.length) !== p.awal) continue;
       var x = n.match(p.re);
       // pola yang diawali {n} (mis. "{0} karyawan") hanya untuk angka, supaya "Data karyawan" tidak ikut tertangkap
-      if (x && !p.awal && p.urut.length === 1 && !/\d/.test(x[1])) continue;
+      if (x && !p.awal && p.urut.length === 1 && !/\d/.test(x[1]) && n.length - x[1].length < 25) continue;
       if (x) { var a = []; for (var j = 0; j < p.urut.length; j++) a[p.urut[j]] = x[j + 1].trim(); return { v: p.v, a: a }; }
     }
     return null;

@@ -78,6 +78,7 @@ async function mulai() {
   }
   const { data: { session } } = await sb.auth.getSession();
   if (!session) { $app.innerHTML = `<div class="so-kosong"><h2>Stock Opname</h2><p>Silakan masuk Business Manager dulu.</p><p><a class="so-btn so-utama" href="/login?next=/raksa/so/">Masuk</a></p></div>`; return; }
+  S.uid = session.user && session.user.id;
   S.akses = await rpc("so_akses").catch(() => null);
   if (!S.akses) { $app.innerHTML = `<div class="so-kosong"><h2>Stock Opname</h2><p>Akun ini belum punya hak <b>Stock Opname</b>. Minta pemilik mencentang Stock Opname (Input hitungan / Atur sesi / Otorisasi) di Business Manager → Pengguna &amp; Akses.</p></div>`; return; }
   tampil();
@@ -107,7 +108,7 @@ function jadwal(ms) {
 
 // ------------------------------------------------------------------ daftar sesi
 async function daftarSesi() {
-  const { data, error } = await sb.from("so_sesi").select("id,nomor,judul,status,dibuat,dibuat_nama,diubah").order("dibuat", { ascending: false }).limit(100);
+  const { data, error } = await sb.from("so_sesi").select("id,nomor,judul,status,dibuat,dibuat_nama,dibuat_oleh,diubah").order("dibuat", { ascending: false }).limit(100);
   if (error) { $app.innerHTML = `<div class="so-kosong">${esc(error.message)}</div>`; return; }
   let jumlah = {};
   if (bolehAtur() && data.length) {
@@ -119,10 +120,16 @@ async function daftarSesi() {
     <div class="so-kepala"><div><h1>Stock Opname</h1><p class="so-redup">Hitung stok fisik per SKU, cocokkan dengan BigSeller, lalu robot menyamakan stok BigSeller setelah diotorisasi pemilik.</p></div>
       <button class="so-btn so-utama" data-act="baru">+ Sesi SO baru</button></div>
     ${!data.length ? `<div class="so-kosong"><p>Belum ada sesi SO.</p><p class="so-redup">Mulai dengan <b>Sesi SO baru</b>, lalu pilih SKU yang mau dihitung.</p></div>` : `
-    <div class="so-kartu"><table class="so-tabel"><thead><tr><th>Nomor</th><th>Judul</th><th>Status</th>${bolehAtur() ? `<th class="k">SKU</th>` : ""}<th>Dibuat</th></tr></thead><tbody>
-      ${data.map((s) => `<tr class="so-klik" data-buka="${s.id}"><td class="mono">${esc(s.nomor)}</td><td>${esc(s.judul || "–")}</td><td>${chip(s.status)}</td>${bolehAtur() ? `<td class="k">${angka(jumlah[s.id] || 0)}</td>` : ""}<td class="so-redup">${wib(s.dibuat)}<br>${esc(s.dibuat_nama || "")}</td></tr>`).join("")}
+    <div class="so-kartu"><table class="so-tabel"><thead><tr><th>Nomor</th><th>Judul</th><th>Status</th>${bolehAtur() ? `<th class="k">SKU</th>` : ""}<th>Dibuat</th><th></th></tr></thead><tbody>
+      ${data.map((s) => `<tr class="so-klik" data-buka="${s.id}"><td class="mono">${esc(s.nomor)}</td><td>${esc(s.judul || "–")}</td><td>${chip(s.status)}</td>${bolehAtur() ? `<td class="k">${angka(jumlah[s.id] || 0)}</td>` : ""}<td class="so-redup">${wib(s.dibuat)}<br>${esc(s.dibuat_nama || "")}</td><td class="k">${s.status === "DRAF" && (bolehAtur() || s.dibuat_oleh === S.uid) ? `<button class="so-hapus-draf" data-hapus-draf="${s.id}" title="Hapus draf" aria-label="Hapus draf ${esc(s.nomor)}"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6M10 11v6M14 11v6"/></svg></button>` : ""}</td></tr>`).join("")}
     </tbody></table></div>`}`;
   $app.querySelectorAll("[data-buka]").forEach((tr) => tr.addEventListener("click", () => { location.hash = `#/s/${tr.dataset.buka}${aktifHitung(data.find((s) => s.id === tr.dataset.buka))}`; }));
+  $app.querySelectorAll("[data-hapus-draf]").forEach((b) => b.addEventListener("click", async (e) => {
+    e.stopPropagation();
+    const s = data.find((x) => x.id === b.dataset.hapusDraf);
+    if (!s || !(await konfirmasi("Hapus draf SO?", `<p><b>${esc(s.nomor)}</b>${jumlah[s.id] ? ` (${angka(jumlah[s.id])} SKU)` : ""} akan dihapus. Stok BigSeller tidak berubah.</p>`, "Hapus draf", true))) return;
+    if (await aman(() => rpc("so_hapus_draf", { p_sesi: s.id }), "Draf dihapus") !== undefined) tampil();
+  }));
   $app.querySelector('[data-act="baru"]')?.addEventListener("click", async () => {
     const id = await aman(() => rpc("so_buat", { p_judul: "" }));
     if (id) location.hash = `#/s/${id}`;

@@ -1,0 +1,16 @@
+Ekspor Excel	Export to Excel	导出 Excel
+Excel diunduh	Excel downloaded	Excel 已下载
+Jumlah di rak	Qty on shelf	货架数量
+Jumlah di gudang	Qty in warehouse	仓库数量
+Lokasi rak	Shelf location	货架位置
+Rak baru?	New shelf?	新货架？
+Ya, simpan	Yes, save	是，保存
+Lokasi rak jangan dikosongkan	Shelf location cannot be empty	货架位置不能为空
+Pastikan penulisannya benar.	Make sure it is spelled correctly.	请确认书写正确。
+belum pernah dipakai SKU lain.	has not been used by any other SKU yet.	尚未被其他 SKU 使用。
+Gagal membuat Excel:	Failed to create Excel:	生成 Excel 失败：
+Median harga pesanan 30 hari	30-day median order price	30 天订单价格中位数
+Harga master (belum ada di pesanan)	Master price (no orders yet)	主数据价格（尚无订单）
+Pilih nama karyawan penghitung label (tidak boleh tanpa nama)	Choose the employee who counted the label (a name is required)	请选择标签清点员工（必须填写姓名）
+Jumlah beda dengan label: pilih nama karyawan penghitung yang tertulis di label	Quantity differs from the label: choose the employee named on the label as counter	数量与标签不符：请选择标签上写的清点员工
+dikunci saat dipotong	locked when deducted	扣款时已锁定

@@ -1,6 +1,7 @@
 // Stock Opname (SO) — Business Manager. Halaman terpisah, dibuka di /raksa/so/ (alamat Business Manager).
 // Data di tabel so_* (Supabase Business Manager), semua perubahan lewat RPC so_*. Robot SO (GitHub) mengurus BigSeller.
 import { createClient } from "@supabase/supabase-js";
+import { buatXlsx, unduh } from "./xlsx.js";
 
 const SB_URL = "https://huewrdenasnocclygtwv.supabase.co";
 const SB_KEY = "sb_publishable_Z3O0eB9HC7meiIcgyb7qlg_tbt6V8d5";
@@ -79,6 +80,7 @@ async function mulai() {
   const { data: { session } } = await sb.auth.getSession();
   if (!session) { $app.innerHTML = `<div class="so-kosong"><h2>Stock Opname</h2><p>Silakan masuk Business Manager dulu.</p><p><a class="so-btn so-utama" href="/login?next=/raksa/so/">Masuk</a></p></div>`; return; }
   S.uid = session.user && session.user.id;
+  { const m = (session.user && session.user.user_metadata) || {}; S.nama = m.nama || m.full_name || m.name || (session.user && session.user.email) || ""; }
   S.akses = await rpc("so_akses").catch(() => null);
   if (!S.akses) { $app.innerHTML = `<div class="so-kosong"><h2>Stock Opname</h2><p>Akun ini belum punya hak <b>Stock Opname</b>. Minta pemilik mencentang Stock Opname (Input hitungan / Atur sesi / Otorisasi) di Business Manager → Pengguna &amp; Akses.</p></div>`; return; }
   tampil();
@@ -225,7 +227,8 @@ async function halamanSesi(id) {
     <div class="so-kepala"><div><h1><span class="mono">${esc(sesi.nomor)}</span> ${chip(st)}</h1>
       <div class="so-baris"><input class="so-in so-judul" id="judul" value="${esc(sesi.judul || "")}" placeholder="Judul / area (mis. Rak 06 cincin gold)" ${st === "DRAF" ? "" : "disabled"}>
       <span class="so-redup">Dibuat ${wib(sesi.dibuat)} · ${esc(sesi.dibuat_nama || "")}</span></div></div>
-      ${owner() && ["DRAF", "MENGHITUNG", "REVIEW"].includes(st) ? `<button class="so-btn so-bahaya-garis" data-act="batal">Batalkan sesi</button>` : ""}</div>
+      <div class="so-baris">${st !== "DRAF" && items.length ? `<button class="so-btn" data-act="ekspor">Ekspor Excel</button>` : ""}
+      ${owner() && ["DRAF", "MENGHITUNG", "REVIEW"].includes(st) ? `<button class="so-btn so-bahaya-garis" data-act="batal">Batalkan sesi</button>` : ""}</div></div>
     ${st !== "BATAL" ? langkah(st) : ""}
     ${sesi.galat ? `<div class="so-kartu bad"><b>Perlu perhatian:</b> ${esc(sesi.galat)}</div>` : ""}
     <div id="robot">${panelRobot(robot, sesi)}</div>
@@ -326,13 +329,13 @@ function bagianReview(sesi, items, bisaAksi) {
         const besar = Math.abs(sel) >= batas || Math.abs(selG || 0) >= batas;
         return `<tr data-beda="${sel !== 0 || (selG || 0) !== 0 ? 1 : 0}" data-besar="${besar ? 1 : 0}" class="${besar && (sel || selG) ? "so-merah" : ""}">
         ${bisaAksi ? `<td><input type="checkbox" class="pilih" value="${i.id}"></td>` : ""}
-        <td><div class="mono">${esc(i.sku)}</div><div class="so-redup so-nama">${esc(i.nama || "")}</div>${i.catatan ? `<div class="so-redup">📝 ${esc(i.catatan)}</div>` : ""}</td>
+        <td><div class="mono">${esc(i.sku)}</div><div class="so-redup so-nama">${esc(i.nama || "")}</div>${i.rak_awal != null ? `<div class="so-redup">Rak ${esc(i.rak_awal || "(kosong)")} → <b>${esc(i.rak || "")}</b> · ${esc(i.rak_ubah_oleh || "")}</div>` : ""}${i.catatan ? `<div class="so-redup">📝 ${esc(i.catatan)}</div>` : ""}</td>
         <td class="k">${angka(sis)}${i.snap_tunda ? `<div class="so-redup">Raksa ${tanda(i.snap_tunda)}</div>` : ""}</td>
         <td class="k">${angka(i.hitung_rak)}</td><td class="k">${i.sku_gudang ? angka(i.hitung_gudang) : "–"}</td><td class="k"><b>${angka(C)}</b></td>
         <td class="k"><b class="${sel > 0 ? "ok" : sel < 0 ? "bad" : ""}">${tanda(sel)}</b></td>
         <td class="k">${i.sku_gudang ? (i.g_ada_di_bs ? `${angka(sisG)} → ${angka(i.hitung_gudang)} <b class="${selG > 0 ? "ok" : selG < 0 ? "bad" : ""}">(${tanda(selG)})</b>` : `<span class="so-redup">tidak ada di BigSeller</span>`) : "–"}</td>
         <td class="k">${rp(nilai)}</td>
-        <td class="so-redup">${esc(i.hitung_oleh || "")}${i.hitung_ke > 1 ? ` · hitung ke-${i.hitung_ke}` : ""}${(i.riwayat || []).length > 1 ? `<div>${i.riwayat.map((h) => `#${h.ke}: ${angka(h.rak)}${i.sku_gudang ? "+" + angka(h.gudang) : ""}`).join(" · ")}</div>` : ""}</td></tr>`; }).join("")}
+        <td class="so-redup">${esc(i.hitung_oleh || "")}${i.hitung_ke > 1 ? ` · hitung ke-${i.hitung_ke}` : ""}${(i.riwayat || []).length > 1 ? `<div>${i.riwayat.map((h) => `#${h.ke}: ${angka(h.rak)}${i.sku_gudang ? "+" + angka(h.gudang) : ""} (${esc(h.oleh || "")})`).join(" · ")}</div>` : ""}</td></tr>`; }).join("")}
     </tbody></table></div>
     ${bisaAksi ? `<div class="so-baris so-aksi">
       <input class="so-in" id="cat-ulang" placeholder="Catatan untuk penghitung (opsional)">
@@ -356,6 +359,39 @@ function bagianHasil(sesi, items) {
       <td>${i.cek_ok == null ? `<span class="so-redup">–</span>` : i.cek_ok ? `<span class="so-chip ok">cocok</span>` : `<span class="so-chip bad">${esc(i.cek_pesan || "beda")}</span>`}</td></tr>`; }).join("")}
   </tbody></table></div></div>
   ${bagianReview(sesi, items, false)}`;
+}
+
+function eksporExcel(sesi, items) {
+  const tgl = (v) => (v ? wib(v).replace(" WIB", "") : "");
+  const n = (v) => (v == null || v === "" ? "" : Number(v));
+  const maxKe = Math.max(1, ...items.map((i) => (i.riwayat || []).length));
+  const kepala = ["SKU", "SKU Gudang", "Rak sebelum SO", "Rak sekarang", "Rak diubah oleh", "Stok sistem", "Hitung rak", "Hitung gudang", "Total hitung", "Selisih",
+    "Modal/pcs", "Nilai selisih", "Gudang: sistem", "Gudang: selisih", "Hitung ke-", "Hitungan dipakai, diinput oleh", "Waktu input"];
+  for (let k = 1; k <= maxKe; k++) kepala.push(`Hitung ${k}`, `Hitung ${k}: oleh & waktu`);
+  kepala.push("Penyesuaian dikirim", "Penyesuaian gudang", "BigSeller setelah SO", "Cek BigSeller", "Catatan");
+  const hasil = [kepala];
+  for (const i of items) {
+    const dihitung = i.nol_ok && i.hitung_ke > 0, h = hitungBaris(i);
+    const r = [i.sku, i.sku_gudang || "", i.rak_awal != null ? i.rak_awal : i.rak || "", i.rak || "", i.rak_ubah_oleh ? `${i.rak_ubah_oleh} · ${tgl(i.rak_ubah_pada)}` : "",
+      i.nol_ok ? h.sis : "", dihitung ? n(i.hitung_rak) : "", dihitung && i.sku_gudang ? n(i.hitung_gudang) : "", dihitung ? h.C : "", dihitung ? h.sel : "",
+      n(i.modal), dihitung ? Math.round(h.nilai) : "", i.sku_gudang && i.g_ada_di_bs ? h.sisG : "", dihitung && h.selG != null ? h.selG : "",
+      dihitung ? i.hitung_ke : "", dihitung ? i.hitung_oleh || "" : "", dihitung ? tgl(i.hitung_pada) : ""];
+    const riw = i.riwayat || [];
+    for (let k = 0; k < maxKe; k++) { const x = riw[k]; r.push(x ? (x.rak || 0) + (x.gudang || 0) : "", x ? `${x.oleh || ""} · ${tgl(x.pada)}${i.sku_gudang ? ` · rak ${x.rak ?? 0} + gudang ${x.gudang ?? 0}` : ""}` : ""); }
+    r.push(n(i.kirim_delta), i.sku_gudang ? n(i.kirim_g_delta) : "", n(i.akhir_tersedia), i.cek_ok == null ? "" : i.cek_ok ? "cocok" : i.cek_pesan || "beda",
+      [!i.nol_ok ? `Tidak dihitung: ${i.nol_pesan || "belum dikunci"}` : "", i.minta_ulang ? "Diminta hitung ulang" : "", i.catatan || ""].filter(Boolean).join(" · "));
+    hasil.push(r);
+  }
+  const riwayat = [["SKU", "Hitung ke-", "Jumlah rak", "Jumlah gudang", "Total", "Lokasi rak saat dihitung", "Diinput oleh (akun)", "Waktu input"]];
+  for (const i of items) for (const x of i.riwayat || []) riwayat.push([i.sku, x.ke, n(x.rak), i.sku_gudang ? n(x.gudang) : "", (x.rak || 0) + (x.gudang || 0), x.lokasi || "", x.oleh || "", tgl(x.pada)]);
+  const info = [["Keterangan", "Isi"], ["Nomor SO", sesi.nomor], ["Judul", sesi.judul || ""], ["Status", (STATUS[sesi.status] || [sesi.status])[0]],
+    ["Dibuat", `${tgl(sesi.dibuat)} · ${sesi.dibuat_nama || ""}`], ["Stok dikunci", tgl(sesi.dikunci_pada)], ["Paket diambil", sesi.paket_beres_pada ? `${tgl(sesi.paket_beres_pada)} · ${sesi.paket_beres_oleh || ""}` : ""],
+    ["Diotorisasi", sesi.disetujui_pada ? `${tgl(sesi.disetujui_pada)} · ${sesi.disetujui_nama || ""}` : ""], ["Selesai", tgl(sesi.selesai_pada)],
+    ["Jumlah SKU", items.length], ["SKU ada selisih", items.filter((i) => i.nol_ok && i.hitung_ke > 0).map(hitungBaris).filter((h) => h.sel !== 0 || (h.selG || 0) !== 0).length],
+    ["Rak diubah", items.filter((i) => i.rak_awal != null).length], ["Diekspor", `${tgl(new Date())} · ${S.nama || ""}`],
+    ["Stok sistem", "Stok Tersedia BigSeller saat dikunci + pergerakan Raksa yang belum terkirim"]];
+  unduh(buatXlsx([{ nama: "Hasil SO", baris: hasil }, { nama: "Riwayat hitung", baris: riwayat }, { nama: "Info sesi", baris: info }]), `${sesi.nomor}${sesi.judul ? " " + sesi.judul.replace(/[\\/:*?"<>|]/g, "-").slice(0, 40) : ""}.xlsx`);
+  toast("Excel diunduh");
 }
 
 function pasangSesi(sesi, items) {
@@ -408,6 +444,7 @@ function pasangSesi(sesi, items) {
     if (await aman(() => rpc("so_setujui", { p_sesi: id }), "Robot diminta mengirim ke BigSeller")) tampil();
   });
   on("kirim-ulang", async () => { if (await aman(() => rpc("so_kirim_ulang", { p_sesi: id }), "Robot diminta mengirim/cek ulang")) tampil(); });
+  on("ekspor", () => { try { eksporExcel(sesi, items); } catch (e) { toast("Gagal membuat Excel: " + (e.message || e), true); } });
   on("batal", async () => {
     const adaNol = items.some((i) => i.nol_qty > 0);
     if (!(await konfirmasi("Batalkan sesi SO?", adaNol ? `<p>Stok yang tadi dinolkan akan <b>dikembalikan</b> robot ke BigSeller (sebesar stok sebelum dikunci). Hasil hitung tidak dipakai.</p>` : `<p>Sesi ditutup tanpa mengubah BigSeller.</p>`, "Batalkan sesi", true))) return;
@@ -496,6 +533,7 @@ async function halamanHitung(id) {
   }
   const robot = await rpc("so_robot_status", { p_sesi: id }).catch(() => null);
   const rows = await rpc("so_daftar_hitung", { p_sesi: id }).catch((e) => { toast(e.message, true); return []; });
+  if (!S.rakList) S.rakList = await rpc("so_daftar_rak").catch(() => []);
   const filter = sessionStorage.getItem("so-filter") || "belum";
   const cari = sessionStorage.getItem("so-cari") || "";
   const tampilRows = rows.filter((r) => (filter === "semua" || (filter === "belum" ? !r.sudah : r.sudah)) &&
@@ -516,13 +554,15 @@ async function halamanHitung(id) {
       ${["belum", "sudah", "semua"].map((f) => `<button class="so-btn so-kecil ${filter === f ? "so-aktif" : ""}" data-f="${f}">${{ belum: "Belum", sudah: "Sudah", semua: "Semua" }[f]}</button>`).join("")}
     </div>
     <div class="so-daftar-hitung">
+      <datalist id="so-rak-list">${(S.rakList || []).map((x) => `<option value="${esc(x)}">`).join("")}</datalist>
       ${tampilRows.map((r) => `<div class="so-kartu so-item ${r.sudah ? "sudah" : ""} ${r.minta_ulang ? "ulang" : ""}" data-id="${r.id}">
         ${r.foto ? `<img class="so-foto" loading="lazy" src="${esc(r.foto)}" alt="">` : `<div class="so-foto"></div>`}
         <div class="so-info"><div class="mono so-sku">${esc(r.sku)}</div><div class="so-redup so-nama">${esc(r.nama || "")}</div>
-          <div class="so-redup">Rak: ${esc(r.rak || "–")}${r.minta_ulang ? ` · <span class="so-chip warn">hitung ulang</span>` : r.sudah ? ` · <span class="so-chip ok">sudah</span>` : ""}</div></div>
+          <div class="so-redup">Rak: <span class="so-rak-nm">${esc(r.rak || "–")}</span>${r.minta_ulang ? ` · <span class="so-chip warn">hitung ulang</span>` : r.sudah ? ` · <span class="so-chip ok">sudah</span>` : ""}</div></div>
         <div class="so-isian">
-          <label>Rak<input class="so-in so-angka" type="number" inputmode="numeric" min="0" data-k="rak" value="${r.rak_saya ?? ""}" ${kunciInput ? "disabled" : ""}></label>
-          ${r.sku_gudang ? `<label>Gudang<input class="so-in so-angka" type="number" inputmode="numeric" min="0" data-k="gudang" value="${r.gudang_saya ?? ""}" ${kunciInput ? "disabled" : ""}></label>` : ""}
+          <label>Jumlah di rak<input class="so-in so-angka" type="number" inputmode="numeric" min="0" data-k="rak" value="${r.rak_saya ?? ""}" ${kunciInput ? "disabled" : ""}></label>
+          ${r.sku_gudang ? `<label>Jumlah di gudang<input class="so-in so-angka" type="number" inputmode="numeric" min="0" data-k="gudang" value="${r.gudang_saya ?? ""}" ${kunciInput ? "disabled" : ""}></label>` : ""}
+          <label>Lokasi rak<input class="so-in so-lokasi" list="so-rak-list" autocomplete="off" data-k="lokasi" data-awal="${esc(r.rak || "")}" value="${esc(r.rak || "")}" placeholder="mis. RAK 04-D" ${kunciInput ? "disabled" : ""}></label>
           <button class="so-btn so-utama" data-simpan ${kunciInput ? "disabled" : ""}>${r.sudah ? "Ubah" : "Simpan"}</button>
         </div></div>`).join("") || `<div class="so-kosong">${filter === "belum" && rows.length ? "Semua SKU sudah dihitung 🎉" : "Tidak ada SKU."}</div>`}
     </div>`;
@@ -540,8 +580,13 @@ async function halamanHitung(id) {
       const rak = el.querySelector('[data-k="rak"]').value, gd = el.querySelector('[data-k="gudang"]');
       if (rak === "" || (gd && gd.value === "")) return toast(gd ? "Isi jumlah rak dan gudang (boleh 0)" : "Isi jumlah di rak (boleh 0)", true);
       const btn = el.querySelector("[data-simpan]"); btn.disabled = true;
-      const r = await aman(() => rpc("so_input", { p_item: el.dataset.id, p_rak: Number(rak), p_gudang: gd ? Number(gd.value) : 0 }));
+      const lk = el.querySelector('[data-k="lokasi"]'), lokasi = lk ? lk.value.trim().toUpperCase().replace(/\s+/g, " ") : "";
+      const ubahRak = lk && lokasi && lokasi !== String(lk.dataset.awal || "").toUpperCase();
+      if (lk && !lokasi && lk.dataset.awal) return toast("Lokasi rak jangan dikosongkan", true);
+      if (ubahRak && !(S.rakList || []).includes(lokasi) && !(await konfirmasi("Rak baru?", `<p>Rak <b>${esc(lokasi)}</b> belum pernah dipakai SKU lain. Pastikan penulisannya benar.</p>`, "Ya, simpan"))) return;
+      const r = await aman(() => rpc("so_input", { p_item: el.dataset.id, p_rak: Number(rak), p_gudang: gd ? Number(gd.value) : 0, p_lokasi: ubahRak ? lokasi : null }));
       btn.disabled = false;
+      if (r !== undefined && ubahRak) { lk.dataset.awal = lokasi; lk.value = lokasi; const nm = el.querySelector(".so-rak-nm"); if (nm) nm.textContent = lokasi; if (!S.rakList.includes(lokasi)) S.rakList.push(lokasi); }
       if (r !== undefined) { el.classList.add("sudah"); el.classList.remove("ulang"); btn.textContent = "Ubah"; toast(`${el.querySelector(".so-sku").textContent} tersimpan`);
         const n = $app.querySelector(".so-hitung-angka b"); if (n && !el.dataset.sdh) { el.dataset.sdh = 1; n.textContent = String(Number(n.textContent) + 1); } }
     };

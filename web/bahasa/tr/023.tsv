@@ -1,0 +1,22 @@
+Hitung rak	Shelf count	货架盘点
+Hitung gudang besar	Main warehouse count	大仓库盘点
+Terkirim	Submitted	已提交
+Belum dikirim	Not submitted	未提交
+Buka halaman hitung	Open counting page	打开盘点页面
+4. Hitung & kirim	4. Count & submit	4. 盘点并提交
+Review sementara	Interim review	临时审核
+Hitung ulang rak (terpilih)	Recount shelf (selected)	重新盘点货架（所选）
+Hitung ulang gudang (terpilih)	Recount warehouse (selected)	重新盘点仓库（所选）
+Otorisasi bisa setelah hitung rak & gudang terkirim.	Authorization is possible once both shelf and warehouse counts are submitted.	货架和仓库盘点都提交后才能授权。
+Koreksi tersimpan	Correction saved	更正已保存
+Kirim hasil rak	Submit shelf count	提交货架盘点
+Kirim hasil gudang	Submit warehouse count	提交仓库盘点
+Stok gudang besar hanya diisi oleh pemilik / yang berwenang.	Main warehouse stock is entered only by the owner / authorized staff.	大仓库库存仅由店主／授权人员填写。
+Tidak bisa diubah lagi, kecuali pemilik meminta hitung ulang.	It can no longer be changed unless the owner requests a recount.	除非店主要求重新盘点，否则无法再修改。
+Isi jumlah di gudang (boleh 0)	Enter the warehouse quantity (0 is allowed)	请填写仓库数量（可为 0）
+Isi jumlah di rak (boleh 0)	Enter the shelf quantity (0 is allowed)	请填写货架数量（可为 0）
+Isi angka (boleh 0)	Enter a number (0 is allowed)	请填写数字（可为 0）
+tunggu gudang	waiting for warehouse	等待仓库
+tunggu rak	waiting for shelf	等待货架
+Hitung ulang gudang	Recount warehouse	重新盘点仓库
+Hitung ulang rak	Recount shelf	重新盘点货架

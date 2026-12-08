@@ -348,6 +348,17 @@ async function aksiKunci(page, sesi, items) {
     }
     if (it.sku_gudang && !g) log(`${it.sku_gudang}: SKU Gudang tidak ada di BigSeller (hitungan gudang tetap dicatat, tapi tidak dikirim)`);
     it._snap = x;
+    // Sudah pernah difoto di sesi ini (kunci ulang setelah gagal/pending): foto stok sebelum SO TIDAK ditimpa,
+    // karena stok BigSeller sekarang bisa sudah (sebagian) dinolkan oleh kunci sebelumnya.
+    if (it.snap_pada) {
+      const sudahNol = Math.max(0, (it.snap_tersedia || 0) - x.tersedia);
+      it._prevNol = sudahNol;
+      await ubahItem(it.id, { ada_di_bs: true, g_ada_di_bs: it.sku_gudang ? !!g : null, nol_pesan: null });
+      if (x.tersedia > 0) kurang.push({ sku: it.sku, qty: x.tersedia, item: it });
+      else { await ubahItem(it.id, { nol_ok: true, nol_qty: sudahNol }); it.nol_ok = true; }
+      log(`${it.sku}: kunci ulang — foto awal tetap (tersedia ${it.snap_tersedia}), sekarang tersedia ${x.tersedia}, sudah dinolkan ${sudahNol}`);
+      continue;
+    }
     await ubahItem(it.id, {
       snap_pada: sekarang, snap_onhand: x.onhand, snap_alokasi: x.alokasi, snap_tersedia: x.tersedia, snap_promo: x.promo, snap_modal: x.modal,
       snap_g_onhand: g ? g.onhand : null, snap_g_tersedia: g ? g.tersedia : null, snap_g_modal: g ? g.modal : null,
@@ -369,8 +380,9 @@ async function aksiKunci(page, sesi, items) {
       for (const k of kurang) {
         const b = baru[k.sku.toUpperCase()];
         const gagal = h.skuGagal && h.skuGagal.has(k.sku);
-        if (!gagal && b && b.tersedia <= 0) { await ubahItem(k.item.id, { nol_ok: true, nol_qty: k.qty }); k.item.nol_ok = true; }
-        else await ubahItem(k.item.id, { nol_ok: false, nol_qty: gagal ? 0 : k.qty - Math.max(0, b ? b.tersedia : 0),
+        const pv = k.item._prevNol || 0;
+        if (!gagal && b && b.tersedia <= 0) { await ubahItem(k.item.id, { nol_ok: true, nol_qty: pv + k.qty }); k.item.nol_ok = true; }
+        else await ubahItem(k.item.id, { nol_ok: false, nol_qty: pv + (gagal ? 0 : k.qty - Math.max(0, b ? b.tersedia : 0)),
           nol_pesan: gagal ? "Pengurangan ditolak BigSeller" : `Tersedia belum 0 (${b ? b.tersedia : "?"}); kunci lagi` });
       }
     } else if (!h.belumKirim) {

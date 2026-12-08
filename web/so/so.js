@@ -90,10 +90,17 @@ const owner = () => S.akses === "OWNER";
 
 async function tampil() {
   clearTimeout(S.timer);
-  const r = rute();
-  if (!r.sesi) return daftarSesi();
-  if (r.hitung) return halamanHitung(r.sesi, r.bagian);
-  return halamanSesi(r.sesi);
+  const r = rute(), kunci = location.hash;
+  const sama = S.hashTerakhir === kunci, y = window.scrollY, gulir = [...document.querySelectorAll(".so-gulir")].map((e) => [e.scrollTop, e.scrollLeft]);
+  if (!r.sesi) await daftarSesi();
+  else if (r.hitung) await halamanHitung(r.sesi, r.bagian);
+  else await halamanSesi(r.sesi);
+  S.hashTerakhir = kunci;
+  if (sama) {
+    // render ulang di halaman yang sama (simpan koreksi / perbarui otomatis): jangan loncat ke atas
+    document.querySelectorAll(".so-gulir").forEach((e, i) => { if (gulir[i]) { e.scrollTop = gulir[i][0]; e.scrollLeft = gulir[i][1]; } });
+    window.scrollTo(0, y);
+  }
 }
 // perbarui otomatis; ditunda hanya bila ada dialog atau kolom yang sedang diisi (kolom kosong yang fokus tidak menghalangi)
 function jadwal(ms) {
@@ -342,13 +349,14 @@ function bagianReview(sesi, items, bisaAksi) {
     <div><span>Nilai selisih (modal)</span><b class="${nilai < 0 ? "bad" : ""}">${rp(nilai)}</b></div>
   </div>
   <div class="so-kartu"><div class="so-baris"><h2>${st === "MENGHITUNG" ? "Review sementara" : "Selisih per SKU"}</h2>
-    <label class="so-redup">Tampilkan <select class="so-in" id="saring"><option value="semua">semua</option><option value="beda" selected>ada selisih</option><option value="besar">selisih ≥ batas</option><option value="ulang">diminta hitung ulang (${ulang})</option></select></label>
-    <label class="so-redup">Batas <input class="so-in so-angka" id="batas" type="number" min="0" value="${batas}"> pcs</label></div>
+    <input class="so-in so-cari-rev" id="cari-rev" type="search" placeholder="Cari SKU / nama / rak…" value="${esc(sessionStorage.getItem("so-cari-rev") || "")}" autocomplete="off">
+    <label class="so-redup">Tampilkan <select class="so-in" id="saring">${[["semua", "semua"], ["beda", "ada selisih"], ["besar", "selisih ≥ batas"], ["ulang", `diminta hitung ulang (${ulang})`]].map(([v, t]) => `<option value="${v}" ${(sessionStorage.getItem("so-saring") || "beda") === v ? "selected" : ""}>${t}</option>`).join("")}</select></label>
+    <label class="so-redup">Batas <input class="so-in so-angka" id="batas" type="number" min="0" value="${batas}"> pcs</label><span class="so-redup" id="jml-rev"></span></div>
     <p class="so-redup">Sistem = stok Tersedia BigSeller saat dikunci + pergerakan Raksa yang belum terkirim. Hitung SKU = rak + gudang. Merah = selisih ≥ batas.${bisaKoreksi ? " Angka rak / gudang bisa <b>dikoreksi langsung</b> di tabel (tercatat di riwayat, ✎ = koreksi)." : ""}${st === "MENGHITUNG" ? " Sesi masih dihitung: angka bisa berubah sampai rak & gudang terkirim." : ""}</p>
     <div class="so-gulir"><table class="so-tabel" id="tbl-review"><thead><tr>${bisaAksi ? `<th><input type="checkbox" id="pilih-semua"></th>` : ""}<th>SKU</th><th class="k">Sistem</th><th class="k">Rak</th><th class="k">Gudang</th><th class="k">Hitung</th><th class="k">Selisih</th><th class="k">Gudang: sistem → hitung</th><th class="k">Nilai</th><th>Penghitung</th></tr></thead><tbody>
       ${hit.map(({ i, sis, C, sel, sisG, selG, nilai, tunggu }) => {
         const besar = !tunggu && (Math.abs(sel) >= batas || Math.abs(selG || 0) >= batas), ul = i.minta_ulang || i.minta_ulang_gudang;
-        return `<tr data-beda="${tunggu || sel !== 0 || (selG || 0) !== 0 ? 1 : 0}" data-besar="${besar ? 1 : 0}" data-ulang="${ul ? 1 : 0}" class="${besar && (sel || selG) ? "so-merah" : ""}">
+        return `<tr data-cari="${esc((i.sku + " " + (i.sku_gudang || "") + " " + (i.nama || "") + " " + (i.rak || "")).toUpperCase())}" data-beda="${tunggu || sel !== 0 || (selG || 0) !== 0 ? 1 : 0}" data-besar="${besar ? 1 : 0}" data-ulang="${ul ? 1 : 0}" class="${besar && (sel || selG) ? "so-merah" : ""}">
         ${bisaAksi ? `<td><input type="checkbox" class="pilih" value="${i.id}" data-g="${i.sku_gudang ? 1 : 0}"></td>` : ""}
         <td><div class="mono">${esc(i.sku)}</div><div class="so-redup so-nama">${esc(i.nama || "")}</div>${i.rak_awal != null ? `<div class="so-redup">Rak ${esc(i.rak_awal || "(kosong)")} → <b>${esc(i.rak || "")}</b> · ${esc(i.rak_ubah_oleh || "")}</div>` : `<div class="so-redup">Rak ${esc(i.rak || "–")}</div>`}${i.catatan ? `<div class="so-redup">📝 ${esc(i.catatan)}</div>` : ""}</td>
         <td class="k">${angka(sis)}${i.snap_tunda ? `<div class="so-redup">Raksa ${tanda(i.snap_tunda)}</div>` : ""}</td>
@@ -450,13 +458,19 @@ function pasangSesi(sesi, items) {
   if (tbl) {
     const saring = () => {
       const v = $app.querySelector("#saring").value, b = Number($app.querySelector("#batas").value || 0);
-      localStorage.setItem("so-batas", String(b));
+      const q = ($app.querySelector("#cari-rev")?.value || "").trim().toUpperCase().split(/\s+/).filter(Boolean);
+      localStorage.setItem("so-batas", String(b)); sessionStorage.setItem("so-saring", v);
+      let n = 0;
       tbl.querySelectorAll("tbody tr").forEach((tr) => {
-        const td = tr.querySelectorAll("td.k b");
-        tr.hidden = v === "beda" ? tr.dataset.beda !== "1" : v === "besar" ? tr.dataset.besar !== "1" : v === "ulang" ? tr.dataset.ulang !== "1" : false;
+        tr.hidden = (v === "beda" ? tr.dataset.beda !== "1" : v === "besar" ? tr.dataset.besar !== "1" : v === "ulang" ? tr.dataset.ulang !== "1" : false)
+          || (q.length > 0 && !q.every((k) => tr.dataset.cari.includes(k)));
+        if (!tr.hidden) n++;
       });
+      const info = $app.querySelector("#jml-rev"); if (info) info.textContent = `${n} baris`;
     };
     $app.querySelector("#saring").addEventListener("change", saring);
+    const cr = $app.querySelector("#cari-rev");
+    cr?.addEventListener("input", () => { sessionStorage.setItem("so-cari-rev", cr.value); saring(); });
     $app.querySelector("#batas").addEventListener("change", () => tampil());
     saring();
     $app.querySelector("#pilih-semua")?.addEventListener("change", (e) => tbl.querySelectorAll("tbody tr:not([hidden]) .pilih").forEach((c) => { c.checked = e.target.checked; }));
@@ -475,7 +489,12 @@ function pasangSesi(sesi, items) {
       inp.disabled = true;
       const r = await aman(() => rpc("so_koreksi", { p_item: inp.dataset.id, p_rak: k === "rak" ? v : null, p_gudang: k === "gudang" ? v : null }), "Koreksi tersimpan");
       inp.disabled = false;
-      if (r !== undefined) { inp.dataset.awal = inp.value; tampil(); } else inp.value = inp.dataset.awal;
+      if (r !== undefined) {
+        inp.dataset.awal = inp.value; S.barusKoreksi = inp.dataset.id + "|" + k;
+        await tampil();
+        const baru = $app.querySelector(`[data-koreksi="${k}"][data-id="${CSS.escape(S.barusKoreksi.split("|")[0])}"]`);
+        if (baru) { const tr = baru.closest("tr"); tr.classList.add("so-baru"); setTimeout(() => tr.classList.remove("so-baru"), 2500); }
+      } else inp.value = inp.dataset.awal;
     };
     inp.addEventListener("change", simpan);
     inp.addEventListener("keydown", (e) => { if (e.key === "Enter") inp.blur(); if (e.key === "Escape") { inp.value = inp.dataset.awal; inp.blur(); } });

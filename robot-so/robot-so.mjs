@@ -307,11 +307,24 @@ async function kirimBagian(page, part, rows, tok) {
     await page.waitForTimeout(2500);
     pesanKonf = await teksJendela(page);
   }
-  await page.waitForTimeout(2000);
-  await buka(page, BS_URL[part]);
-  const sisa = await page.evaluate(`${jsBaris(tok)}.length`).catch(() => -1);
+  // Batch besar (ratusan SKU) diproses BigSeller beberapa puluh detik setelah Konfirmasi: tunggu sampai hilang dari Pending
+  // (maks. ±3 menit) sebelum menyimpulkan gagal. Dulu hanya ditunggu ±6 detik → dilaporkan gagal padahal masuk.
+  let sisa = -1;
+  for (let j = 0; j < 18; j++) {
+    await page.waitForTimeout(j === 0 ? 3000 : 10000);
+    await buka(page, BS_URL[part]);
+    await page.waitForSelector(".list_items_out, .ant-empty, [class*='empty']", { timeout: 20000 }).catch(() => {});
+    sisa = await page.evaluate(`${jsBaris(tok)}.length`).catch(() => -1);
+    if (sisa === 0) break;
+    if (j === 5 && klik === "KLIK") { // belum hilang setelah ±1 menit: coba klik Konfirmasi sekali lagi
+      log(`${L}: batch masih di Pending, klik Konfirmasi sekali lagi`);
+      const k2 = await page.evaluate(`(()=>{const rows=${jsBaris(tok)};if(rows.length!==1)return 'BARIS:'+rows.length;const ic=rows[0].querySelector('.item_action .bsicon_inbound, .item_action .bsicon_outbound');if(!ic)return 'IKON-TIDAK-ADA';ic.click();return 'KLIK'})()`).catch(() => "ERR");
+      if (k2 === "KLIK") { await page.waitForTimeout(1500); await page.evaluate(() => { const bs = [...document.querySelectorAll(".ant-modal-wrap button, .ant-modal-confirm button")].filter((b) => b.textContent.trim() === "Konfirmasi" && b.getBoundingClientRect().width > 0); if (bs.length) bs[bs.length - 1].click(); }); }
+    }
+  }
+  if (sisa === 0) log(`${L}: batch "${tok}" sudah dikonfirmasi`);
   if (sisa !== 0)
-    return { ok: false, skuGagal: null, pesan: `${L}: impor berhasil tapi konfirmasi gagal (klik=${klik}). Batch "${tok}" masih Pending di BigSeller. ${pesanKonf.slice(0, 300)}` };
+    return { ok: false, tidakPasti: true, skuGagal: null, pesan: `${L}: impor berhasil tapi konfirmasi belum terlihat selesai (klik=${klik}). Batch "${tok}" masih Pending di BigSeller. ${pesanKonf.slice(0, 300)}` };
   return { ok: true, skuGagal: skuGagal || new Set(), pesan: h.G ? `${L}: ${h.B} SKU masuk, ${h.G} ditolak (${[...skuGagal].join(", ")}). ${h.teks.slice(0, 200)}` : `${L}: ${h.B} SKU masuk` };
 }
 
@@ -374,7 +387,7 @@ async function aksiKunci(page, sesi, items) {
     const h = await kirimBagian(page, "kurang", kurang.map(({ sku, qty }) => ({ sku, qty })), tokSO(sesi, "nol"));
     log(h.pesan);
     pesan.push(h.pesan);
-    if (h.ok || (!h.belumKirim && h.skuGagal)) {
+    if (h.ok || (!h.belumKirim && h.skuGagal) || h.tidakPasti) {
       // baca ulang: yang Tersedia-nya sudah 0 dianggap terkunci
       const baru = await bacaStok(page, kurang.map((k) => k.sku));
       for (const k of kurang) {
@@ -453,7 +466,9 @@ async function aksiKirim(page, sesi, items) {
     await ubahItem(it.id, isi);
   }
   log(`Cek akhir: ${cocok}/${ok.length} SKU cocok dengan hitungan`);
-  return { ok: aman && cocok === ok.length, hasil: `${cocok}/${ok.length} SKU cocok. ${pesan.join(" | ")}`.trim() };
+  // Penentu akhir = stok BigSeller yang dibaca ulang. Semua cocok → berhasil walau konfirmasi tadi lambat terbaca.
+  if (cocok === ok.length && !aman) log("Semua SKU sudah sesuai hitungan di BigSeller → dianggap berhasil (konfirmasi tadi hanya lambat).");
+  return { ok: cocok === ok.length, hasil: `${cocok}/${ok.length} SKU cocok.${cocok === ok.length ? " Stok BigSeller sudah sama dengan hitungan." : ""} ${pesan.join(" | ")}`.trim() };
 }
 
 async function aksiBatal(page, sesi, items) {

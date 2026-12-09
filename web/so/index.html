@@ -15,7 +15,7 @@ html.dark{--acc:#34d399;--acc2:rgba(52,211,153,.14)}
 html.dark:not(:has(link[href="/bm-tema.css"])){--bg:#0e1014;--sf:#15181e;--sf2:#1b1f27;--bd:#272b34;--fg:#e8eaef;--mut:#949cab}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.45 var(--f)}
-#app{max-width:1180px;margin:0 auto;padding:18px 16px 80px}
+#app{max-width:min(1680px,100%);margin:0 auto;padding:18px clamp(12px,2vw,28px) 80px}
 h1{font-size:21px;margin:4px 0 6px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 h2{font-size:15.5px;margin:0 0 8px}
 .mono{font-family:var(--m);font-size:.95em}
@@ -44,7 +44,7 @@ html.dark .so-utama{color:#04130d}
 .so-tabel .k{text-align:right;white-space:nowrap} .so-hapus-draf{background:none;border:1px solid transparent;border-radius:8px;padding:5px 6px;color:var(--rd2,#94a3b8);cursor:pointer;line-height:0} .so-hapus-draf:hover{color:var(--ba);border-color:var(--ba);background:var(--sf2)} .so-klik{cursor:pointer} .so-klik:hover td{background:var(--sf2)}
 .so-merah td{background:var(--bab)} b.ok{color:var(--ok)} b.bad{color:var(--ba)} b.warn{color:var(--wa)}
 .so-nama{max-width:340px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.so-gulir{overflow:auto;max-height:70vh}
+.so-gulir{overflow:auto;max-height:calc(100vh - 220px);min-height:320px}
 .so-tautan{color:var(--acc);text-decoration:none;font-weight:500;font-size:13px} .so-tautan:hover{text-decoration:underline}
 .so-kosong{text-align:center;padding:50px 16px;color:var(--mut)}
 .so-langkah{display:flex;gap:4px;list-style:none;padding:0;margin:0 0 14px;flex-wrap:wrap;counter-reset:x}
@@ -75,6 +75,10 @@ html.dark .so-utama{color:#04130d}
 .so-dua{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}.so-bagian{border:1px solid var(--bd);border-radius:10px;padding:12px}.so-bagian.ok{border-color:var(--ok)}.so-bagian p{margin:6px 0}
 .so-koreksi{width:76px;padding:4px 6px}
 .so-cari-rev{min-width:220px;flex:1;max-width:340px}
+#tbl-review td:first-child,#tbl-review th:first-child{width:30px;padding-left:6px;padding-right:2px}
+#tbl-review td:last-child{min-width:170px;max-width:260px;white-space:normal;font-size:12px;line-height:1.35}
+#tbl-review .so-nama{max-width:300px}
+@media (max-width:1200px){#tbl-review .so-nama{max-width:170px}#tbl-review .so-koreksi{width:62px}#tbl-review td,#tbl-review th{padding-left:5px;padding-right:5px}#tbl-review td:last-child{min-width:130px}}
 .so-tabel tr.so-baru td{background:color-mix(in srgb,var(--ok) 18%,transparent);transition:background .6s} .so-lokasi{width:168px;text-transform:uppercase;font-family:var(--m)}
 @media (max-width:640px){.so-item{grid-template-columns:48px 1fr}.so-foto{width:48px;height:48px}.so-isian{grid-column:1/-1;justify-content:flex-end}.so-angka{width:76px;height:42px;font-size:17px}.so-isian .so-btn{height:42px}}
 .so-dlg{position:fixed;inset:0;z-index:300;background:rgba(0,0,0,.45);display:grid;place-items:center;padding:16px}

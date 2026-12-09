@@ -335,7 +335,7 @@ function hitungBaris(i) {
 
 function bagianReview(sesi, items, bisaAksi) {
   const st = sesi.status, bisaKoreksi = bisaAksi && owner() && ["MENGHITUNG", "REVIEW"].includes(st);
-  const ok = items.filter((i) => i.nol_ok && (i.hitung_ke > 0 || (i.gudang_ke || 0) > 0 || st !== "MENGHITUNG"));
+  const ok = items.filter((i) => i.nol_ok); // semua SKU terkunci, termasuk yang belum dihitung
   const hit = ok.map((i) => ({ i, ...hitungBaris(i), tunggu: !!(i.sku_gudang && !((i.gudang_ke || 0) > 0)) || !(i.hitung_ke > 0) }));
   const jadi = hit.filter((h) => !h.tunggu);
   const beda = jadi.filter((h) => h.sel !== 0 || (h.selG || 0) !== 0);
@@ -343,6 +343,7 @@ function bagianReview(sesi, items, bisaAksi) {
   const nilai = jadi.reduce((a, h) => a + h.nilai, 0);
   const batas = Number(localStorage.getItem("so-batas") || 5);
   const ulang = hit.filter((h) => h.i.minta_ulang || h.i.minta_ulang_gudang).length;
+  const belumR = hit.filter((h) => !(h.i.hitung_ke > 0)).length, belumG = hit.filter((h) => h.i.sku_gudang && !((h.i.gudang_ke || 0) > 0)).length;
   const isian = (i, k, v, ul) => bisaKoreksi ? `<input class="so-in so-angka so-koreksi" type="number" inputmode="numeric" min="0" data-koreksi="${k}" data-id="${i.id}" data-awal="${v ?? ""}" value="${v ?? ""}" placeholder="–" title="Koreksi langsung (tersimpan saat pindah kolom)">${ul ? `<div><span class="so-chip warn">hitung ulang</span></div>` : ""}`
     : `${angka(v)}${ul ? `<div><span class="so-chip warn">hitung ulang</span></div>` : ""}`;
   const orang = (i) => {
@@ -354,7 +355,7 @@ function bagianReview(sesi, items, bisaAksi) {
   };
   return `
   <div class="so-ringkas">
-    <div><span>SKU ${st === "MENGHITUNG" ? "sudah ada hitungan" : "dihitung"}</span><b>${ok.length}</b></div>
+    <div><span>SKU</span><b>${ok.length}</b>${belumR || belumG ? `<span class="so-redup">belum dihitung: rak ${belumR}${belumG ? ` · gudang ${belumG}` : ""}</span>` : ""}</div>
     <div><span>Cocok</span><b>${jadi.length - beda.length}</b>${jadi.length < hit.length ? `<span class="so-redup">${hit.length - jadi.length} tunggu rak/gudang</span>` : ""}</div>
     <div><span>Ada selisih</span><b class="${beda.length ? "warn" : ""}">${beda.length}</b></div>
     <div><span>Lebih / kurang</span><b>${tanda(plus)} / ${tanda(minus)}</b></div>
@@ -362,19 +363,19 @@ function bagianReview(sesi, items, bisaAksi) {
   </div>
   <div class="so-kartu"><div class="so-baris"><h2>${st === "MENGHITUNG" ? "Review sementara" : "Selisih per SKU"}</h2>
     <input class="so-in so-cari-rev" id="cari-rev" type="search" placeholder="Cari SKU / nama / rak…" value="${esc(sessionStorage.getItem("so-cari-rev") || "")}" autocomplete="off">
-    <label class="so-redup">Tampilkan <select class="so-in" id="saring">${[["semua", "semua"], ["beda", "ada selisih"], ["besar", "selisih ≥ batas"], ["ulang", `diminta hitung ulang (${ulang})`]].map(([v, t]) => `<option value="${v}" ${(sessionStorage.getItem("so-saring") || "beda") === v ? "selected" : ""}>${t}</option>`).join("")}</select></label>
+    <label class="so-redup">Tampilkan <select class="so-in" id="saring">${[["semua", "semua"], ["beda", "ada selisih"], ["besar", "selisih ≥ batas"], ["ulang", `diminta hitung ulang (${ulang})`], ["belum", `belum dihitung (${hit.filter((h) => h.tunggu).length})`]].map(([v, t]) => `<option value="${v}" ${(sessionStorage.getItem("so-saring") || "beda") === v ? "selected" : ""}>${t}</option>`).join("")}</select></label>
     <label class="so-redup">Batas <input class="so-in so-angka" id="batas" type="number" min="0" value="${batas}"> pcs</label><span class="so-redup" id="jml-rev"></span></div>
     <p class="so-redup">Sistem = stok Tersedia BigSeller saat dikunci + pergerakan Raksa yang belum terkirim. Hitung SKU = rak + gudang. Merah = selisih ≥ batas.${bisaKoreksi ? " Angka rak / gudang bisa <b>dikoreksi langsung</b> di tabel (tercatat di riwayat, ✎ = koreksi)." : ""}${st === "MENGHITUNG" ? " Sesi masih dihitung: angka bisa berubah sampai rak & gudang terkirim." : ""}</p>
     <div class="so-gulir"><table class="so-tabel" id="tbl-review"><thead><tr>${bisaAksi ? `<th><input type="checkbox" id="pilih-semua"></th>` : ""}<th>SKU</th><th class="k">Sistem</th><th class="k">Rak</th><th class="k">Gudang</th><th class="k">Hitung</th><th class="k">Selisih</th><th class="k">Gudang: sistem → hitung</th><th class="k">Nilai</th><th>Penghitung</th></tr></thead><tbody>
       ${hit.map(({ i, sis, C, sel, sisG, selG, nilai, tunggu }) => {
         const besar = !tunggu && (Math.abs(sel) >= batas || Math.abs(selG || 0) >= batas), ul = i.minta_ulang || i.minta_ulang_gudang;
-        return `<tr data-cari="${esc((i.sku + " " + (i.sku_gudang || "") + " " + (i.nama || "") + " " + (i.rak || "")).toUpperCase())}" data-beda="${tunggu || sel !== 0 || (selG || 0) !== 0 ? 1 : 0}" data-besar="${besar ? 1 : 0}" data-ulang="${ul ? 1 : 0}" class="${besar && (sel || selG) ? "so-merah" : ""}">
+        return `<tr data-cari="${esc((i.sku + " " + (i.sku_gudang || "") + " " + (i.nama || "") + " " + (i.rak || "")).toUpperCase())}" data-beda="${tunggu || sel !== 0 || (selG || 0) !== 0 ? 1 : 0}" data-besar="${besar ? 1 : 0}" data-ulang="${ul ? 1 : 0}" data-belum="${tunggu ? 1 : 0}" class="${besar && (sel || selG) ? "so-merah" : ""}">
         ${bisaAksi ? `<td><input type="checkbox" class="pilih" value="${i.id}" data-g="${i.sku_gudang ? 1 : 0}"></td>` : ""}
         <td><div class="mono">${esc(i.sku)}</div><div class="so-redup so-nama">${esc(i.nama || "")}</div>${i.rak_awal != null ? `<div class="so-redup">Rak ${esc(i.rak_awal || "(kosong)")} → <b>${esc(i.rak || "")}</b> · ${esc(i.rak_ubah_oleh || "")}</div>` : `<div class="so-redup">Rak ${esc(i.rak || "–")}</div>`}${i.catatan ? `<div class="so-redup">📝 ${esc(i.catatan)}</div>` : ""}</td>
         <td class="k">${angka(sis)}${i.snap_tunda ? `<div class="so-redup">Raksa ${tanda(i.snap_tunda)}</div>` : ""}</td>
         <td class="k">${isian(i, "rak", i.hitung_ke > 0 ? i.hitung_rak : null, i.minta_ulang)}</td>
         <td class="k">${i.sku_gudang ? isian(i, "gudang", (i.gudang_ke || 0) > 0 ? i.hitung_gudang : null, i.minta_ulang_gudang) : "–"}</td><td class="k"><b>${angka(C)}</b></td>
-        <td class="k">${tunggu ? `<span class="so-redup">tunggu ${i.hitung_ke > 0 ? "gudang" : "rak"}</span>` : `<b class="${sel > 0 ? "ok" : sel < 0 ? "bad" : ""}">${tanda(sel)}</b>`}</td>
+        <td class="k">${tunggu ? `<span class="so-chip warn">belum dihitung ${i.hitung_ke > 0 ? "gudang" : "rak"}</span>` : `<b class="${sel > 0 ? "ok" : sel < 0 ? "bad" : ""}">${tanda(sel)}</b>`}</td>
         <td class="k">${i.sku_gudang ? (i.g_ada_di_bs ? `${angka(sisG)} → ${(i.gudang_ke || 0) > 0 ? angka(i.hitung_gudang) : "belum"} <b class="${selG > 0 ? "ok" : selG < 0 ? "bad" : ""}">(${tanda(selG)})</b>` : `<span class="so-redup">tidak ada di BigSeller</span>`) : "–"}</td>
         <td class="k">${tunggu ? "–" : rp(nilai)}</td>
         <td class="so-redup">${orang(i)}</td></tr>`; }).join("")}
@@ -474,7 +475,7 @@ function pasangSesi(sesi, items) {
       localStorage.setItem("so-batas", String(b)); sessionStorage.setItem("so-saring", v);
       let n = 0;
       tbl.querySelectorAll("tbody tr").forEach((tr) => {
-        tr.hidden = (v === "beda" ? tr.dataset.beda !== "1" : v === "besar" ? tr.dataset.besar !== "1" : v === "ulang" ? tr.dataset.ulang !== "1" : false)
+        tr.hidden = (v === "beda" ? tr.dataset.beda !== "1" : v === "besar" ? tr.dataset.besar !== "1" : v === "ulang" ? tr.dataset.ulang !== "1" : v === "belum" ? tr.dataset.belum !== "1" : false)
           || (q.length > 0 && !q.every((k) => tr.dataset.cari.includes(k)));
         if (!tr.hidden) n++;
       });

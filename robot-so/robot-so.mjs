@@ -186,8 +186,19 @@ async function bacaStok(page, skus) {
   const hasil = {};
   if (!daftar.length) return hasil;
   if (!/inventory\/index/.test(page.url())) await buka(page, BS_STOK);
-  for (let i = 0; i < daftar.length; i += 20) {
-    const potong = daftar.slice(i, i + 20);
+  // Pencarian BigSeller memisah kata dengan koma, jadi SKU yang mengandung koma (mis. RNT-HITAM-5,5-15) dihitung
+  // lebih dari 1 kata. Batasi ±20 kata per pencarian, dan SKU yang tetap tidak ketemu dicari ulang satu per satu
+  // (dulu RNT-SILVER-16/17 terlewat "tidak ada di BigSeller" karena satu kelompok dengan 10 SKU berkoma).
+  const kelompok = [];
+  for (let cur = [], n = 0, k = 0; k < daftar.length; k++) {
+    const w = daftar[k].split(",").length;
+    if (cur.length && n + w > 20) { kelompok.push(cur); cur = []; n = 0; }
+    cur.push(daftar[k]); n += w;
+    if (k === daftar.length - 1) kelompok.push(cur);
+  }
+  const sudahUlang = new Set();
+  for (let i = 0; i < kelompok.length; i++) {
+    const potong = kelompok[i];
     const r = await page.evaluate(async ({ cari, gudang }) => {
       const rows = [];
       for (let pn = 1; pn <= 40; pn++) {
@@ -202,11 +213,18 @@ async function bacaStok(page, skus) {
       return { rows };
     }, { cari: potong.join(","), gudang: GUDANG_BS });
     if (r.galat) {
-      if (/login|未登录|not log/i.test(String(r.galat))) { await buka(page, BS_STOK); i -= 20; continue; }
+      if (/login|未登录|not log/i.test(String(r.galat))) { await buka(page, BS_STOK); i -= 1; continue; }
       throw new Gagal(`BigSeller menolak membaca daftar stok: ${r.galat}`);
     }
     const mau = new Set(potong.map((s) => s.toUpperCase()));
     for (const x of r.rows) if (mau.has(String(x.sku).toUpperCase())) hasil[String(x.sku).toUpperCase()] = { ...x, modal: Number(x.modal) || 0 };
+    if (i === kelompok.length - 1) {
+      const hilang = daftar.filter((sk) => !hasil[sk.toUpperCase()] && !sudahUlang.has(sk));
+      if (hilang.length) {
+        log(`${hilang.length} SKU belum ketemu di pencarian kelompok, dicari ulang satu per satu`);
+        for (const sk of hilang) { sudahUlang.add(sk); kelompok.push([sk]); }
+      }
+    }
   }
   return hasil;
 }

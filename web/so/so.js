@@ -93,7 +93,7 @@ async function tampil() {
   const r = rute(), kunci = location.hash;
   const sama = S.hashTerakhir === kunci, y = window.scrollY, gulir = [...document.querySelectorAll(".so-gulir")].map((e) => [e.scrollTop, e.scrollLeft]);
   if (!r.sesi) await daftarSesi();
-  else if (r.hitung) await halamanHitung(r.sesi, r.bagian);
+  else if (r.hitung || !bolehAtur()) await halamanHitung(r.sesi, r.bagian);
   else await halamanSesi(r.sesi);
   S.hashTerakhir = kunci;
   if (sama) {
@@ -119,6 +119,7 @@ function jadwal(ms) {
 async function daftarSesi() {
   const { data, error } = await sb.from("so_sesi").select("id,nomor,judul,status,dibuat,dibuat_nama,dibuat_oleh,diubah").order("dibuat", { ascending: false }).limit(100);
   if (error) { $app.innerHTML = `<div class="so-kosong">${esc(error.message)}</div>`; return; }
+  if (!bolehAtur()) return daftarKaryawan(data.filter((s) => s.status === "MENGHITUNG"));
   let jumlah = {};
   if (bolehAtur() && data.length) {
     const { data: it } = await sb.from("so_item").select("sesi_id").in("sesi_id", data.map((s) => s.id));
@@ -144,6 +145,17 @@ async function daftarSesi() {
     if (id) location.hash = `#/s/${id}`;
   });
   if (aktif.some((s) => ["MENGUNCI", "MENGIRIM", "MEMBATALKAN"].includes(s.status))) jadwal(6000);
+}
+// Karyawan hanya melihat sesi yang sedang dihitung, tanpa keterangan proses di belakang layar.
+function daftarKaryawan(data) {
+  $app.innerHTML = `
+    <div class="so-kepala"><div><h1>Stock Opname</h1><p class="so-redup">Daftar yang perlu dihitung.</p></div></div>
+    ${!data.length ? `<div class="so-kosong"><p>Belum ada yang perlu dihitung.</p></div>` : `
+    <div class="so-kartu"><table class="so-tabel"><thead><tr><th>Nomor</th><th>Judul</th><th>Mulai</th></tr></thead><tbody>
+      ${data.map((s) => `<tr class="so-klik" data-buka="${s.id}"><td class="mono">${esc(s.nomor)}</td><td>${esc(s.judul || "–")}</td><td class="so-redup">${wib(s.diubah || s.dibuat)}</td></tr>`).join("")}
+    </tbody></table></div>`}`;
+  $app.querySelectorAll("[data-buka]").forEach((tr) => tr.addEventListener("click", () => { location.hash = `#/s/${tr.dataset.buka}/hitung`; }));
+  jadwal(30000);
 }
 const aktifHitung = (s) => (s && s.status === "MENGHITUNG" && !bolehAtur() ? "/hitung" : "");
 
@@ -579,8 +591,8 @@ function pasangPemilih(sesiId) {
 async function halamanHitung(id, bagian = "RAK") {
   const GD = bagian === "GUDANG";
   const { data: sesi } = await sb.from("so_sesi").select("id,nomor,judul,status,paket_beres_pada,paket_beres_oleh,rak_selesai_pada,rak_selesai_oleh,gudang_selesai_pada,gudang_selesai_oleh").eq("id", id).maybeSingle();
-  if (!sesi) { $app.innerHTML = `<div class="so-kosong">Sesi tidak ditemukan. <a href="#/">Kembali</a></div>`; return; }
-  const kembali = `<a class="so-tautan" href="#/${bolehAtur() ? `s/${id}` : ""}">← ${bolehAtur() ? "Kembali ke sesi" : "Semua sesi"}</a>`;
+  if (!sesi) { $app.innerHTML = `<div class="so-kosong">${bolehAtur() ? "Sesi tidak ditemukan." : "Tidak ada yang perlu dihitung di sesi ini."} <a href="#/">Kembali</a></div>`; return; }
+  const kembali = `<a class="so-tautan" href="#/${bolehAtur() ? `s/${id}` : ""}">← ${bolehAtur() ? "Kembali ke sesi" : "Daftar"}</a>`;
   if (GD && !owner()) { $app.innerHTML = `${kembali}<div class="so-kosong"><h2>Hitung gudang besar</h2><p>Stok gudang besar hanya diisi oleh pemilik / yang berwenang.</p><p><a class="so-btn" href="#/s/${id}/hitung">Buka hitung rak</a></p></div>`; return; }
   if (sesi.status !== "MENGHITUNG") {
     const KET = {
@@ -592,11 +604,12 @@ async function halamanHitung(id, bagian = "RAK") {
       PERLU_CEK: "Hasil sudah disetujui; pengiriman ke BigSeller sedang dicek pemilik.",
       MEMBATALKAN: "Sesi sedang dibatalkan.", BATAL: "Sesi ini dibatalkan.",
     };
+    if (!bolehAtur()) { $app.innerHTML = `${kembali}<div class="so-kosong"><h2>${esc(sesi.nomor)}</h2><p>Tidak ada yang perlu dihitung di sesi ini.</p></div>`; return; }
     $app.innerHTML = `${kembali}<div class="so-kosong"><h2>${esc(sesi.nomor)} ${chip(sesi.status)}</h2><p>${KET[sesi.status] || "Sesi ini tidak sedang dihitung."}</p>${sesi.status === "DRAF" ? `<p><a class="so-btn" href="#/s/${id}">Lihat / pilih SKU</a></p>` : ""}</div>`;
     if (["MENGUNCI", "MENGIRIM", "MEMBATALKAN"].includes(sesi.status)) jadwal(8000);
     return;
   }
-  const robot = await rpc("so_robot_status", { p_sesi: id }).catch(() => null);
+  const robot = bolehAtur() ? await rpc("so_robot_status", { p_sesi: id }).catch(() => null) : null;
   const rows = await rpc("so_daftar_hitung", { p_sesi: id, p_bagian: bagian }).catch((e) => { toast(e.message, true); return []; });
   if (!GD && !S.rakList) S.rakList = await rpc("so_daftar_rak").catch(() => []);
   const filter = sessionStorage.getItem("so-filter") || "belum";
@@ -613,7 +626,7 @@ async function halamanHitung(id, bagian = "RAK") {
     ${kembali}
     <div class="so-kepala"><div><h1>Hitung ${GD ? "gudang besar" : "rak"} <span class="mono">${esc(sesi.nomor)}</span></h1><p class="so-redup">${esc(sesi.judul || "")}</p></div>
       <div class="so-hitung-angka"><b>${sudah}</b>/${rows.length}<span>dihitung</span></div></div>
-    <div id="robot">${panelRobot(robot, sesi)}</div>
+    ${bolehAtur() ? `<div id="robot">${panelRobot(robot, sesi)}</div>` : ""}
     ${!GD && !sesi.paket_beres_pada ? `<div class="so-kartu warn"><b>Belum bisa input.</b> Pastikan dulu semua paket pesanan SKU ini sudah diambil dari rak, lalu tekan tombol di bawah.<div class="so-baris"><button class="so-btn so-utama" data-act="paket">Sudah, semua paket diambil</button></div></div>` : ""}
     ${terkirim && !adaUlang ? `<div class="so-kartu ok"><b>Hasil hitung ${nmBag} sudah dikirim</b> ${esc(terkirimOleh || "")} · ${wib(terkirim)}<p class="so-redup">Tidak bisa diubah lagi, kecuali pemilik meminta hitung ulang.</p></div>`
       : !kunciInput ? `<div class="so-kartu ${siapKirim ? "ok" : ""}"><div class="so-baris"><div><b>Kirim hasil hitung ${nmBag}${GD ? "" : " ke pemilik"}</b><p class="so-redup">${siapKirim ? `Semua SKU sudah dihitung. Setelah dikirim, hasil tidak bisa diubah lagi kecuali dikembalikan untuk dihitung ulang.` : `Bisa dikirim setelah semua SKU dihitung (${rows.filter((r) => !r.sudah || r.minta_ulang).length} lagi).`}</p></div>

@@ -251,7 +251,9 @@ async function ekspor(page) {
     let v = t.__vue__;
     for (let i = 0; v && i < 6; i++) { if (typeof v.setPopupVisible === "function") { v.setPopupVisible(true); return; } v = v.$parent; }
   });
-  const semua = page.locator("xpath=(//span[contains(@class,'dropdown_content')]//*[normalize-space(text())='Ekspor Semua Pesanan' or normalize-space(text())='Export All Orders'])[last()]");
+  // 15/12/2026: menu "Impor & Ekspor" BigSeller tidak lagi memakai span.dropdown_content; cari teks menunya
+  // di mana pun selama terlihat (bukan "Ekspor Pesanan yang Dipilih").
+  const semua = page.locator("xpath=//*[normalize-space(text())='Ekspor Semua Pesanan' or normalize-space(text())='Export All Orders']").locator("visible=true").last();
   await semua.waitFor({ state: "visible", timeout: 20000 });
   await semua.click();
   await page.waitForTimeout(2500);

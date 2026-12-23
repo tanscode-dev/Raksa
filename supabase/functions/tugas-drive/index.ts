@@ -187,6 +187,18 @@ Deno.serve(async (req) => {
       await r.body?.cancel();
       return balas(200, { id: f.id, nama: f.nama, url: r.headers.get("location") });
     }
+    if (b.aksi === "namai") {
+      // kode SKU diganti: samakan nama file di Drive dengan nama di aplikasi
+      const boleh = await rpc("tugas_file_boleh", { p_ids: (Array.isArray(b.ids) ? b.ids : []).slice(0, 200) }) as string[];
+      let gagal = 0;
+      for (let i = 0; i < boleh.length; i += 5) await Promise.all(boleh.slice(i, i + 5).map(async (id) => {
+        const f = await svc("file", { id }); if (!f?.drive_id) return;
+        const r = await google(f.company_id, `${G}/files/${f.drive_id}?fields=id`, { method: "PATCH", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ name: f.nama }) });
+        if (!r.ok) gagal++; await r.body?.cancel();
+      }));
+      if (gagal) throw new Galat(`${gagal} nama file di Google Drive belum berubah. Ganti kodenya sekali lagi.`, 502);
+      return balas(200, { ok: true });
+    }
     if (b.aksi === "selesai" || b.aksi === "buang") {
       const f = /^[0-9a-f-]{36}$/.test(b.id ?? "") ? await svc("file", { id: b.id }) : null;
       if (!f || f.oleh !== user.id) throw new Galat("File tidak ditemukan.", 404);

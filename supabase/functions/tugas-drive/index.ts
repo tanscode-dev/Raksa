@@ -65,7 +65,7 @@ async function folderSehat(c: string, id: string): Promise<boolean> {
   if (r.status === 404) { await r.body?.cancel(); return false; }
   if (!r.ok) throw await pesanGoogle(c, r);
   if ((await r.json()).trashed) return false;
-  sehat.set(id, Date.now() + 300_000); return true;
+  sehat.set(id, Date.now() + 60_000); return true;
 }
 async function satuFolder(c: string, jalur: string, nama: string, induk: string | null): Promise<string> {
   const ada = await svc("folder", { company_id: c, jalur });
@@ -107,7 +107,7 @@ async function buka(req: Request, u: URL): Promise<Response> {
   if (!/^[0-9a-f-]{36}$/.test(f) || Number(e) < Date.now() / 1000 || !sama(t, await tanda(`${f}|${e}`))) throw new Galat("Tautan sudah kedaluwarsa. Muat ulang halaman.", 403);
   const d = await svc("file", { id: f });
   if (!d?.drive_id || !["AKTIF", "ULANG"].includes(d.status)) throw new Galat("File tidak ditemukan.", 404);
-  const c = d.company_id, simpan = { ...CORS, "Cache-Control": "private, max-age=3000", "X-Content-Type-Options": "nosniff", "Referrer-Policy": "no-referrer" };
+  const c = d.company_id, simpan = { ...CORS, "Cache-Control": k === "asli" || k === "unduh" ? "private, no-cache" : "private, max-age=3000", "X-Content-Type-Options": "nosniff", "Referrer-Policy": "no-referrer" };
   if (k === "mini" || k === "besar") {
     const r = await google(c, `${G}/files/${d.drive_id}?fields=thumbnailLink,trashed,mimeType,size`);
     if (r.status === 404) throw new Galat("File sudah dihapus dari Google Drive.", 410);
@@ -122,6 +122,7 @@ async function buka(req: Request, u: URL): Promise<Response> {
     // gambar kecil dari Google belum siap: pakai aslinya bila tidak terlalu besar
     if (!/^image\/(jpeg|png|webp|gif)$/.test(m.mimeType) || Number(m.size) > 8_000_000) throw new Galat("Pratinjau belum siap.", 404);
   }
+  if (!(await folderSehat(c, d.drive_id))) throw new Galat("File ini sudah dihapus dari Google Drive. Kalau belum 30 hari, masih bisa dipulihkan dari Sampah di Drive.", 410);
   const tampil = /^(image\/(jpeg|png|webp|gif|heic|heif)|video\/|audio\/|application\/pdf$)/.test(d.mime ?? "") && k !== "unduh";
   const rentang = req.headers.get("range");
   const r = await google(c, `${G}/files/${d.drive_id}?alt=media`, rentang ? { headers: { Range: rentang } } : {});
@@ -157,7 +158,10 @@ Deno.serve(async (req) => {
   const u = new URL(req.url);
   try {
     if (req.method === "GET" && u.pathname.endsWith("/callback")) return await callback(u);
-    if (req.method === "GET" && u.pathname.endsWith("/buka")) return await buka(req, u);
+    if (req.method === "GET" && u.pathname.endsWith("/buka")) {
+      try { return await buka(req, u); }
+      catch (x) { if (x instanceof Galat && req.headers.get("sec-fetch-mode") === "navigate") return new Response(x.message, { status: x.kode, headers: { "Content-Type": "text/plain; charset=utf-8" } }); throw x; }
+    }
     if (req.method !== "POST") return balas(405, { pesan: "Metode tidak didukung." });
     const jwt = (req.headers.get("Authorization") ?? "").replace(/^Bearer\s+/i, "");
     const { data: { user } } = await admin.auth.getUser(jwt);

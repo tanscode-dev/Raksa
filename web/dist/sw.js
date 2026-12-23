@@ -1,7 +1,7 @@
 // Service worker Raksa: membuat aplikasi bisa dipasang (PWA) dan tetap terbuka
 // saat internet putus sebentar. Data selalu diambil dari server; yang disimpan
 // di sini hanya file aplikasinya.
-const CACHE = "raksa-1.0.2612221230";
+const CACHE = "raksa-1.0.2612221230-b";
 const INTI = ["/raksa/", "/raksa/boot.js?v=1.0.2612221230", "/raksa/app.js?v=1.0.2612221230", "/raksa/raksa.css?v=1.0.2612221230", "/raksa/icon.svg"];
 
 self.addEventListener("install", (e) => {
@@ -20,10 +20,16 @@ self.addEventListener("fetch", (e) => {
     e.respondWith(fetch(e.request).catch(() => caches.match("/raksa/")));
     return;
   }
-  e.respondWith(caches.match(e.request).then((hit) => hit || fetch(e.request).then((res) => {
+  // Data (mis. daftar tab di bar atas) tidak pernah disimpan.
+  if (u.pathname.startsWith("/api/")) return;
+  const ambil = () => fetch(e.request).then((res) => {
     if (res.ok) { const salin = res.clone(); caches.open(CACHE).then((c) => c.put(e.request, salin)); }
     return res;
-  })));
+  });
+  // File berversi (?v=) dan gambar Raksa: pakai simpanan. Selain itu (bar atas, tema, hiasan): internet dulu supaya selalu terbaru.
+  const tetap = u.pathname.startsWith("/raksa/") && (u.searchParams.has("v") || /\.(png|svg|ico|woff2?)$/.test(u.pathname));
+  if (tetap) e.respondWith(caches.match(e.request).then((hit) => hit || ambil()));
+  else e.respondWith(ambil().catch(() => caches.match(e.request).then((hit) => hit || Response.error())));
 });
 
 // Notifikasi pop-up (dikirim Edge Function kirim-notif, mis. saat Robot 2 gagal mengubah stok).

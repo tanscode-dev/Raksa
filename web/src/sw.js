@@ -20,8 +20,14 @@ self.addEventListener("fetch", (e) => {
     e.respondWith(fetch(e.request).catch(() => caches.match("/")));
     return;
   }
-  e.respondWith(caches.match(e.request).then((hit) => hit || fetch(e.request).then((res) => {
+  // Data (mis. daftar tab di bar atas) tidak pernah disimpan.
+  if (u.pathname.startsWith("/api/")) return;
+  const ambil = () => fetch(e.request).then((res) => {
     if (res.ok) { const salin = res.clone(); caches.open(CACHE).then((c) => c.put(e.request, salin)); }
     return res;
-  })));
+  });
+  // File berversi (?v=) dan gambar Raksa: pakai simpanan. Selain itu (bar atas, tema, hiasan): internet dulu supaya selalu terbaru.
+  const tetap = u.pathname.startsWith("/raksa/") && (u.searchParams.has("v") || /\.(png|svg|ico|woff2?)$/.test(u.pathname));
+  if (tetap) e.respondWith(caches.match(e.request).then((hit) => hit || ambil()));
+  else e.respondWith(ambil().catch(() => caches.match(e.request).then((hit) => hit || Response.error())));
 });

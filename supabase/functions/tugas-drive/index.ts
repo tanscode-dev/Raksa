@@ -93,6 +93,24 @@ async function folderUntuk(f: J): Promise<string> {
   return id;
 }
 
+// ------------------------------------------------------------------ tautan Drive: siapa saja yang punya tautannya bisa melihat, supaya foto & video tidak lewat Supabase
+const dilarang = new Set<string>(); // Google menolak berbagi: file tetap dibuka lewat fungsi ini
+async function catatPublik(p_ids: string[], p_tandai: string[] = [], p_nilai = true): Promise<J[]> {
+  const { data, error } = await admin.rpc("svc_tugas_publik", { p_ids, p_tandai, p_nilai }); if (error) throw new Error(error.message); return data;
+}
+// kembalikan id file -> id Drive untuk yang sudah dibagikan; yang belum (file lama) dibagikan bertahap
+async function bagikan(ids: string[]): Promise<Record<string, string>> {
+  try {
+    const f = await catatPublik(ids), baru: string[] = [];
+    await Promise.all(f.filter((x) => !x.publik && !dilarang.has(x.id)).slice(0, 12).map(async (x) => {
+      const r = await google(x.company_id, `${G}/files/${x.drive_id}/permissions?fields=id`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ type: "anyone", role: "reader", allowFileDiscovery: false }) });
+      await r.body?.cancel(); if (r.ok) { x.publik = true; baru.push(x.id); } else { dilarang.add(x.id); console.error("bagikan", r.status); }
+    }));
+    if (baru.length) await catatPublik([], baru);
+    return Object.fromEntries(f.filter((x) => x.publik).map((x) => [x.id, x.drive_id]));
+  } catch (e) { console.error("bagikan", (e as Error).message); return {}; }
+}
+
 // ------------------------------------------------------------------ tautan sementara bertanda tangan (untuk <img>, <video>, unduh)
 let kunciT: CryptoKey | null = null;
 async function tanda(isi: string): Promise<string> {
@@ -178,7 +196,7 @@ Deno.serve(async (req) => {
     if (b.aksi === "tautan") {
       const boleh = await rpc("tugas_file_boleh", { p_ids: (Array.isArray(b.ids) ? b.ids : []).slice(0, 600) }) as string[];
       const e = Math.floor(Date.now() / 1000) + 3600;
-      return balas(200, { e, t: Object.fromEntries(await Promise.all(boleh.map(async (i) => [i, await tanda(`${i}|${e}`)]))) });
+      return balas(200, { e, d: await bagikan(boleh), t: Object.fromEntries(await Promise.all(boleh.map(async (i) => [i, await tanda(`${i}|${e}`)]))) });
     }
     if (b.aksi === "mulai") {
       const s = await rpc("tugas_unggah_siap", { p: b.p });
@@ -207,7 +225,7 @@ Deno.serve(async (req) => {
       const f = /^[0-9a-f-]{36}$/.test(b.id ?? "") ? await svc("file", { id: b.id }) : null;
       if (!f || f.oleh !== user.id) throw new Galat("File tidak ditemukan.", 404);
       if (b.aksi === "buang") {
-        if (f.status === "DIHAPUS" && f.drive_id) { const r = await google(f.company_id, `${G}/files/${f.drive_id}`, { method: "PATCH", headers: { "Content-Type": "application/json" }, body: '{"trashed":true}' }); await r.body?.cancel(); }
+        if (f.status === "DIHAPUS" && f.drive_id) { if (f.publik) { const h = await google(f.company_id, `${G}/files/${f.drive_id}/permissions/anyoneWithLink`, { method: "DELETE" }); await h.body?.cancel(); await catatPublik([], [f.id], false); } const r = await google(f.company_id, `${G}/files/${f.drive_id}`, { method: "PATCH", headers: { "Content-Type": "application/json" }, body: '{"trashed":true}' }); await r.body?.cancel(); }
         return balas(200, { ok: true });
       }
       if (f.status === "AKTIF") return balas(200, { ok: true });
@@ -222,6 +240,7 @@ Deno.serve(async (req) => {
       }
       if (!d || d.appProperties?.bmf !== f.id || d.trashed) throw new Galat("File belum sampai di Google Drive. Unggah ulang.", 409);
       await svc("file_selesai", { id: f.id, drive_id: d.id, folder_id: d.parents?.[0] ?? null, ukuran: d.size ?? null, mime: d.mimeType });
+      await bagikan([f.id]);
       return balas(200, { ok: true });
     }
     return balas(400, { pesan: "Permintaan tidak dikenal." });

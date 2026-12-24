@@ -37,7 +37,7 @@
   }
   var gambarkah = function (m) { return /^image\//.test(m || ""); }, videokah = function (m, n) { return /^video\//.test(m || "") || /\.(mp4|mov|avi|mkv|3gp|webm|m4v)$/i.test(n || ""); };
   function petak(f, p) {
-    var u = url(f.id, "asli"), v = videokah(f.mime, f.nama), pdf = /pdf/.test(f.mime || ""), src = f.lokal || (pdf ? "" : url(f.id, "mini"));
+    var u = f.drive ? "https://drive.google.com/file/d/" + encodeURIComponent(f.drive) + "/view" : url(f.id, "asli"), v = videokah(f.mime, f.nama), pdf = /pdf/.test(f.mime || ""), src = f.lokal || (pdf ? "" : url(f.id, "mini"));
     return '<span class="rkb-f" title="' + esc(f.nama) + '">' + (v ? "▶" : pdf ? "PDF" : "Foto") + (u ? '<a href="' + esc(u) + '" target="_blank" rel="noopener" aria-label="Buka ' + esc(f.nama) + '">' : "<a>") + (src ? '<img src="' + esc(src) + '" alt="" loading="lazy" onerror="this.remove()">' : "") + (v ? '<span class="v">Video</span>' : "") + "</a>" +
       (p.boleh && (p.pemilik || f.saya) ? '<button type="button" class="x" data-rkb="hapus" data-v="' + f.id + '" aria-label="Hapus ' + esc(f.nama) + '">×</button>' : "") + "</span>";
   }

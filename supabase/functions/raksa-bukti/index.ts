@@ -85,6 +85,16 @@ async function folderUntuk(f: J): Promise<string> {
   return await satuFolder(c, `/raksa/${f.jenis}/${f.tgl}/${acuan}`, acuan, hari);
 }
 const ubah = async (f: J, isi: Record<string, unknown>) => { const r = await google(f.company_id, `${G}/files/${f.drive_id}?fields=id`, { method: "PATCH", headers: { "Content-Type": "application/json" }, body: JSON.stringify(isi) }); await r.body?.cancel(); return r.ok || r.status === 404; };
+// tautan Drive: siapa saja yang punya tautannya bisa melihat, supaya video tidak lewat Supabase. Gagal (mis. dilarang Google Workspace) = tetap dibuka lewat fungsi ini
+async function bagikan(f: J): Promise<boolean> {
+  const r = await google(f.company_id, `${G}/files/${f.drive_id}/permissions?fields=id`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ type: "anyone", role: "reader", allowFileDiscovery: false }) });
+  if (!r.ok) console.error("bagikan", r.status); await r.body?.cancel(); return r.ok;
+}
+// tutup tautannya dulu: file di Sampah masih bisa dibuka lewat tautan
+async function keSampah(f: J) {
+  if (f.publik) { const r = await google(f.company_id, `${G}/files/${f.drive_id}/permissions/anyoneWithLink`, { method: "DELETE" }); await r.body?.cancel(); }
+  await ubah(f, { trashed: true });
+}
 // samakan nama & folder di Drive dengan catatan
 async function rapikan(id: string): Promise<boolean> {
   const f = await svc("file", { id }); if (!f?.drive_id || f.status !== "AKTIF") return true;
@@ -94,7 +104,7 @@ async function rapikan(id: string): Promise<boolean> {
   const lama = ((await l.json()).parents ?? []) as string[];
   if (!lama.includes(folder)) { p.set("addParents", folder); if (lama.length) p.set("removeParents", lama.join(",")); }
   const r = await google(f.company_id, `${G}/files/${f.drive_id}?${p}`, { method: "PATCH", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ name: f.nama }) }); await r.body?.cancel();
-  if (r.ok) await svc("rapi", { id, folder_id: folder }); return r.ok;
+  if (r.ok) await svc("rapi", { id, folder_id: folder, publik: f.publik || await bagikan(f) }); return r.ok;
 }
 async function namai(ids: string[]): Promise<number> {
   let gagal = 0;
@@ -105,7 +115,7 @@ async function namai(ids: string[]): Promise<number> {
 async function bersihkan(c: string) {
   try {
     const s = await svc("sisa", { company_id: c });
-    for (const id of s?.buang ?? []) { const f = await svc("file", { id }); if (f?.drive_id) await ubah(f, { trashed: true }); }
+    for (const id of s?.buang ?? []) { const f = await svc("file", { id }); if (f?.drive_id) await keSampah(f); }
     if (s?.namai?.length) await namai(s.namai);
   } catch (e) { console.error("bersihkan", (e as Error).message); }
 }
@@ -207,7 +217,7 @@ Deno.serve(async (req) => {
     if (b.aksi === "hapus") {
       await rpc("raksa_bukti_hapus", { p_id: b.id });
       const f = await svc("file", { id: b.id });
-      if (f?.drive_id) await ubah(f, { trashed: true });
+      if (f?.drive_id) await keSampah(f);
       return balas(200, { ok: true });
     }
     return balas(400, { pesan: "Permintaan tidak dikenal." });
